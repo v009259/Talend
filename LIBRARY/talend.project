@@ -340,4 +340,5 @@
   </TalendProperties:Project>
   <TalendProperties:User xmi:id="_CgI7Ii0dEeiQfpBC8XoikA" login="tacadmin@footlocker.com" firstName="security" lastName="security" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_Clt-sC0dEeiQfpBC8XoikA" login="Melanie.Mende@footlocker.com" firstName="Melanie" lastName="Mende" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_VLdN8S0hEeikZbk81xQBsg" login="Boris.Glusmann@footlocker.com" firstName="Boris" lastName="Glusmann" type="DQ" additionnalData="{}"/>
 </xmi:XMI>
