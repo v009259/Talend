@@ -3082,6 +3082,7 @@
       <relatedItems xmi:id="_ty7XIi3eEeiwGcZMcVCHHw" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_ty7XIy3eEeiwGcZMcVCHHw" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_ty7XJC3eEeiwGcZMcVCHHw" id="LiveStateLogger" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tG23EC3lEeihbojdf8OQVA" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_ty_ogC3eEeiwGcZMcVCHHw">
       <baseItem xmi:id="_tzAPkC3eEeiwGcZMcVCHHw" id="_sBVeYEtlEeeGtMHaKbP7Dg" version="0.1" type="joblet"/>
