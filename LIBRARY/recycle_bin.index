@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-03-22T15:21:35.788+0100">
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-03-22T15:26:44.569+0100">
   <deletedItems id="_OHvmcS3YEei0PPhX-qp-zA" path="Connections/DB_Connections" type="JOBLET"/>
   <deletedItems id="_Y3ClgLexEeaWCLTqNH9ydw" path="Connections/DB_Connections" type="JOBLET"/>
   <deletedItems id="_OHvmci3YEei0PPhX-qp-zA" path="Connections/DB_Connections" type="JOBLET"/>
+  <deletedItems id="_OHvmdC3YEei0PPhX-qp-zA" path="SetGlobalVars" type="JOBLET"/>
 </recyclebin:RecycleBin>
