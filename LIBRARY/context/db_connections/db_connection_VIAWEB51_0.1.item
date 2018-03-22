@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_twXLQC3eEeiwGcZMcVCHHw" confirmationNeeded="false" name="Default">
+    <contextParameter xmi:id="_twXLQS3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_AdditionalParams" prompt="VIAWEB51_AdditionalParams?" promptNeeded="false" type="id_String" value="noDatetimeStringSync=true"/>
+    <contextParameter xmi:id="_twXLQi3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Server" prompt="VIAWEB51_Server?" promptNeeded="false" type="id_String" value="VIAWEB51"/>
+    <contextParameter xmi:id="_twXLQy3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Port" prompt="VIAWEB51_Port?" promptNeeded="false" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_twXLRC3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Database" prompt="VIAWEB51_Database?" promptNeeded="false" type="id_String" value="ecom"/>
+    <contextParameter xmi:id="_twXLRS3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Login" prompt="VIAWEB51_Login?" promptNeeded="false" type="id_String" value="ecom"/>
+    <contextParameter xmi:id="_twXLRi3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Password" prompt="VIAWEB51_Password?" promptNeeded="false" type="id_Password" value="LeKgC3W5aG/i0I939YNoy7G3Q9ugL35m"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_twXLRy3eEeiwGcZMcVCHHw" confirmationNeeded="false" name="dev">
+    <contextParameter xmi:id="_twXLSC3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_AdditionalParams" prompt="VIAWEB51_AdditionalParams?" promptNeeded="false" type="id_String" value="noDatetimeStringSync=true"/>
+    <contextParameter xmi:id="_twXLSS3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Server" prompt="VIAWEB51_Server?" promptNeeded="false" type="id_String" value="VIAWEB51"/>
+    <contextParameter xmi:id="_twXLSi3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Port" prompt="VIAWEB51_Port?" promptNeeded="false" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_twXLSy3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Database" prompt="VIAWEB51_Database?" promptNeeded="false" type="id_String" value="ecom"/>
+    <contextParameter xmi:id="_twXLTC3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Login" prompt="VIAWEB51_Login?" promptNeeded="false" type="id_String" value="ecom"/>
+    <contextParameter xmi:id="_twXLTS3eEeiwGcZMcVCHHw" comment="" name="VIAWEB51_Password" prompt="VIAWEB51_Password?" promptNeeded="false" type="id_Password" value="LeKgC3W5aG/i0I939YNoy7G3Q9ugL35m"/>
+  </talendfile:ContextType>
+</xmi:XMI>

@@ -3061,6 +3061,50 @@
       <relatedItems xmi:id="_OQyNwi3YEei0PPhX-qp-zA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_OQyNwy3YEei0PPhX-qp-zA" id="StringHandler" version="Latest" type="routine"/>
     </ItemsRelations>
+    <ItemsRelations xmi:id="_ty7XEC3eEeiwGcZMcVCHHw">
+      <baseItem xmi:id="_ty7XES3eEeiwGcZMcVCHHw" id="_av30EFA7EeeDRt8FFhqMAw" version="0.1" type="joblet"/>
+      <relatedItems xmi:id="_ty7XEi3eEeiwGcZMcVCHHw" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XEy3eEeiwGcZMcVCHHw" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XFC3eEeiwGcZMcVCHHw" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XFS3eEeiwGcZMcVCHHw" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XFi3eEeiwGcZMcVCHHw" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XFy3eEeiwGcZMcVCHHw" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XGC3eEeiwGcZMcVCHHw" id="DqStringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XGS3eEeiwGcZMcVCHHw" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XGi3eEeiwGcZMcVCHHw" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XGy3eEeiwGcZMcVCHHw" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XHC3eEeiwGcZMcVCHHw" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XHS3eEeiwGcZMcVCHHw" id="DataQuality" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XHi3eEeiwGcZMcVCHHw" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XHy3eEeiwGcZMcVCHHw" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XIC3eEeiwGcZMcVCHHw" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XIS3eEeiwGcZMcVCHHw" id="DQTechnical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XIi3eEeiwGcZMcVCHHw" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XIy3eEeiwGcZMcVCHHw" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ty7XJC3eEeiwGcZMcVCHHw" id="LiveStateLogger" version="Latest" type="routine"/>
+    </ItemsRelations>
+    <ItemsRelations xmi:id="_ty_ogC3eEeiwGcZMcVCHHw">
+      <baseItem xmi:id="_tzAPkC3eEeiwGcZMcVCHHw" id="_sBVeYEtlEeeGtMHaKbP7Dg" version="0.1" type="joblet"/>
+      <relatedItems xmi:id="_tzAPkS3eEeiwGcZMcVCHHw" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPki3eEeiwGcZMcVCHHw" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPky3eEeiwGcZMcVCHHw" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPlC3eEeiwGcZMcVCHHw" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPlS3eEeiwGcZMcVCHHw" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPli3eEeiwGcZMcVCHHw" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPly3eEeiwGcZMcVCHHw" id="DqStringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPmC3eEeiwGcZMcVCHHw" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPmS3eEeiwGcZMcVCHHw" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPmi3eEeiwGcZMcVCHHw" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPmy3eEeiwGcZMcVCHHw" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPnC3eEeiwGcZMcVCHHw" id="DataQuality" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPnS3eEeiwGcZMcVCHHw" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPni3eEeiwGcZMcVCHHw" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPny3eEeiwGcZMcVCHHw" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPoC3eEeiwGcZMcVCHHw" id="DQTechnical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPoS3eEeiwGcZMcVCHHw" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPoi3eEeiwGcZMcVCHHw" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_tzAPoy3eEeiwGcZMcVCHHw" id="LiveStateLogger" version="Latest" type="routine"/>
+    </ItemsRelations>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAi0dEeiQfpBC8XoikA" id="org.talend.repository.model.migration.CleanFoldersMigrationTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
