@@ -3105,6 +3105,8 @@
       <relatedItems xmi:id="_tzAPoi3eEeiwGcZMcVCHHw" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_tzAPoy3eEeiwGcZMcVCHHw" id="LiveStateLogger" version="Latest" type="routine"/>
     </ItemsRelations>
+    <deletedFolders>process/PIM_00_TESTS/TESTS_Joblets/Connections</deletedFolders>
+    <deletedFolders>process/PIM_00_TESTS/TESTS_Joblets</deletedFolders>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAi0dEeiQfpBC8XoikA" id="org.talend.repository.model.migration.CleanFoldersMigrationTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
