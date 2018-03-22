@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_Sl4igC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_Sl4igS3UEeiSHNHsIP88gA" comment="" name="path_ssh_keys" prompt="path_ssh_keys?" promptNeeded="false" type="id_String" value="/home/talend/.ssh"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Sl4igi3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_Sl4igy3UEeiSHNHsIP88gA" comment="" name="path_ssh_keys" prompt="path_ssh_keys?" promptNeeded="false" type="id_String" value="/home/talend/.ssh"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Sl4ihC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_Sl4ihS3UEeiSHNHsIP88gA" comment="" name="path_ssh_keys" prompt="path_ssh_keys?" promptNeeded="false" type="id_String" value="/home/talend/.ssh"/>
+  </talendfile:ContextType>
+</xmi:XMI>

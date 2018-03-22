@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendMetadata:DatabaseConnection xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmi:id="_xNzcEOVcEeeSh8rUi3gK7g" name="OMS" id="_gpCpQOVcEeeSh8rUi3gK7g" label="OMS" DatabaseType="PostgreSQL" DriverClass="org.postgresql.Driver" URL="jdbc:postgresql://172.21.253.42:5432/OmsDB" dbVersionString="PRIOR_TO_V9" Port="5432" Username="FL-reporting" Password="U0kcsbmdF9NMMrNn/mVI3A==" ServerName="172.21.253.42" DatasourceName="" FileFieldName="" SID="OmsDB" SqlSynthax="SQL Syntax" DbmsId="postgres_id" ProductId="POSTGRESQL" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="">
+  <taggedValue xmi:id="_xNzcEeVcEeeSh8rUi3gK7g" tag="Is Conn Need Reload" value="false"/>
+  <taggedValue xmi:id="_xRzLQOVcEeeSh8rUi3gK7g" tag="package filter" value=""/>
+  <parameters xmi:id="_xNzcEuVcEeeSh8rUi3gK7g" key="CONN_PARA_KEY_USERNAME" value="FL-reporting"/>
+</TalendMetadata:DatabaseConnection>

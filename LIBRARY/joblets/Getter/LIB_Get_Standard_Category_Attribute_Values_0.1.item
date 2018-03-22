@@ -1,0 +1,1131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:TalendProperties="http://www.talend.org/properties" xmlns:model="http://www.talend.com/joblet.ecore">
+  <model:JobletProcess defaultContext="Default">
+    <context confirmationNeeded="false" name="Default"/>
+    <parameters>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0"/>
+      <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value=""/>
+      <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="false"/>
+      <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="false"/>
+      <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+      <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true"/>
+      <elementParameter field="ICON_SELECTION" name="ICONSELECTION" value=""/>
+      <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+      <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false"/>
+      <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false"/>
+      <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;C:/talend/5.6.1/studio/workspace/in.csv&quot;"/>
+      <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;"/>
+      <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value=""/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="ORACLE_11"/>
+      <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT"/>
+      <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="0RMsyjmybrE="/>
+      <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
+      <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning"/>
+      <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning"/>
+      <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false"/>
+      <elementParameter field="CHECK" name="DISABLE_ERROR" value="false"/>
+      <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="true"/>
+      <elementParameter field="CHECK" name="DISABLE_INFO" value="true"/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value=""/>
+      <elementParameter field="CHECK" name="HEADER_ENABLED" value="false"/>
+      <elementParameter field="TEXT" name="HEADER_LIBRARY" value=""/>
+      <elementParameter field="TEXT" name="HEADER_CODE" value=""/>
+      <elementParameter field="TEXT" name="HEADER_IMPORT" value=""/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value=""/>
+      <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false"/>
+      <elementParameter field="TEXT" name="FOOTER_LIBRARY" value=""/>
+      <elementParameter field="TEXT" name="FOOTER_CODE" value=""/>
+      <elementParameter field="TEXT" name="FOOTER_IMPORT" value=""/>
+      <routinesParameter id="_CsmxYJTWEeSUJdFPAQhTSg" name="DQTechnical"/>
+      <routinesParameter id="_COstYJTWEeSUJdFPAQhTSg" name="DataOperation"/>
+      <routinesParameter id="_CnZhQJTWEeSUJdFPAQhTSg" name="DataQuality"/>
+      <routinesParameter id="_Cp7Q0JTWEeSUJdFPAQhTSg" name="DqStringHandling"/>
+      <routinesParameter id="_CTwzkJTWEeSUJdFPAQhTSg" name="Mathematical"/>
+      <routinesParameter id="_CWleEJTWEeSUJdFPAQhTSg" name="Numeric"/>
+      <routinesParameter id="_CZj5kJTWEeSUJdFPAQhTSg" name="Relational"/>
+      <routinesParameter id="_CvIg8JTWEeSUJdFPAQhTSg" name="SQLike"/>
+      <routinesParameter id="_CciVEJTWEeSUJdFPAQhTSg" name="StringHandling"/>
+      <routinesParameter id="_CfEEoJTWEeSUJdFPAQhTSg" name="TalendDataGenerator"/>
+      <routinesParameter id="_ChvlMJTWEeSUJdFPAQhTSg" name="TalendDate"/>
+      <routinesParameter id="_CkuAsJTWEeSUJdFPAQhTSg" name="TalendString"/>
+      <routinesParameter id="_ioK_cLkPEeSwlpTToLATVQ" name="DateParser"/>
+      <routinesParameter id="_Vs6N4MJaEeS2_ex-gnTiYg" name="StringCapitalizer"/>
+      <routinesParameter id="_FS9EEPMGEeSBQq2Gps0TJg" name="StringHandler"/>
+    </parameters>
+    <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="608" posY="160">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="EXTERNAL" name="MAP" value=""/>
+      <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+      <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+      <elementParameter field="IMAGE" name="PREVIEW" value="_QBVPYAN6EeWUxMKVdCXe6Q-tMap_1-PREVIEW.bmp"/>
+      <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
+      <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false"/>
+      <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+      <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="false"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" name="out">
+        <column comment="" key="true" length="19" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="true" length="3" name="banner_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="pa_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" name="pa_value" nullable="false" pattern="" sourceType="" type="id_String" usefulColumn="true"/>
+      </metadata>
+      <metadata connector="FLOW" name="log">
+        <column comment="" key="true" length="10" name="category_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="pa_id" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="id" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="20" name="v_column" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+        <column comment="" key="true" length="10" name="id_1" nullable="true" originalDbColumnName="id" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" name="banner" nullable="true" pattern="" sourceType="" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" name="is_localizable_or_translatable" nullable="true" pattern="" sourceType="" type="id_Boolean" usefulColumn="true"/>
+        <column comment="" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="for now for LOCALIZABLE PREDEFINED attributes only !" key="false" length="5" name="locale_id_1" nullable="true" originalDbColumnName="locale_id" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" defaultValue="0" key="false" length="1" name="is_predefined" nullable="true" pattern="" precision="0" sourceType="BIT" type="id_Boolean" originalLength="1" usefulColumn="true"/>
+        <column comment="" key="false" name="value" nullable="true" pattern="" sourceType="" type="id_String" usefulColumn="true"/>
+      </metadata>
+      <nodeData xsi:type="TalendMapper:MapperData">
+        <uiProperties/>
+        <varTables sizeState="INTERMEDIATE" name="Var" minimized="true">
+          <mapperTableEntries name="description_text_locale_1" expression="&quot;Pep Guardiolas neueste taktische Variante hielt zwar lediglich 18 Minuten lang an, war aber schon extrem vielversprechend. Denn als Arjen Robben nach einem akrobatischen Torabschluss auf dem Rücken aufkam und sich einen Nerv einklemmte, musste er ausgewechselt werden.&quot;" type="id_String"/>
+          <mapperTableEntries name="description_text_locale_6" expression="&quot;Terwijl tactische laatste versie Pep Guardiola's duurde slechts 18 minuten, maar was zeer veelbelovend. Want toen Arjen Robben na een acrobatische Pits ontstond op haar rug en kreeg vastgelopen een zenuw, moest hij worden vervangen.&quot;" type="id_String"/>
+          <mapperTableEntries name="description_text_locale_8" expression="&quot;Tandis que la version la plus récente tactique de Pep Guardiola n'a duré que 18 minutes, mais était extrêmement prometteur. Car quand Arjen Robben après un Pits acrobatiques se leva sur son dos et se est coincé un nerf, il a dû être remplacé.&quot;" type="id_String"/>
+          <mapperTableEntries name="description_text_locale_14" expression="&quot;While Pep Guardiola's tactical latest version lasted only 18 minutes, but was extremely promising. For when Arjen Robben after an acrobatic Pits arose on her back and got jammed a nerve, he had to be replaced.&quot;" type="id_String"/>
+        </varTables>
+        <outputTables sizeState="INTERMEDIATE" name="out">
+          <mapperTableEntries name="category_id" expression="input.category_id " type="id_Long"/>
+          <mapperTableEntries name="locale_id" expression="input.locale_id " type="id_Short" nullable="true"/>
+          <mapperTableEntries name="banner_id" expression="input.banner_id " type="id_Short" nullable="true"/>
+          <mapperTableEntries name="pa_id" expression="input.pa_id " type="id_Integer"/>
+          <mapperTableEntries name="pa_value" expression="(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_double&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_double) ? joined_category_attribute_values.v_double.toString()&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_datetime&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_datetime) ? joined_category_attribute_values.v_datetime.toString()&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_int&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_int) ? joined_category_attribute_values.v_int.toString()&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_varchar&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_varchar) ? joined_category_attribute_values.v_varchar&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_text&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_text) ? joined_category_attribute_values.v_text.toString()&#xD;&#xA;&#xD;&#xA;:&quot;&quot; " type="id_String"/>
+        </outputTables>
+        <outputTables sizeState="INTERMEDIATE" name="log">
+          <mapperTableEntries name="category_id" expression="input.category_id " type="id_Long" nullable="true"/>
+          <mapperTableEntries name="pa_id" expression="input.pa_id " type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="id" expression="pa.id " type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="v_column" expression="value_type.v_column " type="id_String" nullable="true"/>
+          <mapperTableEntries name="id_1" expression="joined_category_attribute_values.av_id " type="id_Long" nullable="true"/>
+          <mapperTableEntries name="banner" expression="pa.is_banner_specific == false ? null : input.banner_id" type="id_Short" nullable="true"/>
+          <mapperTableEntries name="is_localizable_or_translatable" expression="pa.is_localizable || pa.is_translatable" type="id_Boolean" nullable="true"/>
+          <mapperTableEntries name="locale_id" expression="pa.is_localizable == false &amp;&amp; pa.is_translatable == false ? null : input.locale_id " type="id_Short" nullable="true"/>
+          <mapperTableEntries name="locale_id_1" expression="joined_category_attribute_values.locale_id " type="id_Short" nullable="true"/>
+          <mapperTableEntries name="is_predefined" expression="pa.is_predefined " type="id_Boolean" nullable="true"/>
+          <mapperTableEntries name="value" expression="(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_double&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_double) ? joined_category_attribute_values.v_double.toString()&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_datetime&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_datetime) ? joined_category_attribute_values.v_datetime.toString()&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_int&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_int) ? joined_category_attribute_values.v_int.toString()&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_varchar&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_varchar) ? joined_category_attribute_values.v_varchar&#xD;&#xA;:(pa.is_predefined == false &amp;&amp; StringHandling.INDEX(value_type.v_column,&quot;v_text&quot;) != -1) &amp;&amp; !Relational.ISNULL(joined_category_attribute_values.v_text) ? joined_category_attribute_values.v_text.toString()&#xD;&#xA;&#xD;&#xA;:&quot;&quot; " type="id_String" nullable="true"/>
+        </outputTables>
+        <inputTables sizeState="INTERMEDIATE" name="input" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+          <mapperTableEntries name="category_id" type="id_Long"/>
+          <mapperTableEntries name="locale_id" type="id_Short" nullable="true"/>
+          <mapperTableEntries name="banner_id" type="id_Short" nullable="true"/>
+          <mapperTableEntries name="pa_id" type="id_Integer"/>
+        </inputTables>
+        <inputTables sizeState="INTERMEDIATE" name="pa" minimized="true" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+          <mapperTableEntries name="id" expression="input.pa_id " type="id_Integer"/>
+          <mapperTableEntries name="_class" expression="&quot;C&quot;" type="id_Object"/>
+          <mapperTableEntries name="value_type_id" expression="" type="id_String"/>
+          <mapperTableEntries name="input_type" type="id_Object"/>
+          <mapperTableEntries name="maxlen" type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="group_id" type="id_Long" nullable="true"/>
+          <mapperTableEntries name="group_pos" type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="is_localizable" type="id_Boolean"/>
+          <mapperTableEntries name="is_translatable" type="id_Boolean"/>
+          <mapperTableEntries name="is_banner_specific" expression="" type="id_Boolean"/>
+          <mapperTableEntries name="is_predefined" expression="false" type="id_Boolean"/>
+          <mapperTableEntries name="matchable_property_type" type="id_Object" nullable="true"/>
+          <mapperTableEntries name="identifier" type="id_String"/>
+          <mapperTableEntries name="created_at" type="id_Date"/>
+          <mapperTableEntries name="updated_at" expression="" type="id_Date"/>
+          <mapperTableEntries name="deleted_at" type="id_Date" nullable="true"/>
+        </inputTables>
+        <inputTables sizeState="INTERMEDIATE" name="value_type" minimized="true" activateCondensedTool="true" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+          <mapperTableEntries name="id" expression="pa.value_type_id " type="id_String" operator="="/>
+          <mapperTableEntries name="identifier" expression="" type="id_String"/>
+          <mapperTableEntries name="v_column" type="id_String"/>
+          <mapperTableEntries name="created_at" type="id_Date"/>
+          <mapperTableEntries name="updated_at" type="id_Date"/>
+          <mapperTableEntries name="deleted_at" type="id_Date" nullable="true"/>
+        </inputTables>
+        <inputTables sizeState="INTERMEDIATE" name="joined_category_attribute_values" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+          <mapperTableEntries name="category_id" expression="input.category_id " type="id_Long" operator="="/>
+          <mapperTableEntries name="locale_id" expression="pa.is_localizable || pa.is_translatable ?  input.locale_id : null" type="id_Short" nullable="true" operator="="/>
+          <mapperTableEntries name="attr_id" expression="input.pa_id " type="id_Integer" operator="="/>
+          <mapperTableEntries name="av_id" type="id_Long" nullable="true"/>
+          <mapperTableEntries name="value_pos" expression="" type="id_Short"/>
+          <mapperTableEntries name="v_int" type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="v_double" type="id_Double" nullable="true"/>
+          <mapperTableEntries name="v_datetime" type="id_Date" nullable="true"/>
+          <mapperTableEntries name="v_varchar" type="id_String" nullable="true"/>
+          <mapperTableEntries name="v_text" type="id_String" nullable="true"/>
+        </inputTables>
+      </nodeData>
+    </node>
+    <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="352" posY="256">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_1"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
+      <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
+      <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
+      <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
+      <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
+      <elementParameter field="TEXT" name="TYPE" value="MySQL"/>
+      <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
+      <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_ghtMkOdOEeScF597AJkvAw - pim_attribute"/>
+      <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute&quot;"/>
+      <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+      <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+      <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute`.`id`, &#xA;  `pim_attribute`.`class`, &#xA;  `pim_attribute`.`value_type_id`, &#xA;  `pim_attribute`.`input_type`, &#xA;  `pim_attribute`.`maxlen`, &#xA;  `pim_attribute`.`group_id`, &#xA;  `pim_attribute`.`group_pos`, &#xA;  `pim_attribute`.`is_localizable`, &#xA;  `pim_attribute`.`is_translatable`, &#xA;  `pim_attribute`.`is_banner_specific`, &#xA;  `pim_attribute`.`is_predefined`, &#xA;  `pim_attribute`.`matchable_property_type`, &#xA;  `pim_attribute`.`identifier`, &#xA;  `pim_attribute`.`created_at`, &#xA;  `pim_attribute`.`updated_at`, &#xA;  `pim_attribute`.`deleted_at`&#xA;FROM `pim_attribute` &quot;"/>
+      <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+      <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+      <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
+      <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+      <elementParameter field="TABLE" name="TRIM_COLUMN">
+        <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="_class"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="value_type_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="input_type"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="maxlen"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="group_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="group_pos"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="is_localizable"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="is_translatable"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="is_banner_specific"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="is_predefined"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="matchable_property_type"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="identifier"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="deleted_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="LABEL" value="pim_attribute"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" label="pim_attribute" name="tMysqlInput_1">
+        <column comment="" key="true" length="5" name="id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="attribute class: (C)ategory | (P)roduct" key="false" length="2" name="_class" nullable="false" originalDbColumnName="class" pattern="" precision="0" sourceType="BLOB" type="id_Object" usefulColumn="true">
+          <additionalField key="Comment" value="attribute class: (C)ategory | (P)roduct"/>
+        </column>
+        <column comment="value type: (C)urrency | (D)ate | (D)ate(T)ime | (T)ime | (F)loat=double | (I)nt | (B)oolean | (L)ink | (T)e(X)t | (V)archar" key="false" length="2" name="value_type_id" nullable="false" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value="value type: (C)urrency | (D)ate | (D)ate(T)ime | (T)ime | (F)loat=double | (I)nt | (B)oolean | (L)ink | (T)e(X)t | (V)archar"/>
+        </column>
+        <column comment="form input type: (T)ext | text(A)rea | (S)elect | (C)heckbox | (R)adio | (D)ate(P)icker" key="false" length="2" name="input_type" nullable="false" pattern="" precision="0" sourceType="BLOB" type="id_Object" usefulColumn="true">
+          <additionalField key="Comment" value="form input type: (T)ext | text(A)rea | (S)elect | (C)heckbox | (R)adio | (D)ate(P)icker"/>
+        </column>
+        <column comment="" key="false" length="10" name="maxlen" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="group_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="group_pos" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="0" key="false" length="1" name="is_localizable" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" originalLength="1" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="0" key="false" length="1" name="is_translatable" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" originalLength="1" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="0" key="false" length="1" name="is_banner_specific" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" originalLength="1" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="0" key="false" length="1" name="is_predefined" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" originalLength="1" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="matchable property type: (C)olor | (F)lavor | (M)aterial | (V)ariation(A)ttributes" key="false" length="2" name="matchable_property_type" nullable="true" pattern="" precision="0" sourceType="BLOB" type="id_Object" usefulColumn="true">
+          <additionalField key="Comment" value="matchable property type: (C)olor | (F)lavor | (M)aterial | (V)ariation(A)ttributes"/>
+        </column>
+        <column comment="" key="false" length="250" name="identifier" nullable="false" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="created_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="updated_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="19" name="deleted_at" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+      </metadata>
+    </node>
+    <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="864" posY="256">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_4"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
+      <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
+      <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
+      <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
+      <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
+      <elementParameter field="TEXT" name="TYPE" value="MySQL"/>
+      <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
+      <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_ghtMkOdOEeScF597AJkvAw - com_value_type"/>
+      <elementParameter field="DBTABLE" name="TABLE" value="&quot;com_value_type&quot;"/>
+      <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+      <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+      <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `com_value_type`.`id`, &#xA;  `com_value_type`.`identifier`, &#xA;  `com_value_type`.`v_column`, &#xA;  `com_value_type`.`created_at`, &#xA;  `com_value_type`.`updated_at`, &#xA;  `com_value_type`.`deleted_at`&#xA;FROM `com_value_type`&quot;"/>
+      <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+      <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+      <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
+      <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+      <elementParameter field="TABLE" name="TRIM_COLUMN">
+        <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="identifier"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_column"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="deleted_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="LABEL" value="com_value_type"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" label="com_value_type" name="tMysqlInput_4">
+        <column comment="value type: (C)urrency | (D)ate | (D)ate(T)ime | (T)ime | (F)loat=double | (I)nt | (B)oolean | (L)ink | (T)e(X)t | (V)archar" key="true" length="2" name="id" nullable="false" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value="value type: (C)urrency | (D)ate | (D)ate(T)ime | (T)ime | (F)loat=double | (I)nt | (B)oolean | (L)ink | (T)e(X)t | (V)archar"/>
+        </column>
+        <column comment="" key="false" length="45" name="identifier" nullable="false" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="20" name="v_column" nullable="false" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="created_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="updated_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="19" name="deleted_at" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+      </metadata>
+    </node>
+    <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="448" posY="480">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_5"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
+      <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
+      <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
+      <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
+      <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
+      <elementParameter field="TEXT" name="TYPE" value="MySQL"/>
+      <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
+      <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_ghtMkOdOEeScF597AJkvAw - pim_attribute_value_category_mm"/>
+      <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute_value_category_mm&quot;"/>
+      <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+      <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+      <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute_value_category_mm`.`id`, &#xA;  `pim_attribute_value_category_mm`.`category_id`, &#xA;  `pim_attribute_value_category_mm`.`locale_id`, &#xA;  `pim_attribute_value_category_mm`.`apv_id`, &#xA;  `pim_attribute_value_category_mm`.`av_id`, &#xA;  `pim_attribute_value_category_mm`.`value_pos`, &#xA;  `pim_attribute_value_category_mm`.`created_at`, &#xA;  `pim_attribute_value_category_mm`.`updated_at`&#xA;FROM `pim_attribute_value_category_mm`&quot;"/>
+      <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+      <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+      <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
+      <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+      <elementParameter field="TABLE" name="TRIM_COLUMN">
+        <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="apv_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="av_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="value_pos"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="LABEL" value="pim_attribute_value_category_mm"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" label="pim_attribute_value_category_mm" name="tMysqlInput_5">
+        <column comment="" key="true" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="for now for LOCALIZABLE PREDEFINED attributes only !" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
+          <additionalField key="Comment" value="for now for LOCALIZABLE PREDEFINED attributes only !"/>
+        </column>
+        <column comment="" key="false" length="10" name="apv_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="av_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="1" key="false" length="5" name="value_pos" nullable="false" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="created_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="updated_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+      </metadata>
+    </node>
+    <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="608" posY="352">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_2"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="EXTERNAL" name="MAP" value=""/>
+      <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+      <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+      <elementParameter field="IMAGE" name="PREVIEW" value="_QBVPYAN6EeWUxMKVdCXe6Q-tMap_2-PREVIEW.bmp"/>
+      <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
+      <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false"/>
+      <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+      <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="false"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" name="joined_category_attribute_values">
+        <column comment="" key="false" length="10" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="for now for LOCALIZABLE PREDEFINED attributes only !" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" length="5" name="attr_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="10" name="av_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" defaultValue="1" key="false" length="5" name="value_pos" nullable="false" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" length="10" name="v_int" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="22" name="v_double" nullable="true" pattern="" precision="0" sourceType="DOUBLE" type="id_Double" usefulColumn="true"/>
+        <column comment="" key="false" length="19" name="v_datetime" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="v_varchar" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+        <column comment="" key="false" length="65535" name="v_text" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+      </metadata>
+      <metadata connector="FLOW" name="out1">
+        <column comment="" key="false" length="10" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="for now for LOCALIZABLE PREDEFINED attributes only !" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" length="5" name="attr_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="10" name="av_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" defaultValue="1" key="false" length="5" name="value_pos" nullable="false" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" length="10" name="v_int" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="22" name="v_double" nullable="true" pattern="" precision="0" sourceType="DOUBLE" type="id_Double" usefulColumn="true"/>
+        <column comment="" key="false" length="19" name="v_datetime" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="v_varchar" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+        <column comment="" key="false" length="65535" name="v_text" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+      </metadata>
+      <nodeData xsi:type="TalendMapper:MapperData">
+        <uiProperties/>
+        <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
+        <outputTables sizeState="INTERMEDIATE" name="joined_category_attribute_values">
+          <mapperTableEntries name="category_id" expression="pavc_mm.category_id " type="id_Long"/>
+          <mapperTableEntries name="locale_id" expression="pav.locale_id " type="id_Short" nullable="true"/>
+          <mapperTableEntries name="attr_id" expression="pav.attr_id " type="id_Integer"/>
+          <mapperTableEntries name="av_id" expression="pavc_mm.av_id " type="id_Long" nullable="true"/>
+          <mapperTableEntries name="value_pos" expression="pavc_mm.value_pos " type="id_Short"/>
+          <mapperTableEntries name="v_int" expression="pav.v_int " type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="v_double" expression="pav.v_double " type="id_Double" nullable="true"/>
+          <mapperTableEntries name="v_datetime" expression="pav.v_datetime " type="id_Date" nullable="true"/>
+          <mapperTableEntries name="v_varchar" expression="pav.v_varchar " type="id_String" nullable="true"/>
+          <mapperTableEntries name="v_text" expression="pav.v_text " type="id_String" nullable="true"/>
+        </outputTables>
+        <outputTables sizeState="INTERMEDIATE" name="out1">
+          <mapperTableEntries name="category_id" expression="pavc_mm.category_id " type="id_Long"/>
+          <mapperTableEntries name="locale_id" expression="pav.locale_id " type="id_Short" nullable="true"/>
+          <mapperTableEntries name="attr_id" expression="pav.attr_id " type="id_Integer"/>
+          <mapperTableEntries name="av_id" expression="pavc_mm.av_id " type="id_Long" nullable="true"/>
+          <mapperTableEntries name="value_pos" expression="pavc_mm.value_pos " type="id_Short"/>
+          <mapperTableEntries name="v_int" expression="pav.v_int " type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="v_double" expression="pav.v_double " type="id_Double" nullable="true"/>
+          <mapperTableEntries name="v_datetime" expression="pav.v_datetime " type="id_Date" nullable="true"/>
+          <mapperTableEntries name="v_varchar" expression="pav.v_varchar " type="id_String" nullable="true"/>
+          <mapperTableEntries name="v_text" expression="pav.v_text " type="id_String" nullable="true"/>
+        </outputTables>
+        <inputTables sizeState="INTERMEDIATE" name="pavc_mm" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+          <mapperTableEntries name="id" type="id_Long"/>
+          <mapperTableEntries name="category_id" type="id_Long"/>
+          <mapperTableEntries name="locale_id" type="id_Short" nullable="true"/>
+          <mapperTableEntries name="apv_id" type="id_Long" nullable="true"/>
+          <mapperTableEntries name="av_id" type="id_Long" nullable="true"/>
+          <mapperTableEntries name="value_pos" type="id_Short"/>
+          <mapperTableEntries name="created_at" type="id_Date"/>
+          <mapperTableEntries name="updated_at" type="id_Date"/>
+        </inputTables>
+        <inputTables sizeState="INTERMEDIATE" name="pav" activateCondensedTool="true" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE" innerJoin="true">
+          <mapperTableEntries name="id" expression="pavc_mm.av_id " type="id_Long" operator="="/>
+          <mapperTableEntries name="attr_id" type="id_Integer"/>
+          <mapperTableEntries name="banner_id" type="id_Short" nullable="true"/>
+          <mapperTableEntries name="locale_id" type="id_Short" nullable="true"/>
+          <mapperTableEntries name="v_int" type="id_Integer" nullable="true"/>
+          <mapperTableEntries name="v_double" type="id_Double" nullable="true"/>
+          <mapperTableEntries name="v_datetime" type="id_Date" nullable="true"/>
+          <mapperTableEntries name="v_varchar" type="id_String" nullable="true"/>
+          <mapperTableEntries name="v_text" type="id_String" nullable="true"/>
+          <mapperTableEntries name="created_at" type="id_Date"/>
+          <mapperTableEntries name="updated_at" type="id_Date"/>
+          <mapperTableEntries name="_pb_id" type="id_Long" nullable="true"/>
+          <mapperTableEntries name="_p_id" type="id_Long" nullable="true"/>
+          <mapperTableEntries name="_pi_id" type="id_Long" nullable="true"/>
+        </inputTables>
+      </nodeData>
+    </node>
+    <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="736" posY="480">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_3"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
+      <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
+      <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
+      <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
+      <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
+      <elementParameter field="TEXT" name="TYPE" value="MySQL"/>
+      <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
+      <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_ghtMkOdOEeScF597AJkvAw - pim_attribute_value"/>
+      <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute_value&quot;"/>
+      <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+      <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+      <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute_value`.`id`, &#xA;  `pim_attribute_value`.`attr_id`, &#xA;  `pim_attribute_value`.`banner_id`, &#xA;  `pim_attribute_value`.`locale_id`, &#xA;  `pim_attribute_value`.`v_int`, &#xA;  `pim_attribute_value`.`v_double`, &#xA;  `pim_attribute_value`.`v_datetime`, &#xA;  `pim_attribute_value`.`v_varchar`, &#xA;  `pim_attribute_value`.`v_text`, &#xA;  `pim_attribute_value`.`created_at`, &#xA;  `pim_attribute_value`.`updated_at`, &#xA;  `pim_attribute_value`.`_pb_id`, &#xA;  `pim_attribute_value`.`_p_id`, &#xA;  `pim_attribute_value`.`_pi_id`&#xA;FROM `pim_attribute_value`&quot;"/>
+      <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+      <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+      <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
+      <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+      <elementParameter field="TABLE" name="TRIM_COLUMN">
+        <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="attr_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="banner_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_int"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_double"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_datetime"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_varchar"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_text"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="_pb_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="_p_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="_pi_id"/>
+        <elementValue elementRef="TRIM" value="false"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="LABEL" value="pim_attribute_value"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" label="pim_attribute_value" name="tMysqlInput_3">
+        <column comment="" key="true" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="5" name="attr_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="3" name="banner_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="v_int" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="22" name="v_double" nullable="true" pattern="" precision="0" sourceType="DOUBLE" type="id_Double" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="19" name="v_datetime" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="255" name="v_varchar" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="65535" name="v_text" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="created_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" defaultValue="'0000-00-00 00:00:00'" key="false" length="19" name="updated_at" nullable="false" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="_pb_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="_p_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="false" length="10" name="_pi_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+      </metadata>
+    </node>
+    <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="800" posY="352">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_2"/>
+      <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="RADIO" name="BASIC_MODE" value="true"/>
+      <elementParameter field="RADIO" name="TABLE_PRINT" value="false"/>
+      <elementParameter field="RADIO" name="VERTICAL" value="false"/>
+      <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true"/>
+      <elementParameter field="RADIO" name="PRINT_LABEL" value="false"/>
+      <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false"/>
+      <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;"/>
+      <elementParameter field="CHECK" name="PRINT_HEADER" value="false"/>
+      <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false"/>
+      <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false"/>
+      <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false"/>
+      <elementParameter field="TABLE" name="LENGTHS">
+        <elementValue elementRef="SCHEMA_COLUMN" value="category_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="locale_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="attr_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="av_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="value_pos"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_int"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_double"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_datetime"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_varchar"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_text"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="false"/>
+      <metadata connector="FLOW" name="tLogRow_2">
+        <column comment="" key="false" length="10" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="for now for LOCALIZABLE PREDEFINED attributes only !" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" length="5" name="attr_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="10" name="av_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" defaultValue="1" key="false" length="5" name="value_pos" nullable="false" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" length="10" name="v_int" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="22" name="v_double" nullable="true" pattern="" precision="0" sourceType="DOUBLE" type="id_Double" usefulColumn="true"/>
+        <column comment="" key="false" length="19" name="v_datetime" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="v_varchar" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+        <column comment="" key="false" length="65535" name="v_text" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+      </metadata>
+    </node>
+    <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="608" posY="32">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_1"/>
+      <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\talend\5.6.1\studio\configuration\lib\java"/>
+      <elementParameter field="RADIO" name="BASIC_MODE" value="true"/>
+      <elementParameter field="RADIO" name="TABLE_PRINT" value="false"/>
+      <elementParameter field="RADIO" name="VERTICAL" value="false"/>
+      <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true"/>
+      <elementParameter field="RADIO" name="PRINT_LABEL" value="false"/>
+      <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false"/>
+      <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;"/>
+      <elementParameter field="CHECK" name="PRINT_HEADER" value="false"/>
+      <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false"/>
+      <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false"/>
+      <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false"/>
+      <elementParameter field="TABLE" name="LENGTHS">
+        <elementValue elementRef="SCHEMA_COLUMN" value="category_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="pa_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="v_column"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="id_1"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="banner"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="is_localizable_or_translatable"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="locale_id"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="locale_id_1"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="is_predefined"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="value"/>
+        <elementValue elementRef="LENGTH" value="10"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="false"/>
+      <metadata connector="FLOW" name="tLogRow_1">
+        <column comment="" key="true" length="10" name="category_id" nullable="true" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="pa_id" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="id" nullable="true" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" length="20" name="v_column" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" usefulColumn="true"/>
+        <column comment="" key="true" length="10" name="id_1" nullable="true" originalDbColumnName="id" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" name="banner" nullable="true" pattern="" sourceType="" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="false" name="is_localizable_or_translatable" nullable="true" pattern="" sourceType="" type="id_Boolean" usefulColumn="true"/>
+        <column comment="" key="false" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="for now for LOCALIZABLE PREDEFINED attributes only !" key="false" length="5" name="locale_id_1" nullable="true" originalDbColumnName="locale_id" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" defaultValue="0" key="false" length="1" name="is_predefined" nullable="true" pattern="" precision="0" sourceType="BIT" type="id_Boolean" originalLength="1" usefulColumn="true"/>
+        <column comment="" key="false" name="value" nullable="true" pattern="" sourceType="" type="id_String" usefulColumn="true"/>
+      </metadata>
+    </node>
+    <connection connectorName="FLOW" label="input" lineStyle="0" metaname="INPUT_2" offsetLabelX="0" offsetLabelY="0" source="INPUT_2" target="tMap_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="pa_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="p_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="pi_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="input"/>
+    </connection>
+    <connection connectorName="FLOW" label="out" lineStyle="0" metaname="out" offsetLabelX="0" offsetLabelY="0" outputId="1" source="tMap_1" target="OUTPUT_2">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="pa_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="pa_value"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="p_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="pi_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="out"/>
+    </connection>
+    <connection connectorName="FLOW" label="log" lineStyle="0" metaname="log" offsetLabelX="0" offsetLabelY="0" outputId="2" source="tMap_1" target="tLogRow_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="is_localizable_or_translatable"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="p_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="banner"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="pi_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="is_predefined"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="value"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="id_1"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="pa_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="assignment_level"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="id_2"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_column"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id_1"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="log"/>
+    </connection>
+    <connection connectorName="FLOW" label="pa" lineStyle="8" metaname="tMysqlInput_1" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_1" target="tMap_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="_class"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="value_type_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="input_type"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="maxlen"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="group_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="group_pos"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="is_localizable"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="is_translatable"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="is_banner_specific"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="is_predefined"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="matchable_property_type"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="identifier"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="deleted_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pa"/>
+    </connection>
+    <connection connectorName="FLOW" label="value_type" lineStyle="8" metaname="tMysqlInput_4" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_4" target="tMap_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="identifier"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_column"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="deleted_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="value_type"/>
+    </connection>
+    <connection connectorName="FLOW" label="pavc_mm" lineStyle="0" metaname="tMysqlInput_5" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_5" target="tMap_2">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="apv_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="av_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="value_pos"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pavc_mm"/>
+    </connection>
+    <connection connectorName="FLOW" label="joined_category_attribute_values" lineStyle="8" metaname="joined_category_attribute_values" offsetLabelX="0" offsetLabelY="0" outputId="1" source="tMap_2" target="tMap_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="attr_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="av_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="value_pos"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_int"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_double"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_datetime"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_varchar"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_text"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="joined_category_attribute_values"/>
+    </connection>
+    <connection connectorName="FLOW" label="out1" lineStyle="0" metaname="out1" offsetLabelX="0" offsetLabelY="0" outputId="2" source="tMap_2" target="tLogRow_2">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="category_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="attr_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="av_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="value_pos"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_int"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_double"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_datetime"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_varchar"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_text"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="out1"/>
+    </connection>
+    <connection connectorName="FLOW" label="pav" lineStyle="8" metaname="tMysqlInput_3" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_3" target="tMap_2">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+        <elementValue elementRef="TRACE_COLUMN" value="id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="attr_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="locale_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_int"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_double"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_datetime"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_varchar"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="v_text"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="created_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="updated_at"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="_pb_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="_p_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+        <elementValue elementRef="TRACE_COLUMN" value="_pi_id"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pav"/>
+    </connection>
+    <subjob>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="INPUT_2"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240"/>
+      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
+    </subjob>
+    <subjob>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_2"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240"/>
+      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
+    </subjob>
+    <subjob>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_1"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240"/>
+      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
+    </subjob>
+    <jobletNodes componentName="INPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="320" posY="160" input="true">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="INPUT_2"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true"/>
+      <elementParameter field="CHECK" name="START" value="true"/>
+      <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <elementParameter field="CHECK" name="INFORMATION" value="false"/>
+      <elementParameter field="MEMO" name="COMMENT" value=""/>
+      <metadata connector="FLOW" name="INPUT_2">
+        <column comment="" key="true" length="19" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="true" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="true" length="3" name="banner_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+        <column comment="" key="true" length="5" name="pa_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
+          <additionalField key="Comment" value=""/>
+        </column>
+      </metadata>
+    </jobletNodes>
+    <jobletNodes componentName="OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="896" posY="160">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="OUTPUT_2"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="false"/>
+      <elementParameter field="CHECK" name="START" value="false"/>
+      <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <elementParameter field="CHECK" name="INFORMATION" value="false"/>
+      <elementParameter field="MEMO" name="COMMENT" value=""/>
+      <metadata connector="FLOW" name="OUTPUT_2">
+        <column comment="" key="true" length="19" name="category_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="locale_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="true" length="3" name="banner_id" nullable="true" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="true" length="5" name="pa_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true"/>
+        <column comment="" key="false" name="pa_value" nullable="false" pattern="" sourceType="" type="id_String" usefulColumn="true"/>
+      </metadata>
+    </jobletNodes>
+  </model:JobletProcess>
+  <TalendProperties:ByteArray innerContent="89504E470D0A1A0A0000000D4948445200000020000000200806000000737A7AF40000032C49444154789CC5975B4853711CC7BF1114410F3D48F510D45BD09B19E483B76A1084D9249D9897D49A9754EAC9A07A28A3B7E84AE55113350DCD4B8E5444F38268B99CBD88D10531422B2B3412F421EADBEF781CD8B6B3EDCC5983CF7E3B3BDB7E9FF3FB7FCF390C24F13F597C0A0F0F7FAFE27CF35F6E07FC0311FBF6CCE554623E5B01A34CA18C34EDFE955C81F280048C905D8FED795598CFAF06CF7781975E8045FD604E23682D0553CAF0D6F0121821AF1AB367EAC13BAFC1AA0F60D9047875143CFB0CCC7A02669483490A4602CA8080E5B81D7D1D2CB915E0CD5760E334D839073EFE0A968CCB2446C0DCA760429D4C4296254E41845E53DD0CF814A8414F619DD6D0F60D1CFC09B6CE6853B8FC123CD50DC637C91444E0A8826623021E71FDA2B5121F0B44E0864CE0C124D8F405AC9D026FBD012F4816AC9DE0E1063055041215F41A5902BF0432ABD09B5B035E7480D7C6C0DBD2F8BAC814CBF84F4B10532403A65A30DDC70402CEC0B14A5CB1DE07F365D44512BA737609DF73B0B00F3CDE0EC63E0263CAB50C1C519018F40CC8634D6639E633E4144C6F93D477688D936CE0213933A224A0C9D23C45C1ACB7A30E3803F2D81893BDA5E6440998269330CB721C7C28475D051E28D5469FA6602156C136A3A7A15F02533F2698DA14C6B08490FD96BB78671591938A469682DF6605E37B15348429D810F4EB80B3B95A97A61122AC8F2B8165F97A4BF362A147D81AB40C389B378EDDA3AF2392C6EB8422A152D8B1E20C1869EE22922B3884CD016720D0E64B026B851C41F12B03A12633D58F7AC39FC60E07A32593D443F66FF2980155A05D6EA47D9231FB24393A4D8ECF909FE6C8EF0BC605A47A44DD171919FDD92D036A83D512181EFE1B75BF5B06822560B76B02523934E4194F02869740BD2C7B12181CD404A4BA3130A061D95944E9D962580072CBC5B0E0F08E2AD0DFAF8F9BC0E20BFF9620DAD712F4F4681390AA8BDB120453A0AB4B1390AACB4A32E053A0A3431390AA4BC019F047A0AD4D1390BA486BAB3BAB9A019B4D1390AACBAA66A0B9591390AA8B6E069CD7FC5DF1058BB86E3B05BCFDD56A6860B429D44C15E7F5DF75DB63065C7EB05BC5CBF64AFF9CB6B865E07FF1073F036B3DCBCB274D0000000049454E44AE426082"/>
+</xmi:XMI>

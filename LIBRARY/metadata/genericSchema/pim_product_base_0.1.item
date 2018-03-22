@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_ZKT2EOXXEeWqWLTGdPaPSA" dataPackage="_ZKT2EeXXEeWqWLTGdPaPSA"/>
+  <TalendMetadata:GenericPackage xmi:id="_ZKT2EeXXEeWqWLTGdPaPSA" dataManager="_ZKT2EOXXEeWqWLTGdPaPSA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_ZKT2EuXXEeWqWLTGdPaPSA" id="_ZKSn8OXXEeWqWLTGdPaPSA" label="pim_product_base">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2E-XXEeWqWLTGdPaPSA" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
+        <initialValue xmi:id="_ZKT2FOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2FeXXEeWqWLTGdPaPSA" name="pb_type_id" label="pb_type_id" length="10" sourceType="BIGINT" talendType="id_Long">
+        <initialValue xmi:id="_ZKT2FuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2F-XXEeWqWLTGdPaPSA" name="pf_id" label="pf_id" length="5" sourceType="INT" talendType="id_Integer">
+        <initialValue xmi:id="_ZKT2GOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2GeXXEeWqWLTGdPaPSA" name="pc_id" label="pc_id" length="5" sourceType="INT" talendType="id_Integer">
+        <initialValue xmi:id="_ZKT2GuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2G-XXEeWqWLTGdPaPSA" name="pt_id" label="pt_id" length="5" sourceType="INT" talendType="id_Integer">
+        <initialValue xmi:id="_ZKT2HOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2HeXXEeWqWLTGdPaPSA" name="fl_sku_division" label="fl_sku_division" length="3" sourceType="SMALLINT" talendType="id_Short">
+        <initialValue xmi:id="_ZKT2HuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2H-XXEeWqWLTGdPaPSA" name="fl_sku_department" label="fl_sku_department" length="3" sourceType="SMALLINT" talendType="id_Short">
+        <initialValue xmi:id="_ZKT2IOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2IeXXEeWqWLTGdPaPSA" name="fl_ecomm_model" label="fl_ecomm_model" length="100" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_ZKT2IuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2I-XXEeWqWLTGdPaPSA" name="gender_id" label="gender_id" length="3" sourceType="SMALLINT" talendType="id_Short">
+        <initialValue xmi:id="_ZKT2JOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2JeXXEeWqWLTGdPaPSA" name="initial_gender_id" label="initial_gender_id" length="3" sourceType="SMALLINT" talendType="id_Short">
+        <initialValue xmi:id="_ZKT2JuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2J-XXEeWqWLTGdPaPSA" name="base_unit_id" label="base_unit_id" length="3" sourceType="SMALLINT" talendType="id_Short">
+        <initialValue xmi:id="_ZKT2KOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2KeXXEeWqWLTGdPaPSA" name="vendor_id" label="vendor_id" length="10" sourceType="BIGINT" talendType="id_Long">
+        <initialValue xmi:id="_ZKT2KuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2K-XXEeWqWLTGdPaPSA" name="brand_id" label="brand_id" length="10" sourceType="BIGINT" talendType="id_Long">
+        <initialValue xmi:id="_ZKT2LOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2LeXXEeWqWLTGdPaPSA" name="size_template_id" label="size_template_id" length="10" sourceType="BIGINT" talendType="id_Long">
+        <initialValue xmi:id="_ZKT2LuXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2L-XXEeWqWLTGdPaPSA" name="created_at" label="created_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;">
+        <initialValue xmi:id="_ZKT2MOXXEeWqWLTGdPaPSA" body="'0000-00-00 00:00:00'"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2MeXXEeWqWLTGdPaPSA" name="updated_at" label="updated_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;">
+        <initialValue xmi:id="_ZKT2MuXXEeWqWLTGdPaPSA" body="'0000-00-00 00:00:00'"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2M-XXEeWqWLTGdPaPSA" name="deleted_at" label="deleted_at" length="19" sourceType="DATETIME" talendType="id_Date" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;">
+        <initialValue xmi:id="_ZKT2NOXXEeWqWLTGdPaPSA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ZKT2NeXXEeWqWLTGdPaPSA" name="is_exportable" label="is_exportable" sourceType="BIT" talendType="id_Boolean" nullable="false">
+        <initialValue xmi:id="_ZKT2NuXXEeWqWLTGdPaPSA" body="'1'"/>
+      </feature>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

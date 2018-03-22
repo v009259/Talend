@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_SlEqMC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_SlEqMS3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Login" prompt="R2D2_OLReweAbf_Login?" promptNeeded="false" type="id_String" value="melanie.mende"/>
+    <contextParameter xmi:id="_SlEqMi3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Schema" prompt="R2D2_OLReweAbf_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_SlEqMy3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Server" prompt="R2D2_OLReweAbf_Server?" promptNeeded="false" type="id_String" value="R2D2"/>
+    <contextParameter xmi:id="_SlEqNC3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Port" prompt="R2D2_OLReweAbf_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SlEqNS3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_AdditionalParams" prompt="R2D2_OLReweAbf_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_SlEqNi3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Database" prompt="R2D2_OLReweAbf_Database?" promptNeeded="false" type="id_String" value="OLReweAbf"/>
+    <contextParameter xmi:id="_SlEqNy3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Password" prompt="R2D2_OLReweAbf_Password?" promptNeeded="false" type="id_Password" value="fPrZsh20PO6K1b+1Mng4qw=="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SlEqOC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_SlEqOS3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Login" prompt="R2D2_OLReweAbf_Login?" promptNeeded="false" type="id_String" value="melanie.mende"/>
+    <contextParameter xmi:id="_SlEqOi3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Schema" prompt="R2D2_OLReweAbf_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_SlEqOy3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Server" prompt="R2D2_OLReweAbf_Server?" promptNeeded="false" type="id_String" value="R2D2"/>
+    <contextParameter xmi:id="_SlEqPC3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Port" prompt="R2D2_OLReweAbf_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SlEqPS3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_AdditionalParams" prompt="R2D2_OLReweAbf_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_SlEqPi3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Database" prompt="R2D2_OLReweAbf_Database?" promptNeeded="false" type="id_String" value="OLReweAbf"/>
+    <contextParameter xmi:id="_SlEqPy3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Password" prompt="R2D2_OLReweAbf_Password?" promptNeeded="false" type="id_Password" value="fPrZsh20PO6K1b+1Mng4qw=="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SlEqQC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_SlEqQS3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Login" prompt="R2D2_OLReweAbf_Login?" promptNeeded="false" type="id_String" value="melanie.mende"/>
+    <contextParameter xmi:id="_SlEqQi3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Schema" prompt="R2D2_OLReweAbf_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_SlEqQy3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Server" prompt="R2D2_OLReweAbf_Server?" promptNeeded="false" type="id_String" value="10.144.201.175"/>
+    <contextParameter xmi:id="_SlEqRC3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Port" prompt="R2D2_OLReweAbf_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SlEqRS3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_AdditionalParams" prompt="R2D2_OLReweAbf_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_SlEqRi3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Database" prompt="R2D2_OLReweAbf_Database?" promptNeeded="false" type="id_String" value="OLReweAbf"/>
+    <contextParameter xmi:id="_SlEqRy3UEeiSHNHsIP88gA" comment="" name="R2D2_OLReweAbf_Password" prompt="R2D2_OLReweAbf_Password?" promptNeeded="false" type="id_Password" value="fPrZsh20PO6K1b+1Mng4qw=="/>
+  </talendfile:ContextType>
+</xmi:XMI>

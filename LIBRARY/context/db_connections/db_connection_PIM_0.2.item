@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_Skv6EC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_Skv6ES3UEeiSHNHsIP88gA" comment="" name="pim_Login" prompt="pim_Login?" promptNeeded="false" type="id_String" value="pim_talend_test"/>
+    <contextParameter xmi:id="_Skv6Ei3UEeiSHNHsIP88gA" comment="" name="pim_Password" prompt="pim_Password?" promptNeeded="false" type="id_Password" value="4eiF/uzr7y0c2tOszB8onTgZ7QV5OJEp8FqLlMOf5SrKjlaHd+FzQg=="/>
+    <contextParameter xmi:id="_Skv6Ey3UEeiSHNHsIP88gA" comment="" name="pim_Server" prompt="pim_Server?" promptNeeded="false" type="id_String" value="10.151.3.168"/>
+    <contextParameter xmi:id="_Skv6FC3UEeiSHNHsIP88gA" comment="" name="pim_Database" prompt="pim_Database?" promptNeeded="false" type="id_String" value="flec_test"/>
+    <contextParameter xmi:id="_Skv6FS3UEeiSHNHsIP88gA" comment="" name="pim_Port" prompt="pim_Port?" promptNeeded="false" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_Skv6Fi3UEeiSHNHsIP88gA" comment="" name="pim_AdditionalParams" prompt="pim_AdditionalParams?" promptNeeded="false" type="id_String" value="noDatetimeStringSync=true&amp;useUnicode=true&amp;characterEncoding=UTF-8"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Skv6Fy3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_Skv6GC3UEeiSHNHsIP88gA" comment="" name="pim_Login" prompt="pim_Login?" promptNeeded="false" type="id_String" value="pim_talend_production"/>
+    <contextParameter xmi:id="_Skv6GS3UEeiSHNHsIP88gA" comment="" name="pim_Password" prompt="pim_Password?" promptNeeded="false" type="id_Password" value="6bFF4iHIC9RIcsp4TA1NZ+B3/KoK6Se3hFcLCFSMVDev4AAyLkGXjA=="/>
+    <contextParameter xmi:id="_Skv6Gi3UEeiSHNHsIP88gA" comment="" name="pim_Server" prompt="pim_Server?" promptNeeded="false" type="id_String" value="10.151.3.168"/>
+    <contextParameter xmi:id="_Skv6Gy3UEeiSHNHsIP88gA" comment="" name="pim_Database" prompt="pim_Database?" promptNeeded="false" type="id_String" value="flec"/>
+    <contextParameter xmi:id="_Skv6HC3UEeiSHNHsIP88gA" comment="" name="pim_Port" prompt="pim_Port?" promptNeeded="false" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_Skv6HS3UEeiSHNHsIP88gA" comment="" name="pim_AdditionalParams" prompt="pim_AdditionalParams?" promptNeeded="false" type="id_String" value="noDatetimeStringSync=true&amp;useUnicode=true&amp;characterEncoding=UTF-8"/>
+  </talendfile:ContextType>
+</xmi:XMI>

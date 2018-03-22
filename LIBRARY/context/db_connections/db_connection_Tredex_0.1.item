@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_SlT6wC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_SlT6wS3UEeiSHNHsIP88gA" comment="" name="Tredex_Port" prompt="Tredex_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SlT6wi3UEeiSHNHsIP88gA" comment="" name="Tredex_Password" prompt="Tredex_Password?" promptNeeded="false" type="id_Password" value="KMegXXqM5eBkqGIT4+xL8A=="/>
+    <contextParameter xmi:id="_SlT6wy3UEeiSHNHsIP88gA" comment="" name="Tredex_Database" prompt="Tredex_Database?" promptNeeded="false" type="id_String" value="Tredex"/>
+    <contextParameter xmi:id="_SlT6xC3UEeiSHNHsIP88gA" comment="" name="Tredex_Schema" prompt="Tredex_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_SlT6xS3UEeiSHNHsIP88gA" comment="" name="Tredex_Login" prompt="Tredex_Login?" promptNeeded="false" type="id_String" value="TredexReader"/>
+    <contextParameter xmi:id="_SlT6xi3UEeiSHNHsIP88gA" comment="" name="Tredex_AdditionalParams" prompt="Tredex_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_SlT6xy3UEeiSHNHsIP88gA" comment="" name="Tredex_Server" prompt="Tredex_Server?" promptNeeded="false" type="id_String" value="srv-03a"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SlT6yC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_SlT6yS3UEeiSHNHsIP88gA" comment="" name="Tredex_Port" prompt="Tredex_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SlT6yi3UEeiSHNHsIP88gA" comment="" name="Tredex_Password" prompt="Tredex_Password?" promptNeeded="false" type="id_Password" value="KMegXXqM5eBkqGIT4+xL8A=="/>
+    <contextParameter xmi:id="_SlT6yy3UEeiSHNHsIP88gA" comment="" name="Tredex_Database" prompt="Tredex_Database?" promptNeeded="false" type="id_String" value="Tredex"/>
+    <contextParameter xmi:id="_SlT6zC3UEeiSHNHsIP88gA" comment="" name="Tredex_Schema" prompt="Tredex_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_SlT6zS3UEeiSHNHsIP88gA" comment="" name="Tredex_Login" prompt="Tredex_Login?" promptNeeded="false" type="id_String" value="TredexReader"/>
+    <contextParameter xmi:id="_SlT6zi3UEeiSHNHsIP88gA" comment="" name="Tredex_AdditionalParams" prompt="Tredex_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_SlT6zy3UEeiSHNHsIP88gA" comment="" name="Tredex_Server" prompt="Tredex_Server?" promptNeeded="false" type="id_String" value="srv-03a"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SlT60C3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_SlT60S3UEeiSHNHsIP88gA" comment="" name="Tredex_Port" prompt="Tredex_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SlT60i3UEeiSHNHsIP88gA" comment="" name="Tredex_Password" prompt="Tredex_Password?" promptNeeded="false" type="id_Password" value="KMegXXqM5eBkqGIT4+xL8A=="/>
+    <contextParameter xmi:id="_SlT60y3UEeiSHNHsIP88gA" comment="" name="Tredex_Database" prompt="Tredex_Database?" promptNeeded="false" type="id_String" value="Tredex"/>
+    <contextParameter xmi:id="_SlT61C3UEeiSHNHsIP88gA" comment="" name="Tredex_Schema" prompt="Tredex_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_SlT61S3UEeiSHNHsIP88gA" comment="" name="Tredex_Login" prompt="Tredex_Login?" promptNeeded="false" type="id_String" value="TredexReader"/>
+    <contextParameter xmi:id="_SlT61i3UEeiSHNHsIP88gA" comment="" name="Tredex_AdditionalParams" prompt="Tredex_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_SlT61y3UEeiSHNHsIP88gA" comment="" name="Tredex_Server" prompt="Tredex_Server?" promptNeeded="false" type="id_String" value="srv-03a"/>
+  </talendfile:ContextType>
+</xmi:XMI>

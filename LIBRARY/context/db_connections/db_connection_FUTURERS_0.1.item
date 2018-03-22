@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_SkgpgC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_SkgpgS3UEeiSHNHsIP88gA" comment="" name="FUTURERS_AdditionalParams" prompt="FUTURERS_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_Skgpgi3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Login" prompt="FUTURERS_Login?" promptNeeded="false" type="id_String" value="tredex"/>
+    <contextParameter xmi:id="_Skgpgy3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Port" prompt="FUTURERS_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SkgphC3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Password" prompt="FUTURERS_Password?" promptNeeded="false" type="id_Password" value="WZvOO9fOk9mjOud0KXBYjg=="/>
+    <contextParameter xmi:id="_SkgphS3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Database" prompt="FUTURERS_Database?" promptNeeded="false" type="id_String" value="FUTURERS"/>
+    <contextParameter xmi:id="_Skgphi3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Schema" prompt="FUTURERS_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_Skgphy3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Server" prompt="FUTURERS_Server?" promptNeeded="false" type="id_String" value="VIAFDE01.corp.footlocker.net"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SkgpiC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_SkgpiS3UEeiSHNHsIP88gA" comment="" name="FUTURERS_AdditionalParams" prompt="FUTURERS_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_Skgpii3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Login" prompt="FUTURERS_Login?" promptNeeded="false" type="id_String" value="tredex"/>
+    <contextParameter xmi:id="_Skgpiy3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Port" prompt="FUTURERS_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SkgpjC3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Password" prompt="FUTURERS_Password?" promptNeeded="false" type="id_Password" value="WZvOO9fOk9mjOud0KXBYjg=="/>
+    <contextParameter xmi:id="_SkgpjS3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Database" prompt="FUTURERS_Database?" promptNeeded="false" type="id_String" value="FUTURERS"/>
+    <contextParameter xmi:id="_Skgpji3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Schema" prompt="FUTURERS_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_Skgpjy3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Server" prompt="FUTURERS_Server?" promptNeeded="false" type="id_String" value="VIAFDE01.corp.footlocker.net"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SkgpkC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_SkgpkS3UEeiSHNHsIP88gA" comment="" name="FUTURERS_AdditionalParams" prompt="FUTURERS_AdditionalParams?" promptNeeded="false" type="id_String" value=""/>
+    <contextParameter xmi:id="_Skgpki3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Login" prompt="FUTURERS_Login?" promptNeeded="false" type="id_String" value="tredex"/>
+    <contextParameter xmi:id="_Skgpky3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Port" prompt="FUTURERS_Port?" promptNeeded="false" type="id_String" value="1433"/>
+    <contextParameter xmi:id="_SkgplC3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Password" prompt="FUTURERS_Password?" promptNeeded="false" type="id_Password" value="WZvOO9fOk9mjOud0KXBYjg=="/>
+    <contextParameter xmi:id="_SkgplS3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Database" prompt="FUTURERS_Database?" promptNeeded="false" type="id_String" value="FUTURERS"/>
+    <contextParameter xmi:id="_Skgpli3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Schema" prompt="FUTURERS_Schema?" promptNeeded="false" type="id_String" value="dbo"/>
+    <contextParameter xmi:id="_Skgply3UEeiSHNHsIP88gA" comment="" name="FUTURERS_Server" prompt="FUTURERS_Server?" promptNeeded="false" type="id_String" value="VIAFDE01.corp.footlocker.net"/>
+  </talendfile:ContextType>
+</xmi:XMI>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_SkDWgC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_SkDWgS3UEeiSHNHsIP88gA" comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;TEST&quot;"/>
+    <contextParameter xmi:id="_SkDWgi3UEeiSHNHsIP88gA" comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/home/data&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SkDWgy3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Stage">
+    <contextParameter xmi:id="_SkDWhC3UEeiSHNHsIP88gA" comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;STAGE&quot;"/>
+    <contextParameter xmi:id="_SkDWhS3UEeiSHNHsIP88gA" comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/home/data&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SkDWhi3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_SkDWhy3UEeiSHNHsIP88gA" comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;PROD&quot;"/>
+    <contextParameter xmi:id="_SkDWiC3UEeiSHNHsIP88gA" comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/home/data&quot;"/>
+  </talendfile:ContextType>
+</xmi:XMI>

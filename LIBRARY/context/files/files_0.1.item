@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_Slp5AC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_Slp5AS3UEeiSHNHsIP88gA" comment="" name="path" prompt="path?" promptNeeded="false" type="id_String" value="/home/data"/>
+    <contextParameter xmi:id="_Slp5Ai3UEeiSHNHsIP88gA" comment="" name="row_delimiter" prompt="row_delimiter?" promptNeeded="false" type="id_String" value="&quot;\n&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Slp5Ay3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_Slp5BC3UEeiSHNHsIP88gA" comment="" name="path" prompt="path?" promptNeeded="false" type="id_String" value="/home/data"/>
+    <contextParameter xmi:id="_Slp5BS3UEeiSHNHsIP88gA" comment="" name="row_delimiter" prompt="row_delimiter?" promptNeeded="false" type="id_String" value="&quot;\n&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Slp5Bi3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_Slp5By3UEeiSHNHsIP88gA" comment="" name="path" prompt="path?" promptNeeded="false" type="id_String" value="/home/data"/>
+    <contextParameter xmi:id="_Slp5CC3UEeiSHNHsIP88gA" comment="" name="row_delimiter" prompt="row_delimiter?" promptNeeded="false" type="id_String" value="&quot;\n&quot;"/>
+  </talendfile:ContextType>
+</xmi:XMI>

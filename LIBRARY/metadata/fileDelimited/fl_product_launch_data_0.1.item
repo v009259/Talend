@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_YtymoLdyEeSGM6HoRpz_oQ" name="fl_product_launch_data" dataPackage="_YtymobdyEeSGM6HoRpz_oQ" ContextMode="true" ContextId="_VcIooLdyEeSGM6HoRpz_oQ" contextName="Default" Server="Localhost 127.0.0.1" FilePath="context.fl_product_launch_data_File" Encoding="context.fl_product_launch_data_Encoding" FieldSeparatorValue="context.fl_product_launch_data_FieldSeparator" RowSeparatorValue="context.fl_product_launch_data_RowSeparator" UseHeader="true" HeaderValue="context.fl_product_launch_data_Header" FirstLineCaption="true" EscapeType="CSV" EscapeChar="&quot;\&quot;&quot;" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true" FieldSeparatorType="Custom UTF8"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_YtymobdyEeSGM6HoRpz_oQ" name="default" dataManager="_YtymoLdyEeSGM6HoRpz_oQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_YtymordyEeSGM6HoRpz_oQ" id="_6c8eULdxEeSGM6HoRpz_oQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ytymo7dyEeSGM6HoRpz_oQ" label="SKU_12_" length="12" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtympLdyEeSGM6HoRpz_oQ" label="SKU_10_" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtympbdyEeSGM6HoRpz_oQ" label="STYLE" length="40" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymprdyEeSGM6HoRpz_oQ" label="Hero" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ytymp7dyEeSGM6HoRpz_oQ" label="Package" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymqLdyEeSGM6HoRpz_oQ" label="Product_Story" length="35" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymqbdyEeSGM6HoRpz_oQ" label="Product_Story_Priority" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymqrdyEeSGM6HoRpz_oQ" label="Marketing_Campaign_Start" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ytymq7dyEeSGM6HoRpz_oQ" label="Marketing_Campaign_End" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymrLdyEeSGM6HoRpz_oQ" label="Ecom_Only_Campaign" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymrbdyEeSGM6HoRpz_oQ" label="eCom_Marketing_Campaign_Start" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymrrdyEeSGM6HoRpz_oQ" label="Launch_Product" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ytymr7dyEeSGM6HoRpz_oQ" label="Hard_Launch" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymsLdyEeSGM6HoRpz_oQ" label="LAUNCH_TYPE" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymsbdyEeSGM6HoRpz_oQ" label="LAUNCH_DATE" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_YtymsrdyEeSGM6HoRpz_oQ" label="Launch_Day" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

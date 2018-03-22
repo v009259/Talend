@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_SmIaIC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_SmIaIS3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Host" prompt="dmc_ftp_Host?" promptNeeded="false" type="id_String" value="appe01vt.dmc-footlocker.noris.de"/>
+    <contextParameter xmi:id="_SmIaIi3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Port" prompt="dmc_ftp_Port?" promptNeeded="false" type="id_Integer" value="21"/>
+    <contextParameter xmi:id="_SmIaIy3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Username" prompt="dmc_ftp_Username?" promptNeeded="false" type="id_String" value="ftp-footlocker-test"/>
+    <contextParameter xmi:id="_SmIaJC3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Password" prompt="dmc_ftp_Password?" promptNeeded="false" type="id_Password" value="1E6z70XKzhdzuEMhaZ5V7dckE7d5m6UK"/>
+    <contextParameter xmi:id="_SmIaJS3UEeiSHNHsIP88gA" comment="" name="dmc_test_upload" prompt="dmc_test_upload?" promptNeeded="false" type="id_Boolean" value="false"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SmIaJi3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Test">
+    <contextParameter xmi:id="_SmIaJy3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Host" prompt="dmc_ftp_Host?" promptNeeded="false" type="id_String" value="appe01vt.dmc-footlocker.noris.de"/>
+    <contextParameter xmi:id="_SmIaKC3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Port" prompt="dmc_ftp_Port?" promptNeeded="false" type="id_Integer" value="21"/>
+    <contextParameter xmi:id="_SmIaKS3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Username" prompt="dmc_ftp_Username?" promptNeeded="false" type="id_String" value="ftp-footlocker-test"/>
+    <contextParameter xmi:id="_SmIaKi3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Password" prompt="dmc_ftp_Password?" promptNeeded="false" type="id_Password" value="1E6z70XKzhdzuEMhaZ5V7dckE7d5m6UK"/>
+    <contextParameter xmi:id="_SmIaKy3UEeiSHNHsIP88gA" comment="" name="dmc_test_upload" prompt="dmc_test_upload?" promptNeeded="false" type="id_Boolean" value="false"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_SmIaLC3UEeiSHNHsIP88gA" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_SmIaLS3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Host" prompt="dmc_ftp_Host?" promptNeeded="false" type="id_String" value="edit01vp.dmc-footlocker.noris.de"/>
+    <contextParameter xmi:id="_SmIaLi3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Port" prompt="dmc_ftp_Port?" promptNeeded="false" type="id_Integer" value="21"/>
+    <contextParameter xmi:id="_SmIaLy3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Username" prompt="dmc_ftp_Username?" promptNeeded="false" type="id_String" value="ftp-footlocker-prod"/>
+    <contextParameter xmi:id="_SmIaMC3UEeiSHNHsIP88gA" comment="" name="dmc_ftp_Password" prompt="dmc_ftp_Password?" promptNeeded="false" type="id_Password" value="zRV0RRDSjwnRlOWVgx4d6piQJ8Td/dt6"/>
+    <contextParameter xmi:id="_SmIaMS3UEeiSHNHsIP88gA" comment="" name="dmc_test_upload" prompt="dmc_test_upload?" promptNeeded="false" type="id_Boolean" value="false"/>
+  </talendfile:ContextType>
+</xmi:XMI>
