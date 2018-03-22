@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
+  <TalendMetadata:DatabaseConnection xmi:id="_xoEi4NcxEeaLfbS5xbvqXQ" name="SIM" id="_IssKgNcxEeaLfbS5xbvqXQ" label="SIM" dataPackage="_EPOEMNcyEeaLfbS5xbvqXQ" ContextMode="true" ContextId="_uwt7QNcxEeaLfbS5xbvqXQ" contextName="dev" DatabaseType="MySQL" DriverClass="org.gjt.mm.mysql.Driver" URL="jdbc:mysql://10.144.201.175:3306/sim?noDatetimeStringSync=true" dbVersionString="MYSQL_5" Port="context.SIM_Port" Username="context.SIM_Login" Password="context.SIM_Password" ServerName="context.SIM_Server" DatasourceName="" FileFieldName="" SID="context.SIM_Database" SqlSynthax="SQL Syntax" DbmsId="mysql_id" ProductId="MYSQL" AdditionalParams="context.SIM_AdditionalParams" StandardSQL="true" SQLMode="false" UiSchema="">
+    <taggedValue xmi:id="_xoEi4dcxEeaLfbS5xbvqXQ" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_xvcWMNcxEeaLfbS5xbvqXQ" tag="package filter" value=""/>
+    <taggedValue xmi:id="_xwA98NcxEeaLfbS5xbvqXQ" tag="Status" value=""/>
+    <taggedValue xmi:id="_xwA98dcxEeaLfbS5xbvqXQ" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_xwA98tcxEeaLfbS5xbvqXQ" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_xwA989cxEeaLfbS5xbvqXQ" tag="Description" value=""/>
+    <taggedValue xmi:id="_xwA99NcxEeaLfbS5xbvqXQ" tag="Author" value=""/>
+    <taggedValue xmi:id="_xwA99dcxEeaLfbS5xbvqXQ" tag="otherParameter"/>
+    <taggedValue xmi:id="_xwllsNcxEeaLfbS5xbvqXQ" tag="DB ProductName" value="MySQL"/>
+    <taggedValue xmi:id="_xwllsdcxEeaLfbS5xbvqXQ" tag="DB ProductVersion" value="5.5.5-10.1.16-MariaDB"/>
+    <taggedValue xmi:id="_xwllstcxEeaLfbS5xbvqXQ" tag="DB IdentifierQuoteString" value="`"/>
+    <parameters xmi:id="_xoEi4tcxEeaLfbS5xbvqXQ" key="CONN_PARA_KEY_USERNAME" value="pim"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_EPOEMNcyEeaLfbS5xbvqXQ" name="sim" dataManager="_xoEi4NcxEeaLfbS5xbvqXQ">
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_EPOEMdcyEeaLfbS5xbvqXQ" name="migrations" id="_B9KiANcyEeaLfbS5xbvqXQ" label="migrations" tableType="TABLE">
+      <taggedValue xmi:id="_EPOEMtcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <taggedValue xmi:id="_EPOEM9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOENNcyEeaLfbS5xbvqXQ" name="migration" label="migration" length="255" sourceType="VARCHAR" talendType="id_String" nullable="false">
+        <taggedValue xmi:id="_EPOENdcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOENtcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEN9cyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEONcyEeaLfbS5xbvqXQ" name="batch" label="batch" length="10" sourceType="INT" talendType="id_Integer" nullable="false">
+        <taggedValue xmi:id="_EPOEOdcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEOtcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEO9cyEeaLfbS5xbvqXQ" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+    </ownedElement>
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_EPOEPNcyEeaLfbS5xbvqXQ" name="sim_store" id="_B-BdoNcyEeaLfbS5xbvqXQ" label="sim_store" tableType="TABLE">
+      <taggedValue xmi:id="_EPOEPdcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <taggedValue xmi:id="_EPOEPtcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEP9cyEeaLfbS5xbvqXQ" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
+        <taggedValue xmi:id="_EPOEQNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEQdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEQtcyEeaLfbS5xbvqXQ" name="INT UNSIGNED" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEQ9cyEeaLfbS5xbvqXQ" name="store_number" label="store_number" length="10" sourceType="BIGINT" talendType="id_Long" nullable="false">
+        <taggedValue xmi:id="_EPOERNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOERdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOERtcyEeaLfbS5xbvqXQ" name="INT UNSIGNED" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOER9cyEeaLfbS5xbvqXQ" name="banner_id" label="banner_id" length="3" sourceType="SMALLINT" talendType="id_Short" nullable="false">
+        <taggedValue xmi:id="_EPOESNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOESdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEStcyEeaLfbS5xbvqXQ" name="TINYINT UNSIGNED" numericPrecisionRadix="10" javaDataType="-6"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOES9cyEeaLfbS5xbvqXQ" name="country_id" label="country_id" length="5" sourceType="SMALLINT" talendType="id_Short" nullable="false">
+        <taggedValue xmi:id="_EPOETNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOETdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOETtcyEeaLfbS5xbvqXQ" name="SMALLINT" numericPrecisionRadix="10" javaDataType="5"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOET9cyEeaLfbS5xbvqXQ" name="is_active" label="is_active" sourceType="BIT" talendType="id_Boolean" nullable="false">
+        <taggedValue xmi:id="_EPOEUNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEUdcyEeaLfbS5xbvqXQ" body="'0'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEUtcyEeaLfbS5xbvqXQ" name="BIT" numericPrecisionRadix="10" javaDataType="-7"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEU9cyEeaLfbS5xbvqXQ" name="identifier" label="identifier" length="255" sourceType="VARCHAR" talendType="id_String" nullable="false">
+        <taggedValue xmi:id="_EPOEVNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEVdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEVtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEV9cyEeaLfbS5xbvqXQ" name="address" label="address" length="255" sourceType="VARCHAR" talendType="id_String" nullable="false">
+        <taggedValue xmi:id="_EPOEWNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEWdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEWtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEW9cyEeaLfbS5xbvqXQ" name="zip_code" label="zip_code" length="10" sourceType="VARCHAR" talendType="id_String" nullable="false">
+        <taggedValue xmi:id="_EPOEXNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEXdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEXtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEX9cyEeaLfbS5xbvqXQ" name="city" label="city" length="255" sourceType="VARCHAR" talendType="id_String" nullable="false">
+        <taggedValue xmi:id="_EPOEYNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEYdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEYtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEY9cyEeaLfbS5xbvqXQ" name="email" label="email" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEZNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEZdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEZtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEZ9cyEeaLfbS5xbvqXQ" name="main_phone" label="main_phone" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEaNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEadcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEatcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEa9cyEeaLfbS5xbvqXQ" name="alt_phone" label="alt_phone" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEbNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEbdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEbtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEb9cyEeaLfbS5xbvqXQ" name="fax" label="fax" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEcNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEcdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEctcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEc9cyEeaLfbS5xbvqXQ" name="longitude" label="longitude" length="22" sourceType="DOUBLE" talendType="id_Double">
+        <taggedValue xmi:id="_EPOEdNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEddcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEdtcyEeaLfbS5xbvqXQ" name="DOUBLE" numericPrecisionRadix="10" javaDataType="8" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEd9cyEeaLfbS5xbvqXQ" name="latitude" label="latitude" length="22" sourceType="DOUBLE" talendType="id_Double">
+        <taggedValue xmi:id="_EPOEeNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEedcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEetcyEeaLfbS5xbvqXQ" name="DOUBLE" numericPrecisionRadix="10" javaDataType="8" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEe9cyEeaLfbS5xbvqXQ" name="facebook_id" label="facebook_id" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEfNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEfdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEftcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEf9cyEeaLfbS5xbvqXQ" name="google_id" label="google_id" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEgNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEgdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEgtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEg9cyEeaLfbS5xbvqXQ" name="twitter_id" label="twitter_id" length="255" sourceType="VARCHAR" talendType="id_String">
+        <taggedValue xmi:id="_EPOEhNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEhdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEhtcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEh9cyEeaLfbS5xbvqXQ" name="created_at" label="created_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEiNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEidcyEeaLfbS5xbvqXQ" body="'0000-00-00 00:00:00'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEitcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEi9cyEeaLfbS5xbvqXQ" name="updated_at" label="updated_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEjNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEjdcyEeaLfbS5xbvqXQ" body="'0000-00-00 00:00:00'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEjtcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEj9cyEeaLfbS5xbvqXQ" name="deleted_at" label="deleted_at" length="19" sourceType="DATETIME" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEkNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEkdcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEktcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93" nullable="columnNullable"/>
+      </feature>
+    </ownedElement>
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_EPOEk9cyEeaLfbS5xbvqXQ" name="sim_special_opening_hours" id="_B-sMANcyEeaLfbS5xbvqXQ" label="sim_special_opening_hours" tableType="TABLE">
+      <taggedValue xmi:id="_EPOElNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <taggedValue xmi:id="_EPOEldcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEltcyEeaLfbS5xbvqXQ" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
+        <taggedValue xmi:id="_EPOEl9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEmNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEmdcyEeaLfbS5xbvqXQ" name="INT UNSIGNED" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEmtcyEeaLfbS5xbvqXQ" name="store_id" label="store_id" length="10" sourceType="BIGINT" talendType="id_Long" nullable="false">
+        <taggedValue xmi:id="_EPOEm9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEnNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEndcyEeaLfbS5xbvqXQ" name="INT UNSIGNED" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEntcyEeaLfbS5xbvqXQ" name="day_of_week" label="day_of_week" length="2" sourceType="BLOB" talendType="id_Object" nullable="false">
+        <taggedValue xmi:id="_EPOEn9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEoNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEodcyEeaLfbS5xbvqXQ" name="ENUM" numericPrecisionRadix="10" javaDataType="1"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEotcyEeaLfbS5xbvqXQ" name="identifier" label="identifier" length="255" sourceType="VARCHAR" talendType="id_String" nullable="false">
+        <taggedValue xmi:id="_EPOEo9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEpNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEpdcyEeaLfbS5xbvqXQ" name="VARCHAR" numericPrecisionRadix="10" javaDataType="12"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEptcyEeaLfbS5xbvqXQ" name="business_start_date" label="business_start_date" length="10" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEp9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEqNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEqdcyEeaLfbS5xbvqXQ" name="DATE" numericPrecisionRadix="10" javaDataType="91"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEqtcyEeaLfbS5xbvqXQ" name="business_end_date" label="business_end_date" length="10" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEq9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOErNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOErdcyEeaLfbS5xbvqXQ" name="DATE" numericPrecisionRadix="10" javaDataType="91"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOErtcyEeaLfbS5xbvqXQ" name="business_start_time" label="business_start_time" length="8" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEr9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEsNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEsdcyEeaLfbS5xbvqXQ" name="TIME" numericPrecisionRadix="10" javaDataType="92"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEstcyEeaLfbS5xbvqXQ" name="business_end_time" label="business_end_time" length="8" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEs9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEtNcyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEtdcyEeaLfbS5xbvqXQ" name="TIME" numericPrecisionRadix="10" javaDataType="92"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEttcyEeaLfbS5xbvqXQ" name="created_at" label="created_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEt9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEuNcyEeaLfbS5xbvqXQ" body="'0000-00-00 00:00:00'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEudcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEutcyEeaLfbS5xbvqXQ" name="updated_at" label="updated_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEu9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEvNcyEeaLfbS5xbvqXQ" body="'0000-00-00 00:00:00'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEvdcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93"/>
+      </feature>
+    </ownedElement>
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_EPOEvtcyEeaLfbS5xbvqXQ" name="sim_opening_hours" id="_B_vU4NcyEeaLfbS5xbvqXQ" label="sim_opening_hours" tableType="TABLE">
+      <taggedValue xmi:id="_EPOEv9cyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <taggedValue xmi:id="_EPOEwNcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEwdcyEeaLfbS5xbvqXQ" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
+        <taggedValue xmi:id="_EPOEwtcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEw9cyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOExNcyEeaLfbS5xbvqXQ" name="INT UNSIGNED" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOExdcyEeaLfbS5xbvqXQ" name="store_id" label="store_id" length="10" sourceType="BIGINT" talendType="id_Long" nullable="false">
+        <taggedValue xmi:id="_EPOExtcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEx9cyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEyNcyEeaLfbS5xbvqXQ" name="INT UNSIGNED" numericPrecisionRadix="10" javaDataType="4"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEydcyEeaLfbS5xbvqXQ" name="day_of_week" comment="day of week: (1) Monday | (2) Tuesday | (3) Wednesday | (4) Thursday | (5) Friday| (6) Saturday | (7) Sunday" label="day_of_week" length="2" sourceType="BLOB" talendType="id_Object">
+        <taggedValue xmi:id="_EPOEytcyEeaLfbS5xbvqXQ" tag="Comment" value="day of week: (1) Monday | (2) Tuesday | (3) Wednesday | (4) Thursday | (5) Friday| (6) Saturday | (7) Sunday"/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEy9cyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOEzNcyEeaLfbS5xbvqXQ" name="ENUM" numericPrecisionRadix="10" javaDataType="1" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOEzdcyEeaLfbS5xbvqXQ" name="business_start_time" label="business_start_time" length="8" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOEztcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOEz9cyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOE0NcyEeaLfbS5xbvqXQ" name="TIME" numericPrecisionRadix="10" javaDataType="92"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOE0dcyEeaLfbS5xbvqXQ" name="business_end_time" label="business_end_time" length="8" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOE0tcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOE09cyEeaLfbS5xbvqXQ" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOE1NcyEeaLfbS5xbvqXQ" name="TIME" numericPrecisionRadix="10" javaDataType="92"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOE1dcyEeaLfbS5xbvqXQ" name="created_at" label="created_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOE1tcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOE19cyEeaLfbS5xbvqXQ" body="'0000-00-00 00:00:00'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOE2NcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_EPOE2dcyEeaLfbS5xbvqXQ" name="updated_at" label="updated_at" length="19" sourceType="DATETIME" talendType="id_Date" nullable="false" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_EPOE2tcyEeaLfbS5xbvqXQ" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_EPOE29cyEeaLfbS5xbvqXQ" body="'0000-00-00 00:00:00'" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_EPOE3NcyEeaLfbS5xbvqXQ" name="TIMESTAMP" numericPrecisionRadix="10" javaDataType="93"/>
+      </feature>
+    </ownedElement>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>
