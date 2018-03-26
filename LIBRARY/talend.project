@@ -3150,6 +3150,27 @@
       <relatedItems xmi:id="_j6M6Ui3lEeihbojdf8OQVA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_j6M6Uy3lEeihbojdf8OQVA" id="StringHandler" version="Latest" type="routine"/>
     </ItemsRelations>
+    <ItemsRelations xmi:id="_8OCzADDiEei6vZOeAjFOLg">
+      <baseItem xmi:id="_8OCzATDiEei6vZOeAjFOLg" id="_8NTMIDDiEei6vZOeAjFOLg" version="0.1" type="job"/>
+      <relatedItems xmi:id="_8OCzAjDiEei6vZOeAjFOLg" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_8OCzAzDiEei6vZOeAjFOLg" id="_sBVeYEtlEeeGtMHaKbP7Dg" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_8OCzBDDiEei6vZOeAjFOLg" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzBTDiEei6vZOeAjFOLg" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzBjDiEei6vZOeAjFOLg" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzBzDiEei6vZOeAjFOLg" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzCDDiEei6vZOeAjFOLg" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzCTDiEei6vZOeAjFOLg" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzCjDiEei6vZOeAjFOLg" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzCzDiEei6vZOeAjFOLg" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzDDDiEei6vZOeAjFOLg" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzDTDiEei6vZOeAjFOLg" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzDjDiEei6vZOeAjFOLg" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzDzDiEei6vZOeAjFOLg" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzEDDiEei6vZOeAjFOLg" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzETDiEei6vZOeAjFOLg" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzEjDiEei6vZOeAjFOLg" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8OCzEzDiEei6vZOeAjFOLg" id="StringHandler" version="Latest" type="routine"/>
+    </ItemsRelations>
     <deletedFolders>process/PIM_00_TESTS/TESTS_Joblets/Connections</deletedFolders>
     <deletedFolders>process/PIM_00_TESTS/TESTS_Joblets</deletedFolders>
     <deletedFolders>process/PIM_00_TESTS/TESTS_Routines</deletedFolders>
