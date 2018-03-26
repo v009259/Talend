@@ -2,15 +2,15 @@
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Test" jobType="Standard">
   <context confirmationNeeded="false" name="Test">
     <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;TEST&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/home/data&quot;"/>
+    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
   </context>
   <context confirmationNeeded="false" name="Production">
     <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;PROD&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/home/data&quot;"/>
+    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
   </context>
   <context confirmationNeeded="false" name="Stage">
     <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;STAGE&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/home/data&quot;"/>
+    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
   </context>
   <parameters>
     <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
@@ -158,7 +158,7 @@
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
   </connection>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
