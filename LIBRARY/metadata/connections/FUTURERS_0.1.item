@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
-  <TalendMetadata:DatabaseConnection xmi:id="_08ObYNoyEeWsd9px-hpNPA" name="FUTURERS" id="_lnVVANoyEeWsd9px-hpNPA" label="FUTURERS" dataPackage="_wJKmAEdUEeaSY9pJ0qHDPw" ContextMode="true" ContextId="_0Gd4ENoyEeWsd9px-hpNPA" contextName="Development" DatabaseType="Microsoft SQL Server" DriverClass="net.sourceforge.jtds.jdbc.Driver" URL="jdbc:jtds:sqlserver://VIAFDE01.corp.footlocker.net:1433/FUTURERS;" Port="context.FUTURERS_Port" Username="context.FUTURERS_Login" Password="context.FUTURERS_Password" ServerName="context.FUTURERS_Server" DatasourceName="" FileFieldName="" SID="context.FUTURERS_Database" SqlSynthax="SQL Syntax" DbmsId="id_MSSQL" ProductId="SQL_SERVER" AdditionalParams="context.FUTURERS_AdditionalParams" StandardSQL="true" SQLMode="false" UiSchema="context.FUTURERS_Schema">
+  <TalendMetadata:DatabaseConnection xmi:id="_08ObYNoyEeWsd9px-hpNPA" name="FUTURERS" id="_lnVVANoyEeWsd9px-hpNPA" label="FUTURERS" dataPackage="_wJKmAEdUEeaSY9pJ0qHDPw" ContextMode="true" ContextId="_0Gd4ENoyEeWsd9px-hpNPA" contextName="Production" DatabaseType="Microsoft SQL Server" DriverClass="net.sourceforge.jtds.jdbc.Driver" URL="jdbc:jtds:sqlserver://VIAFDE01.corp.footlocker.net:1433/FUTURERS;" Port="context.FUTURERS_Port" Username="context.FUTURERS_Login" Password="context.FUTURERS_Password" ServerName="context.FUTURERS_Server" DatasourceName="" FileFieldName="" SID="context.FUTURERS_Database" SqlSynthax="SQL Syntax" DbmsId="id_MSSQL" ProductId="SQL_SERVER" AdditionalParams="context.FUTURERS_AdditionalParams" StandardSQL="true" SQLMode="false" UiSchema="context.FUTURERS_Schema">
     <taggedValue xmi:id="_08ObYdoyEeWsd9px-hpNPA" tag="Is Conn Need Reload" value="false"/>
     <taggedValue xmi:id="_1MuVgNoyEeWsd9px-hpNPA" tag="package filter" value=""/>
     <taggedValue xmi:id="_1OblsNoyEeWsd9px-hpNPA" tag="Status" value=""/>
@@ -1022,6 +1022,24 @@
           <taggedValue xmi:id="_wJNpXEdUEeaSY9pJ0qHDPw" tag="Comment" value=""/>
           <initialValue xsi:type="relational:TdExpression" xmi:id="_wJNpXUdUEeaSY9pJ0qHDPw" language="COLUMN_DEF"/>
           <sqlDataType xmi:id="_wJNpXkdUEeaSY9pJ0qHDPw" name="VARCHAR" javaDataType="12"/>
+        </feature>
+      </ownedElement>
+      <ownedElement xsi:type="relational:TdView" xmi:id="_GU7NYDKZEeiUkrXvgWd1kw" name="V_ART_LFID" id="_GU4KEDKZEeiUkrXvgWd1kw" label="V_ART_LFID" tableType="VIEW">
+        <taggedValue xmi:id="_GU7NYTKZEeiUkrXvgWd1kw" tag="Comment" value=""/>
+        <feature xsi:type="relational:TdColumn" xmi:id="_GU7NYjKZEeiUkrXvgWd1kw" name="ALF_REFNUMMER" label="ALF_REFNUMMER" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_GU7NYzKZEeiUkrXvgWd1kw" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_GU7NZDKZEeiUkrXvgWd1kw" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_GU7NZTKZEeiUkrXvgWd1kw" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_GU7NZjKZEeiUkrXvgWd1kw" name="ALF_HOSTID" label="ALF_HOSTID" length="35" sourceType="VARCHAR" talendType="id_String" nullable="false">
+          <taggedValue xmi:id="_GU7NZzKZEeiUkrXvgWd1kw" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_GU7NaDKZEeiUkrXvgWd1kw" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_GU7NaTKZEeiUkrXvgWd1kw" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_GU7NajKZEeiUkrXvgWd1kw" name="DB_LOCK" label="DB_LOCK" length="5" sourceType="SMALLINT" talendType="id_Short" nullable="false">
+          <taggedValue xmi:id="_GU7NazKZEeiUkrXvgWd1kw" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_GU7NbDKZEeiUkrXvgWd1kw" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_GU7NbTKZEeiUkrXvgWd1kw" name="SMALLINT" numericPrecisionRadix="10" javaDataType="5"/>
         </feature>
       </ownedElement>
     </ownedElement>
