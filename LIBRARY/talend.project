@@ -3044,7 +3044,6 @@
     <ItemsRelations xmi:id="_wOf2oDM5EeivYsudd8pMyg">
       <baseItem xmi:id="_wOf2oTM5EeivYsudd8pMyg" id="_wOAucDM5EeivYsudd8pMyg" version="0.1" type="job"/>
       <relatedItems xmi:id="_wOf2ojM5EeivYsudd8pMyg" id="_rmd0gO0kEeagL-Z0zH0LCw" version="Latest" type="joblet"/>
-      <relatedItems xmi:id="_wOf2ozM5EeivYsudd8pMyg" id="_1rS3cKM1EeWl5IRHbH8lZA" version="Latest" type="joblet"/>
       <relatedItems xmi:id="_wOf2pDM5EeivYsudd8pMyg" id="SQLike" version="Latest" type="routine"/>
       <relatedItems xmi:id="_wOf2pTM5EeivYsudd8pMyg" id="Numeric" version="Latest" type="routine"/>
       <relatedItems xmi:id="_wOf2pjM5EeivYsudd8pMyg" id="TalendString" version="Latest" type="routine"/>
@@ -3063,6 +3062,7 @@
       <relatedItems xmi:id="_wOf2szM5EeivYsudd8pMyg" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_wOf2tDM5EeivYsudd8pMyg" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_wOf2tTM5EeivYsudd8pMyg" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_dxs5QDM7EeivYsudd8pMyg" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
