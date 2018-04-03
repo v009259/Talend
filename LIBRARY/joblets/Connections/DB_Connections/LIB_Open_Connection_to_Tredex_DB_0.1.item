@@ -204,7 +204,7 @@
       <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
       <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
       <elementParameter field="CHECK" name="SHARE_IDENTITY_SETTING" value="false"/>
-      <elementParameter field="TEXT" name="LABEL" value="OLReweAbf"/>
+      <elementParameter field="TEXT" name="LABEL" value="Tredex"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     </node>
     <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="TRIGGER_INPUT_1" offsetLabelX="0" offsetLabelY="-23" source="TRIGGER_INPUT_1" target="tJava_1">
