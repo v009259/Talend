@@ -234,7 +234,7 @@
     </node>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="320" posY="224" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot; + (String)globalMap.get(&quot;slash&quot;);&#xA;path += context.env + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;banner_&quot; + ((Short)globalMap.get(&quot;banner_id&quot;)).toString() + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;config_akamai_ftp.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;globalMap.put(&quot;file_path&quot;,  path);"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot; + (String)globalMap.get(&quot;slash&quot;);&#xA;path += context.env + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;config_akamai_ftp.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;globalMap.put(&quot;file_path&quot;,  path);"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_3"/>
