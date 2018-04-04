@@ -1,21 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties" xmlns:model="http://www.talend.com/joblet.ecore">
-  <model:JobletProcess defaultContext="DEV_Linux" jobType="Standard">
-    <context confirmationNeeded="false" name="Test">
-      <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;TEST&quot;"/>
-      <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/home/data&quot;"/>
-    </context>
-    <context confirmationNeeded="false" name="DEV_Linux">
-      <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;DEV&quot;"/>
-      <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/home/data&quot;"/>
-    </context>
-    <context confirmationNeeded="false" name="Production">
-      <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;PROD&quot;"/>
-      <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/home/data&quot;"/>
-    </context>
-    <context confirmationNeeded="false" name="DEV_Windows">
-      <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;DEV&quot;"/>
-      <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;C:\\Talend\\data&quot;"/>
+  <model:JobletProcess defaultContext="Default" jobType="Standard">
+    <context confirmationNeeded="false" name="Default">
+      <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" type="id_String" value="&quot;/var/data&quot;"/>
     </context>
     <parameters>
       <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
@@ -234,7 +221,7 @@
     </node>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="320" posY="224" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot; + (String)globalMap.get(&quot;slash&quot;);&#xA;path += context.env + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;config_akamai_ftp.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;globalMap.put(&quot;file_path&quot;,  path);"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot; + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;config_akamai_ftp.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;globalMap.put(&quot;file_path&quot;,  path);"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_3"/>
