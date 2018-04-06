@@ -3070,7 +3070,6 @@
     </ItemsRelations>
     <ItemsRelations xmi:id="_zaj7IDmpEeiIYuoyCTgwmw">
       <baseItem xmi:id="_zaj7ITmpEeiIYuoyCTgwmw" id="_zYNKsDmpEeiIYuoyCTgwmw" version="0.1" type="joblet"/>
-      <relatedItems xmi:id="_zaj7IjmpEeiIYuoyCTgwmw" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
       <relatedItems xmi:id="_zaj7IzmpEeiIYuoyCTgwmw" id="SQLike" version="Latest" type="routine"/>
       <relatedItems xmi:id="_zaj7JDmpEeiIYuoyCTgwmw" id="Numeric" version="Latest" type="routine"/>
       <relatedItems xmi:id="_zaj7JTmpEeiIYuoyCTgwmw" id="TalendString" version="Latest" type="routine"/>
