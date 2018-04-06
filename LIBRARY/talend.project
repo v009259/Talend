@@ -2058,6 +2058,7 @@
       <relatedItems xmi:id="_TnPR8i3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnPR8y3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnPR9C3UEeiSHNHsIP88gA" id="LiveStateLogger" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_URqUADmqEeiIYuoyCTgwmw" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnPR9S3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnPR9i3UEeiSHNHsIP88gA" id="_J67FECWYEeWhZqiSLrh0Jg" version="0.1" type="joblet"/>
