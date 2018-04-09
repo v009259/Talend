@@ -3158,6 +3158,7 @@
       <relatedItems xmi:id="_YavEQTwFEeinip62wPvdOQ" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_YavEQjwFEeinip62wPvdOQ" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_YavEQzwFEeinip62wPvdOQ" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_sQ-14DwFEeinip62wPvdOQ" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
