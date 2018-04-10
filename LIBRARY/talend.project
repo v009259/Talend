@@ -7,6 +7,8 @@
     <documentationStatus xmi:id="_ClptQC0dEeiQfpBC8XoikA" label="unchecked" code="UCK"/>
     <documentationStatus xmi:id="_ClptQS0dEeiQfpBC8XoikA" label="checked" code="CHK"/>
     <documentationStatus xmi:id="_ClptQi0dEeiQfpBC8XoikA" label="validated" code="VAL"/>
+    <componentsSettings xmi:id="_Au_ZoDyfEei9R5QQZuk9qg" name="DI|tHashInput" family="Technical"/>
+    <componentsSettings xmi:id="_A7KNYDyfEei9R5QQZuk9qg" name="DI|tHashOutput" family="Technical"/>
     <statAndLogsSettings xmi:id="_TOcXUC3UEeiSHNHsIP88gA">
       <parameters xmi:id="_TOcXUS3UEeiSHNHsIP88gA">
         <elementParameter xmi:id="_TOvSQC3UEeiSHNHsIP88gA" field="CHECK" name="UPDATE_COMPONENTS" value="false" contextMode="false"/>
