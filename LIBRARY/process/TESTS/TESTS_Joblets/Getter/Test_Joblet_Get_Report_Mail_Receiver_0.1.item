@@ -203,7 +203,7 @@
     <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
   </connection>
-  <connection connectorName="OUTPUT_1" label="row2" lineStyle="0" metaname="OUTPUT_1" offsetLabelX="0" offsetLabelY="0" source="LIB_Get_Report_Mail_Receiver_1" target="tLogRow_1">
+  <connection connectorName="OUTPUT_1" label="row2" lineStyle="0" metaname="LIB_Get_Report_Mail_Receiver_1" offsetLabelX="0" offsetLabelY="0" source="LIB_Get_Report_Mail_Receiver_1" target="tLogRow_1">
     <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="row2" show="false"/>
   </connection>
