@@ -3140,6 +3140,7 @@
       <relatedItems xmi:id="_2RzURDv9Eeiz-pXn_ITNNg" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_2RzURTv9Eeiz-pXn_ITNNg" id="_V88hMJqMEeaoEa64PKpeFA - user" version="Latest" type="schema"/>
       <relatedItems xmi:id="_fkBCgDyeEei9R5QQZuk9qg" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_TiAzwDyfEei9R5QQZuk9qg" id="_YYzKgDwFEeinip62wPvdOQ" version="Latest" type="joblet"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_YavEMDwFEeinip62wPvdOQ">
       <baseItem xmi:id="_YavEMTwFEeinip62wPvdOQ" id="_YYzKgDwFEeinip62wPvdOQ" version="0.1" type="joblet"/>
