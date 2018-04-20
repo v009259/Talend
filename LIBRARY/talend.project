@@ -3262,7 +3262,6 @@
     <ItemsRelations xmi:id="_8xzAgESPEei9V-R33DGRwg">
       <baseItem xmi:id="_8xzAgUSPEei9V-R33DGRwg" id="_8xVtgESPEei9V-R33DGRwg" version="0.1" type="job"/>
       <relatedItems xmi:id="_8xzAgkSPEei9V-R33DGRwg" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
-      <relatedItems xmi:id="_8xzAg0SPEei9V-R33DGRwg" id="_YR-5sAmMEeeYIKia2wTigg" version="Latest" type="joblet"/>
       <relatedItems xmi:id="_8xzAhESPEei9V-R33DGRwg" id="SQLike" version="Latest" type="routine"/>
       <relatedItems xmi:id="_8xzAhUSPEei9V-R33DGRwg" id="Numeric" version="Latest" type="routine"/>
       <relatedItems xmi:id="_8xzAhkSPEei9V-R33DGRwg" id="TalendString" version="Latest" type="routine"/>
@@ -3283,6 +3282,7 @@
       <relatedItems xmi:id="_8xzAlUSPEei9V-R33DGRwg" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_8xzAlkSPEei9V-R33DGRwg" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_8xzAl0SPEei9V-R33DGRwg" id="LiveStateLogger" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_DC4kEESQEei9V-R33DGRwg" id="_W6SJIESMEei9V-R33DGRwg" version="Latest" type="joblet"/>
     </ItemsRelations>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
