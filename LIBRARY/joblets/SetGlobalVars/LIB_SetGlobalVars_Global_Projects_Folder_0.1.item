@@ -92,11 +92,11 @@
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_1"/>
     </node>
-    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="512" posY="224" sizeX="96" sizeY="32">
+    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="544" posY="224" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot;           + (String)globalMap.get(&quot;slash&quot;);&#xA;path += context.env         + (String)globalMap.get(&quot;slash&quot;);&#xA;&#xA;globalMap.put(&quot;config_folder&quot;, path);&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyyMMdd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config-folder:&quot; + globalMap.get(&quot;config_folder&quot;));&#xA;"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;projects&quot;          + (String)globalMap.get(&quot;slash&quot;);&#xA;&#xA;globalMap.put(&quot;global_projects_folder&quot;, path);&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyyMMdd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - global projects folder:&quot; + globalMap.get(&quot;global_projects_folder&quot;));&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-      <elementParameter field="TEXT" name="LABEL" value="set &quot;config_folder&quot;"/>
+      <elementParameter field="TEXT" name="LABEL" value="set &quot;global_projects_folder&quot;"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_2"/>
@@ -139,7 +139,7 @@
       <elementParameter field="CHECK" name="INFORMATION" value="false"/>
       <elementParameter field="MEMO" name="COMMENT" value=""/>
     </jobletNodes>
-    <jobletNodes componentName="TRIGGER_OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="736" posY="224" trigger="true">
+    <jobletNodes componentName="TRIGGER_OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="800" posY="224" trigger="true">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="TRIGGER_OUTPUT_1"/>
       <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
       <elementParameter field="CHECK" name="START" value="false" show="false"/>
