@@ -2209,6 +2209,7 @@
       <relatedItems xmi:id="_TnPSei3UEeiSHNHsIP88gA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnPSey3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnPSfC3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_AyBF4EfLEei-7-fav85itw" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnPSfS3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnPSfi3UEeiSHNHsIP88gA" id="_a8iJIBmpEeWThdfIK-Al-A" version="0.1" type="joblet"/>
