@@ -317,7 +317,7 @@
     </connection>
     <connection connectorName="FLOW" label="row2" lineStyle="0" metaname="INPUT_1" offsetLabelX="0" offsetLabelY="0" source="INPUT_1" target="tFlowToIterate_2">
       <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
-        <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
+        <elementValue elementRef="TRACE_COLUMN" value="import_system_id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
@@ -399,7 +399,7 @@
       <elementParameter field="CHECK" name="INFORMATION" value="false"/>
       <elementParameter field="MEMO" name="COMMENT" value=""/>
       <metadata connector="FLOW" name="INPUT_1">
-        <column comment="" key="true" length="-1" name="banner_id" nullable="false" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
+        <column comment="" key="true" length="-1" name="import_system_id" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       </metadata>
     </jobletNodes>
   </model:JobletProcess>
