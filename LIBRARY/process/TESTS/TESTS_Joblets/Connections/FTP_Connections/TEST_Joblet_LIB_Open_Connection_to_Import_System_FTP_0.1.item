@@ -137,7 +137,7 @@
     <routinesParameter id="_FS9EEPMGEeSBQq2Gps0TJg" name="StringHandler"/>
     <routinesParameter id="_CoMD4C0dEeiQfpBC8XoikA" name="TalendStringUtil"/>
   </parameters>
-  <node componentName="tAssert" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="672" posY="224">
+  <node componentName="tAssert" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="736" posY="224">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tAssert_2" show="false"/>
     <elementParameter field="TEXT" name="DESCRIPTION" value="&quot;START - env: &quot; + context.env"/>
     <elementParameter field="MEMO_JAVA" name="EXPRESSION" value="true"/>
@@ -151,8 +151,8 @@
     <elementParameter field="TEXT" name="NB_ROWS" value="1"/>
     <elementParameter field="RADIO" name="USE_SINGLEMODE" value="true"/>
     <elementParameter field="TABLE" name="VALUES">
-      <elementValue elementRef="SCHEMA_COLUMN" value="banner_id"/>
-      <elementValue elementRef="VALUE" value="Short.valueOf(&quot;5&quot;)"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="import_system_id"/>
+      <elementValue elementRef="VALUE" value="&quot;MF&quot;"/>
     </elementParameter>
     <elementParameter field="RADIO" name="USE_INTABLE" value="false"/>
     <elementParameter field="TABLE" name="INTABLE" show="false"/>
@@ -164,37 +164,32 @@
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tFixedFlowInput_1">
-      <column comment="" key="true" length="-1" name="banner_id" nullable="false" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
+      <column comment="" key="true" length="-1" name="import_system_id" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_Open_Connection_to_DMC_FTP" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="416" posY="224">
-    <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_Open_Connection_to_DMC_FTP_1"/>
+  <node componentName="LIB_Open_Connection_to_Import_System_FTP" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="480" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_Open_Connection_to_Import_System_FTP_1"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
     <elementParameter field="CHECK" name="DUMMY" value="false" show="false"/>
     <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
     <elementParameter field="CHECK" name="START" value="false" show="false"/>
     <elementParameter field="CLOSED_LIST" name="PROCESS_TYPE_VERSION" value="Latest"/>
-    <elementParameter field="TEXT" name="LABEL" value="LIB_Open_Connection_to_DMC_FTP"/>
+    <elementParameter field="TEXT" name="LABEL" value="LIB_Open_Connection_to_Import_System_FTP"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <elementParameter field="CHECK" name="INFORMATION" value="false"/>
     <elementParameter field="MEMO" name="COMMENT" value=""/>
-    <metadata connector="FLOW" name="LIB_Open_Connection_to_DMC_FTP_1">
-      <column comment="" key="true" length="-1" name="banner_id" nullable="false" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
+    <metadata connector="FLOW" name="LIB_Open_Connection_to_Import_System_FTP_1">
+      <column comment="" key="true" length="-1" name="import_system_id" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
     </metadata>
   </node>
-  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tFixedFlowInput_1" offsetLabelX="0" offsetLabelY="0" source="tFixedFlowInput_1" target="LIB_Open_Connection_to_DMC_FTP_1">
-    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
-      <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
-      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
-      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
-    </elementParameter>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tFixedFlowInput_1" offsetLabelX="0" offsetLabelY="0" source="tFixedFlowInput_1" target="LIB_Open_Connection_to_Import_System_FTP_1">
     <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
   </connection>
-  <connection connectorName="COMPONENT_OK" label="OnComponentOk (TRIGGER_OUTPUT_1)" lineStyle="3" metaname="LIB_Open_Connection_to_DMC_FTP_1" offsetLabelX="0" offsetLabelY="0" source="LIB_Open_Connection_to_DMC_FTP_1" target="tAssert_2">
-    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk3" show="false"/>
+  <connection connectorName="TRIGGER_OUTPUT_1" label="OnComponentOk (TRIGGER_OUTPUT_1)" lineStyle="3" metaname="LIB_Open_Connection_to_Import_System_FTP_1" offsetLabelX="0" offsetLabelY="0" source="LIB_Open_Connection_to_Import_System_FTP_1" target="tAssert_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
   </connection>
   <subjob>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tAssert_2" show="false"/>
