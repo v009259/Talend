@@ -250,8 +250,8 @@
     <node componentName="tSetGlobalVar" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="160" posY="96">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tSetGlobalVar_2" show="false"/>
       <elementParameter field="TABLE" name="VARIABLES">
-        <elementValue elementRef="KEY" value="&quot;banner_id&quot;"/>
-        <elementValue elementRef="VALUE" value="(Short)globalMap.get(&quot;row2.banner_id&quot;)"/>
+        <elementValue elementRef="KEY" value="&quot;import_system_id&quot;"/>
+        <elementValue elementRef="VALUE" value="(Short)globalMap.get(&quot;row2.import_system_id&quot;)"/>
       </elementParameter>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
