@@ -1762,6 +1762,7 @@
       <relatedItems xmi:id="_TnOD_y3UEeiSHNHsIP88gA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnOEAC3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnOEAS3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_IsXUEHL-EeiO0_aiNL4o7g" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnOEAi3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnOEAy3UEeiSHNHsIP88gA" id="_rOu1gO0aEeaYZ4jyvLH32A" version="0.1" type="joblet"/>
