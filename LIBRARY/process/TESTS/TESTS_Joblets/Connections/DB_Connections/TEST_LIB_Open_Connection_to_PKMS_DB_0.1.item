@@ -140,7 +140,7 @@
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
     <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
-    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  &#x9;STSEA,&#xA;&#x9;STSYR,&#xA;&#x9;STSTYL,&#xA;&#x9;STSSFX,&#xA;&#x9;STCOLR,&#xA;&#x9;STHTS,&#xA;&#x9;STCNOR&#xA;FROM PK221BPDTA.STSTYL00&#xA;LIMIT 10000&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  &#x9;STSEA,&#xA;&#x9;STSYR,&#xA;&#x9;STSTYL,&#xA;&#x9;STSSFX,&#xA;&#x9;STCOLR,&#xA;&#x9;STHTS,&#xA;&#x9;STCNOR&#xA;FROM PK221BPDTA.STSTYL00&#xA;LIMIT 50000&quot;"/>
     <elementParameter field="MAPPING_TYPE" name="MAPPING" value="as400_id" show="false"/>
     <elementParameter field="TEXT" name="PROPERTIES" value="(String)globalMap.get(&quot;pkms_AdditionalParams&quot;)"/>
     <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
