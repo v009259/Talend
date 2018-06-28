@@ -83,7 +83,7 @@
       <routinesParameter id="_VcThcE5dEeadUd1qiTV1FQ" name="XMLStringConverter"/>
       <routinesParameter id="_CoMD4C0dEeiQfpBC8XoikA" name="TalendStringUtil"/>
     </parameters>
-    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="288" posY="256" sizeX="96" sizeY="32">
+    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="288" posY="192" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
       <elementParameter field="MEMO_JAVA" name="CODE" value="// e.g. '/home/data/PIM/PROD/configs/config_pim_db.txt'&#xA;if(System.getProperty(&quot;os.name&quot;).startsWith(&quot;Windows&quot;)) {&#xA;&#x9;globalMap.put(&quot;slash&quot;, &quot;\\&quot;);&#xA;}&#xA;else {&#xA;&#x9;globalMap.put(&quot;slash&quot;, &quot;/&quot;);&#xA;}"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
@@ -92,7 +92,7 @@
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_1"/>
     </node>
-    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="288" posY="384" sizeX="96" sizeY="32">
+    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="288" posY="320" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
       <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot;           + (String)globalMap.get(&quot;slash&quot;);&#xA;path += context.env         + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;config.txt&quot;;&#xA;&#xA;globalMap.put(&quot;config_file_path&quot;, path);"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
@@ -101,7 +101,7 @@
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_2"/>
     </node>
-    <node componentName="tFileInputDelimited" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="512">
+    <node componentName="tFileInputDelimited" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="448">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFileInputDelimited_2" show="false"/>
       <elementParameter field="LABEL" name="FILENAMETEXT" value="&quot;When the input source is a stream or a zip file,footer and random shouldn't be bigger than 0.&quot;"/>
       <elementParameter field="FILE" name="FILENAME" value="(String)globalMap.get(&quot;config_file_path&quot;)"/>
@@ -158,7 +158,7 @@
         <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="" type="id_String" usefulColumn="true"/>
       </metadata>
     </node>
-    <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="480" posY="512">
+    <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="480" posY="448">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFlowToIterate_1" show="false"/>
       <elementParameter field="CHECK" name="DEFAULT_MAP" value="true"/>
       <elementParameter field="TABLE" name="MAP" show="false"/>
@@ -167,7 +167,7 @@
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tFlowToIterate_1"/>
     </node>
-    <node componentName="tSetGlobalVar" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="672" posY="512">
+    <node componentName="tSetGlobalVar" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="672" posY="448">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tSetGlobalVar_1" show="false"/>
       <elementParameter field="TABLE" name="VARIABLES">
         <elementValue elementRef="KEY" value="(String)globalMap.get(&quot;row1.key&quot;)"/>
@@ -234,7 +234,7 @@
       <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240" show="false"/>
       <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
     </subjob>
-    <jobletNodes componentName="TRIGGER_INPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="320" posY="128" input="true" trigger="true">
+    <jobletNodes componentName="TRIGGER_INPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="320" posY="64" input="true" trigger="true">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="TRIGGER_INPUT_1"/>
       <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
       <elementParameter field="CHECK" name="START" value="true" show="false"/>
@@ -243,7 +243,7 @@
       <elementParameter field="CHECK" name="INFORMATION" value="false"/>
       <elementParameter field="MEMO" name="COMMENT" value=""/>
     </jobletNodes>
-    <jobletNodes componentName="TRIGGER_OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="320" posY="640" trigger="true">
+    <jobletNodes componentName="TRIGGER_OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="320" posY="576" trigger="true">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="TRIGGER_OUTPUT_1"/>
       <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
       <elementParameter field="CHECK" name="START" value="false" show="false"/>
