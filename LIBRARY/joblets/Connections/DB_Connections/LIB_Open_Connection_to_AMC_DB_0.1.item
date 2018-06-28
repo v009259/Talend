@@ -299,8 +299,8 @@
     <connection connectorName="COMPONENT_ERROR" label="OnComponentError" lineStyle="5" metaname="tMysqlConnection_1" offsetLabelX="0" offsetLabelY="-4" source="tMysqlConnection_1" target="tDie_1">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentError1" show="false"/>
     </connection>
-    <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tJava_1" offsetLabelX="0" offsetLabelY="0" source="tJava_1" target="tMysqlConnection_1">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk5" show="false"/>
+    <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tJava_1" offsetLabelX="0" offsetLabelY="0" source="tJava_1" target="tMysqlConnection_1">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
     </connection>
     <connection connectorName="TRIGGER_OUTPUT_1" label="OnComponentOk (TRIGGER_OUTPUT_1)" lineStyle="3" metaname="LIB_SetGlobalVars_Config_Folder_1" offsetLabelX="0" offsetLabelY="0" source="LIB_SetGlobalVars_Config_Folder_1" target="tSetGlobalVar_2">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk6" show="false"/>
