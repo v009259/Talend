@@ -2914,6 +2914,9 @@
       <relatedItems xmi:id="_OQvxgS3YEei0PPhX-qp-zA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_OQvxgi3YEei0PPhX-qp-zA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_OQvxgy3YEei0PPhX-qp-zA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_TK9ZoHrwEeifJvtKfs87eA" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_TK9ZoXrwEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_TK9ZonrwEeifJvtKfs87eA" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_OQw_kC3YEei0PPhX-qp-zA">
       <baseItem xmi:id="_OQw_kS3YEei0PPhX-qp-zA" id="_YR-5sAmMEeeYIKia2wTigg" version="0.1" type="joblet"/>
