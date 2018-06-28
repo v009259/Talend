@@ -15,7 +15,7 @@
     </context>
     <parameters>
       <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="512" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="384" show="false"/>
       <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
@@ -164,7 +164,7 @@
       </elementParameter>
       <elementParameter field="TEXT" name="DESTINATION" value="" show="false"/>
       <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
-      <elementParameter field="TEXT" name="LABEL" value="pim_db_config_file"/>
+      <elementParameter field="TEXT" name="LABEL" value="config_file"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tFileInputDelimited_1">
