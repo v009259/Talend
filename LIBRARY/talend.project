@@ -3013,6 +3013,7 @@
       <relatedItems xmi:id="_5AQY8S3jEeihbojdf8OQVA" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_5AQY8i3jEeihbojdf8OQVA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_5AQY8y3jEeihbojdf8OQVA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_1B0swHr4EeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_j6M6QC3lEeihbojdf8OQVA">
       <baseItem xmi:id="_j6M6QS3lEeihbojdf8OQVA" id="_ZrSPMC3lEeihbojdf8OQVA" version="0.1" type="job"/>
