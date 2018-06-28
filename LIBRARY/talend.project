@@ -601,6 +601,7 @@
       <relatedItems xmi:id="_TnKZdi3UEeiSHNHsIP88gA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnKZdy3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnKZeC3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_WXua8HrMEeiZzPEU9_7SpQ" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnKZeS3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnKZei3UEeiSHNHsIP88gA" id="_Ruwj4HHwEeeK6bGNKhsE2g" version="0.1" type="job"/>
