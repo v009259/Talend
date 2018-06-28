@@ -898,6 +898,9 @@
       <relatedItems xmi:id="_TnLA6C3UEeiSHNHsIP88gA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnLA6S3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnLA6i3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_X99PkHrlEeifJvtKfs87eA" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_X99PkXrlEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_X99PknrlEeifJvtKfs87eA" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnLA6y3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnLA7C3UEeiSHNHsIP88gA" id="_H37BoHHwEeeK6bGNKhsE2g" version="0.1" type="joblet"/>
