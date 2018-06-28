@@ -131,7 +131,6 @@
     <ItemsRelations xmi:id="_TnIkRy3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnIkSC3UEeiSHNHsIP88gA" id="_9W-sMAKCEee-z9ZlkSC8PQ" version="0.1" type="job"/>
       <relatedItems xmi:id="_TnIkSS3UEeiSHNHsIP88gA" id="_rmd0gO0kEeagL-Z0zH0LCw" version="Latest" type="joblet"/>
-      <relatedItems xmi:id="_TnIkSi3UEeiSHNHsIP88gA" id="_1rS3cKM1EeWl5IRHbH8lZA" version="Latest" type="joblet"/>
       <relatedItems xmi:id="_TnIkSy3UEeiSHNHsIP88gA" id="SQLike" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnIkTC3UEeiSHNHsIP88gA" id="Numeric" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnIkTS3UEeiSHNHsIP88gA" id="TalendString" version="Latest" type="routine"/>
@@ -150,6 +149,7 @@
       <relatedItems xmi:id="_TnIkWi3UEeiSHNHsIP88gA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnIkWy3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnIkXC3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_1YHc8HrkEeifJvtKfs87eA" id="TalendStringUtil" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnIkXS3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnIkXi3UEeiSHNHsIP88gA" id="_s22w0OrHEeWyofhbtMjcxA" version="0.1" type="job"/>
