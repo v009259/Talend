@@ -3242,6 +3242,8 @@
       <relatedItems xmi:id="_nYteYjzUEeim-JIYxKGqGw" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_nYteYzzUEeim-JIYxKGqGw" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_nYuFYDzUEeim-JIYxKGqGw" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_DGvqwHrSEeic-9qiwIVj6g" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_DGwR0HrSEeic-9qiwIVj6g" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_W7dN0ESMEei9V-R33DGRwg">
       <baseItem xmi:id="_W7dN0USMEei9V-R33DGRwg" id="_W6SJIESMEei9V-R33DGRwg" version="0.1" type="joblet"/>
