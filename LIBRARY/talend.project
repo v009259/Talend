@@ -3457,6 +3457,8 @@
       <relatedItems xmi:id="_NrO9snMFEeiO0_aiNL4o7g" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_NrO9s3MFEeiO0_aiNL4o7g" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_NrO9tHMFEeiO0_aiNL4o7g" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_yIVjsHrjEeifJvtKfs87eA" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_yIVjsXrjEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_deqgEHraEeifJvtKfs87eA">
       <baseItem xmi:id="_deqgEXraEeifJvtKfs87eA" id="_dc8o0HraEeifJvtKfs87eA" version="0.1" type="job"/>
