@@ -2774,17 +2774,14 @@
       <relatedItems xmi:id="_TnRHYy3UEeiSHNHsIP88gA" id="TalendString" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHZC3UEeiSHNHsIP88gA" id="Converter" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHZS3UEeiSHNHsIP88gA" id="DataOperation" version="Latest" type="routine"/>
-      <relatedItems xmi:id="_TnRHZi3UEeiSHNHsIP88gA" id="DqStringHandling" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHZy3UEeiSHNHsIP88gA" id="StringHandling" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHaC3UEeiSHNHsIP88gA" id="TalendDataGenerator" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHaS3UEeiSHNHsIP88gA" id="FL_SKU" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHai3UEeiSHNHsIP88gA" id="TalendDate" version="Latest" type="routine"/>
-      <relatedItems xmi:id="_TnRHay3UEeiSHNHsIP88gA" id="DataQuality" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHbC3UEeiSHNHsIP88gA" id="XMLStringConverter" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHbS3UEeiSHNHsIP88gA" id="Mathematical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHbi3UEeiSHNHsIP88gA" id="StringCapitalizer" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHby3UEeiSHNHsIP88gA" id="Relational" version="Latest" type="routine"/>
-      <relatedItems xmi:id="_TnRHcC3UEeiSHNHsIP88gA" id="DQTechnical" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHcS3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnRHci3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_0vOdsHr0EeifJvtKfs87eA" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
