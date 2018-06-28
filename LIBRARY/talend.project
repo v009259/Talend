@@ -3243,6 +3243,7 @@
       <relatedItems xmi:id="_nYteYzzUEeim-JIYxKGqGw" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_nYuFYDzUEeim-JIYxKGqGw" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_j53ikHrSEeiridbDD43sKg" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_mDJ0MHrbEeifJvtKfs87eA" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_W7dN0ESMEei9V-R33DGRwg">
       <baseItem xmi:id="_W7dN0USMEei9V-R33DGRwg" id="_W6SJIESMEei9V-R33DGRwg" version="0.1" type="joblet"/>
