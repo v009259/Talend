@@ -1787,7 +1787,6 @@
       <relatedItems xmi:id="_TnOEFS3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnOEFi3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_jGzo0DDiEei6vZOeAjFOLg" id="TalendStringUtil" version="Latest" type="routine"/>
-      <relatedItems xmi:id="_9oGDAHrMEeiZzPEU9_7SpQ" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
       <relatedItems xmi:id="_9oGDAXrMEeiZzPEU9_7SpQ" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnOEFy3UEeiSHNHsIP88gA">
