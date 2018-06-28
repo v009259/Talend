@@ -150,6 +150,7 @@
       <relatedItems xmi:id="_TnIkWy3UEeiSHNHsIP88gA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnIkXC3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_1YHc8HrkEeifJvtKfs87eA" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_ZWjaMHrlEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnIkXS3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnIkXi3UEeiSHNHsIP88gA" id="_s22w0OrHEeWyofhbtMjcxA" version="0.1" type="job"/>

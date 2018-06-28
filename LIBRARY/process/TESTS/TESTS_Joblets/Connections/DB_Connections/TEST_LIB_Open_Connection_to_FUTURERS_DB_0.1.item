@@ -130,6 +130,7 @@
     <routinesParameter id="_FS9EEPMGEeSBQq2Gps0TJg" name="StringHandler"/>
     <routinesParameter id="_VcThcE5dEeadUd1qiTV1FQ" name="XMLStringHandler"/>
     <routinesParameter id="_CoMD4C0dEeiQfpBC8XoikA" name="TalendStringUtil"/>
+    <routinesParameter id="_VcThcE5dEeadUd1qiTV1FQ" name="XMLStringConverter"/>
   </parameters>
   <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="192" posY="128">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
