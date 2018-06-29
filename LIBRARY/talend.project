@@ -3110,6 +3110,7 @@
       <relatedItems xmi:id="_wOf2tDM5EeivYsudd8pMyg" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_wOf2tTM5EeivYsudd8pMyg" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_dxs5QDM7EeivYsudd8pMyg" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_lLFosHtoEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_zaj7IDmpEeiIYuoyCTgwmw">
       <baseItem xmi:id="_zaj7ITmpEeiIYuoyCTgwmw" id="_zYNKsDmpEeiIYuoyCTgwmw" version="0.1" type="joblet"/>
