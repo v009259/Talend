@@ -3086,6 +3086,7 @@
       <relatedItems xmi:id="_uO_ydDKcEeivYsudd8pMyg" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_uO_ydTKcEeivYsudd8pMyg" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_BXBzMDKdEeivYsudd8pMyg" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_cRDs8HtoEeifJvtKfs87eA" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_wOf2oDM5EeivYsudd8pMyg">
       <baseItem xmi:id="_wOf2oTM5EeivYsudd8pMyg" id="_wOAucDM5EeivYsudd8pMyg" version="0.1" type="job"/>
