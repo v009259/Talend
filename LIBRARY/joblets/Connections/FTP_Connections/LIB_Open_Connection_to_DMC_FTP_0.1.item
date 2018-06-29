@@ -96,7 +96,7 @@
     </parameters>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="352" posY="192" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = (String)globalMap.get(&quot;config_folder&quot;);&#xA;&#xA;path += &quot;banner_&quot; + ((Short)globalMap.get(&quot;banner_id&quot;)).toString() + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;dmc_ftp_config.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;// e.g. '/home/data/configs/&lt;ENV>/banner_&lt;banner_id>/dmc_ftp_config.txt'&#xA;globalMap.put(&quot;config_file_path&quot;,  path);&#xA;"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = (String)globalMap.get(&quot;config_folder&quot;);&#xA;&#xA;path += &quot;banner_&quot; + ((Short)globalMap.get(&quot;banner_id&quot;)).toString() + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;dmc_ftp_config.txt&quot;;&#xA;&#xA;// e.g. '/home/data/configs/&lt;ENV>/banner_&lt;banner_id>/dmc_ftp_config.txt'&#xA;globalMap.put(&quot;config_file_path&quot;,  path);&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
@@ -220,7 +220,7 @@
     </node>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="352" posY="448" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Host: &quot;     + (String)globalMap.get(&quot;dmc_ftp_Host&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Port: &quot;     + (String)globalMap.get(&quot;dmc_ftp_Port&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Username: &quot; + (String)globalMap.get(&quot;dmc_ftp_Username&quot;));&#xA;"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_file_path: &quot; + (String)globalMap.get(&quot;config_file_path&quot;));&#xA;/*&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Host: &quot;     + (String)globalMap.get(&quot;dmc_ftp_Host&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Port: &quot;     + (String)globalMap.get(&quot;dmc_ftp_Port&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Username: &quot; + (String)globalMap.get(&quot;dmc_ftp_Username&quot;));&#xA;*/&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
