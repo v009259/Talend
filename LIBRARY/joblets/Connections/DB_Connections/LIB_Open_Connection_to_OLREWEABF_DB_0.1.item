@@ -4,7 +4,7 @@
     <context confirmationNeeded="false" name="Default"/>
     <parameters>
       <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="299" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="224" show="false"/>
       <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
@@ -230,7 +230,7 @@
     </node>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="512" posY="352">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Server: &quot;   + (String)globalMap.get(&quot;OLReweAbf_Server&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Port: &quot;     + (String)globalMap.get(&quot;OLReweAbf_Port&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Database: &quot; + (String)globalMap.get(&quot;OLReweAbf_Database&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Login: &quot;    + (String)globalMap.get(&quot;OLReweAbf_Login&quot;));&#xA;//System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Password: &quot; + (String)globalMap.get(&quot;OLReweAbf_Password&quot;));&#xA;"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_file_path: &quot; + (String)globalMap.get(&quot;config_file_path&quot;));&#xA;/*&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Server: &quot;   + (String)globalMap.get(&quot;OLReweAbf_Server&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Port: &quot;     + (String)globalMap.get(&quot;OLReweAbf_Port&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Database: &quot; + (String)globalMap.get(&quot;OLReweAbf_Database&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Login: &quot;    + (String)globalMap.get(&quot;OLReweAbf_Login&quot;));&#xA;//System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - OLReweAbf_Password: &quot; + (String)globalMap.get(&quot;OLReweAbf_Password&quot;));&#xA;*/&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
