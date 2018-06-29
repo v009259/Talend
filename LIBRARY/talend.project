@@ -2105,6 +2105,7 @@
       <relatedItems xmi:id="_TnPR9C3UEeiSHNHsIP88gA" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_URqUADmqEeiIYuoyCTgwmw" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_cM-IQDmrEeiIYuoyCTgwmw" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_MpTLkHuBEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnPR9S3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnPR9i3UEeiSHNHsIP88gA" id="_J67FECWYEeWhZqiSLrh0Jg" version="0.1" type="joblet"/>
