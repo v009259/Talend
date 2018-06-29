@@ -94,7 +94,7 @@
     </node>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="544" posY="224" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot;           + (String)globalMap.get(&quot;slash&quot;);&#xA;&#xA;globalMap.put(&quot;global_configs_folder&quot;, path);&#xA;&#xA;//System.out.println(TalendDate.getDate(&quot;yyyyMMdd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - global_configs_folder: &quot; + globalMap.get(&quot;global_configs_folder&quot;));&#xA;"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot;           + (String)globalMap.get(&quot;slash&quot;);&#xA;&#xA;globalMap.put(&quot;global_configs_folder&quot;, path);&#xA;&#xA;//System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - global_configs_folder: &quot; + globalMap.get(&quot;global_configs_folder&quot;));&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="LABEL" value="set &quot;global_configs_folder&quot;"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
