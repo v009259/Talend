@@ -121,7 +121,7 @@
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tSetGlobalVar_1" show="false"/>
       <elementParameter field="TABLE" name="VARIABLES">
         <elementValue elementRef="KEY" value="&quot;banner_id&quot;"/>
-        <elementValue elementRef="VALUE" value="globalMap.get(&quot;row2.banner_id&quot;)"/>
+        <elementValue elementRef="VALUE" value="globalMap.get(&quot;input.banner_id&quot;)"/>
       </elementParameter>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
@@ -147,14 +147,14 @@
     <connection connectorName="TRIGGER_OUTPUT_1" label="OnComponentOk (TRIGGER_OUTPUT_1)" lineStyle="3" metaname="LIB_SetGlobalVars_Config_Folder_1" offsetLabelX="0" offsetLabelY="0" source="LIB_SetGlobalVars_Config_Folder_1" target="tSetGlobalVar_2">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk3" show="false"/>
     </connection>
-    <connection connectorName="FLOW" label="banner_id" lineStyle="0" metaname="INPUT_1" offsetLabelX="0" offsetLabelY="0" source="INPUT_1" target="tFlowToIterate_1">
+    <connection connectorName="FLOW" label="input" lineStyle="0" metaname="INPUT_1" offsetLabelX="0" offsetLabelY="0" source="INPUT_1" target="tFlowToIterate_1">
       <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="banner_id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="banner_id" show="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="input" show="false"/>
     </connection>
     <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tFlowToIterate_1" offsetLabelX="0" offsetLabelY="0" source="tFlowToIterate_1" target="tSetGlobalVar_1">
       <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="false"/>
