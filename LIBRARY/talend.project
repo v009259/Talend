@@ -3183,6 +3183,7 @@
       <relatedItems xmi:id="_WfI4RjmqEeiIYuoyCTgwmw" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_da1fADmqEeiIYuoyCTgwmw" id="_zYNKsDmpEeiIYuoyCTgwmw" version="Latest" type="joblet"/>
       <relatedItems xmi:id="_zUFqQDmqEeiIYuoyCTgwmw" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_A_jPUHuDEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_2RzUMDv9Eeiz-pXn_ITNNg">
       <baseItem xmi:id="_2RzUMTv9Eeiz-pXn_ITNNg" id="_5vaGcPzNEearbebfnEWZrw" version="0.1" type="joblet"/>
