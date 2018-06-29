@@ -6,7 +6,7 @@
       <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
     </context>
     <parameters>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="342" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="256" show="false"/>
       <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
       <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>

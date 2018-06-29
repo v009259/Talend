@@ -3406,6 +3406,7 @@
       <relatedItems xmi:id="_m4clF19eEeic0-R3_AhqHQ" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_m4clGF9eEeic0-R3_AhqHQ" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_htuXMF9fEeic0-R3_AhqHQ" id="_rLK-gF9eEeic0-R3_AhqHQ" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_TsJ5YHt4EeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_rNkLMF9eEeic0-R3_AhqHQ">
       <baseItem xmi:id="_rNkLMV9eEeic0-R3_AhqHQ" id="_rLK-gF9eEeic0-R3_AhqHQ" version="0.1" type="joblet"/>
