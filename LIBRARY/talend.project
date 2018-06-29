@@ -1109,7 +1109,6 @@
       <relatedItems xmi:id="_TnLn_i3UEeiSHNHsIP88gA" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_TnLn_y3UEeiSHNHsIP88gA" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_oij8gESOEei9V-R33DGRwg" id="TalendStringUtil" version="Latest" type="routine"/>
-      <relatedItems xmi:id="_n6jr4ESPEei9V-R33DGRwg" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_TnLoAC3UEeiSHNHsIP88gA">
       <baseItem xmi:id="_TnLoAS3UEeiSHNHsIP88gA" id="_yQc0EOpgEeSr_tWJVL4VTg" version="0.1" type="joblet"/>
