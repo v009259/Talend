@@ -3044,6 +3044,7 @@
       <relatedItems xmi:id="_j6M6US3lEeihbojdf8OQVA" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_j6M6Ui3lEeihbojdf8OQVA" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_j6M6Uy3lEeihbojdf8OQVA" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_cqbkUHtqEeifJvtKfs87eA" id="XMLStringConverter" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_8OCzADDiEei6vZOeAjFOLg">
       <baseItem xmi:id="_8OCzATDiEei6vZOeAjFOLg" id="_8NTMIDDiEei6vZOeAjFOLg" version="0.1" type="job"/>
