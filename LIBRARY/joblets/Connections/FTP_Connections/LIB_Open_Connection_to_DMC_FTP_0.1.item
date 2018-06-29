@@ -3,7 +3,7 @@
   <model:JobletProcess defaultContext="Default" jobType="Standard">
     <context confirmationNeeded="false" name="Default"/>
     <parameters>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="256" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="342" show="false"/>
       <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
       <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
@@ -92,10 +92,11 @@
       <routinesParameter id="_Vs6N4MJaEeS2_ex-gnTiYg" name="StringCapitalizer"/>
       <routinesParameter id="_FS9EEPMGEeSBQq2Gps0TJg" name="StringHandler"/>
       <routinesParameter id="_CoMD4C0dEeiQfpBC8XoikA" name="TalendStringUtil"/>
+      <routinesParameter id="_VcThcE5dEeadUd1qiTV1FQ" name="XMLStringConverter"/>
     </parameters>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="352" posY="192" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = &quot;&quot;;&#xA;&#xA;path += context.root_folder + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;configs&quot;           + (String)globalMap.get(&quot;slash&quot;);&#xA;path += context.env         + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;banner_&quot; + ((Short)globalMap.get(&quot;banner_id&quot;)).toString() + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;dmc_ftp_config.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;// e.g. '/home/data/configs/&lt;ENV>/banner_&lt;banner_id>/dmc_ftp_config.txt'&#xA;globalMap.put(&quot;config_file_path&quot;,  path);&#xA;"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="String path = (String)globalMap.get(&quot;config_folder&quot;);&#xA;&#xA;path += &quot;banner_&quot; + ((Short)globalMap.get(&quot;banner_id&quot;)).toString() + (String)globalMap.get(&quot;slash&quot;);&#xA;path += &quot;dmc_ftp_config.txt&quot;;&#xA;&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc-ftp config-file path: &quot; + path);&#xA;&#xA;// e.g. '/home/data/configs/&lt;ENV>/banner_&lt;banner_id>/dmc_ftp_config.txt'&#xA;globalMap.put(&quot;config_file_path&quot;,  path);&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
@@ -145,7 +146,7 @@
       </elementParameter>
       <elementParameter field="TEXT" name="DESTINATION" value="" show="false"/>
       <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
-      <elementParameter field="TEXT" name="LABEL" value="dmc_ftp_fl_config_file"/>
+      <elementParameter field="TEXT" name="LABEL" value="config_file"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tFileInputDelimited_1">
@@ -217,25 +218,16 @@
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     </node>
-    <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="352" posY="64" sizeX="96" sizeY="32">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="// e.g. '/home/data/PIM/PROD/configs/config_pim_db.txt'&#xA;if(System.getProperty(&quot;os.name&quot;).startsWith(&quot;Windows&quot;)) {&#xA;&#x9;globalMap.put(&quot;slash&quot;, &quot;\\&quot;);&#xA;}&#xA;else {&#xA;&#x9;globalMap.put(&quot;slash&quot;, &quot;/&quot;);&#xA;}"/>
-      <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-      <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
-      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
-      <metadata connector="FLOW" name="tJava_2"/>
-    </node>
     <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="352" posY="448" sizeX="96" sizeY="32">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-      <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Host: &quot; + (String)globalMap.get(&quot;dmc_ftp_Host&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Username: &quot; + (String)globalMap.get(&quot;dmc_ftp_Username&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Port: &quot; + (String)globalMap.get(&quot;dmc_ftp_Port&quot;));"/>
+      <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Host: &quot; + (String)globalMap.get(&quot;dmc_ftp_Host&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Port: &quot; + (String)globalMap.get(&quot;dmc_ftp_Port&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - dmc_ftp_Username: &quot; + (String)globalMap.get(&quot;dmc_ftp_Username&quot;));&#xA;"/>
       <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tJava_3"/>
     </node>
-    <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="0" posY="64">
+    <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="-64" posY="64">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFlowToIterate_2" show="false"/>
       <elementParameter field="CHECK" name="DEFAULT_MAP" value="true"/>
       <elementParameter field="TABLE" name="MAP" show="false"/>
@@ -244,7 +236,7 @@
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tFlowToIterate_2"/>
     </node>
-    <node componentName="tSetGlobalVar" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="192" posY="64">
+    <node componentName="tSetGlobalVar" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="128" posY="64">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tSetGlobalVar_2" show="false"/>
       <elementParameter field="TABLE" name="VARIABLES">
         <elementValue elementRef="KEY" value="&quot;banner_id&quot;"/>
@@ -255,7 +247,7 @@
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tSetGlobalVar_2"/>
     </node>
-    <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="800" posY="64">
+    <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="960" posY="64">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
       <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
       <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
@@ -276,6 +268,22 @@
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tRunJob_1"/>
+    </node>
+    <node componentName="LIB_SetGlobalVars_Config_Folder" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="384" posY="64">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_SetGlobalVars_Config_Folder_1"/>
+      <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
+      <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
+      <elementParameter field="CHECK" name="DUMMY" value="false" show="false"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
+      <elementParameter field="CHECK" name="START" value="false" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="PROCESS_TYPE_VERSION" value="Latest"/>
+      <elementParameter field="CLOSED_LIST" name="TRIGGER_INPUT_1" value="COMPONENT_OK"/>
+      <elementParameter field="COMPONENT_LIST" name="TRIGGER_INPUT_1:COMPONENT_LIST" value="tSetGlobalVar_2"/>
+      <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Config_Folder"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <elementParameter field="CHECK" name="INFORMATION" value="false"/>
+      <elementParameter field="MEMO" name="COMMENT" value=""/>
     </node>
     <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tJava_1" offsetLabelX="0" offsetLabelY="0" source="tJava_1" target="tFileInputDelimited_1">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
@@ -306,9 +314,6 @@
     <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tFTPConnection_1" offsetLabelX="0" offsetLabelY="0" source="tFTPConnection_1" target="TRIGGER_OUTPUT_1">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk3" show="false"/>
     </connection>
-    <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tJava_2" offsetLabelX="0" offsetLabelY="0" source="tJava_2" target="tJava_1">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
-    </connection>
     <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tJava_3" offsetLabelX="0" offsetLabelY="0" source="tJava_3" target="tFTPConnection_1">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk3" show="false"/>
     </connection>
@@ -324,8 +329,11 @@
     <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tFlowToIterate_2" offsetLabelX="0" offsetLabelY="0" source="tFlowToIterate_2" target="tSetGlobalVar_2">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk1" show="false"/>
     </connection>
-    <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tSetGlobalVar_2" offsetLabelX="0" offsetLabelY="0" source="tSetGlobalVar_2" target="tJava_2">
+    <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tSetGlobalVar_2" offsetLabelX="0" offsetLabelY="0" source="tSetGlobalVar_2" target="LIB_SetGlobalVars_Config_Folder_1">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk4" show="false"/>
+    </connection>
+    <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="LIB_SetGlobalVars_Config_Folder_1" offsetLabelX="0" offsetLabelY="0" source="LIB_SetGlobalVars_Config_Folder_1" target="tJava_1">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
     </connection>
     <subjob>
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
@@ -353,11 +361,6 @@
       <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
     </subjob>
     <subjob>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
-      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240" show="false"/>
-      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
-    </subjob>
-    <subjob>
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
       <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240" show="false"/>
       <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
@@ -377,6 +380,11 @@
       <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240" show="false"/>
       <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
     </subjob>
+    <subjob>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_SetGlobalVars_Config_Folder_1" show="false"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240" show="false"/>
+      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
+    </subjob>
     <jobletNodes componentName="TRIGGER_OUTPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="384" posY="704" trigger="true">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="TRIGGER_OUTPUT_1"/>
       <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
@@ -386,7 +394,7 @@
       <elementParameter field="CHECK" name="INFORMATION" value="false"/>
       <elementParameter field="MEMO" name="COMMENT" value=""/>
     </jobletNodes>
-    <jobletNodes componentName="INPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="-160" posY="64" input="true">
+    <jobletNodes componentName="INPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="-224" posY="64" input="true">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="INPUT_1"/>
       <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
       <elementParameter field="CHECK" name="START" value="true" show="false"/>
