@@ -198,14 +198,14 @@
       <elementParameter field="TEXT" name="HOST" value="(String)globalMap.get(&quot;akamai_ftp_Host&quot;)"/>
       <elementParameter field="TEXT" name="PORT" value="Integer.valueOf((String)globalMap.get(&quot;akamai_ftp_Port&quot;))"/>
       <elementParameter field="TEXT" name="USER" value="(String)globalMap.get(&quot;akamai_ftp_Username&quot;)"/>
-      <elementParameter field="PASSWORD" name="PASS" value="0RMsyjmybrE="/>
+      <elementParameter field="PASSWORD" name="PASS" value="1S3Xjq1eNgafE/ZXMeUtc5qUTdsW7wVO0Ko/p6g9wrqQpNE6bIU3/BP2Ayahz3CA"/>
       <elementParameter field="CHECK" name="SFTP" value="true"/>
       <elementParameter field="CHECK" name="FTPS" value="false" show="false"/>
       <elementParameter field="FILE" name="KEYSTORE_FILE" value="&quot;&quot;" show="false"/>
       <elementParameter field="PASSWORD" name="KEYSTORE_PASS" value="k0OOTVG4MsZpHb1iYbZyRw==" show="false"/>
       <elementParameter field="CLOSED_LIST" name="AUTH_METHOD" value="PUBLICKEY"/>
       <elementParameter field="FILE" name="PRIVATEKEY" value="(String)globalMap.get(&quot;akamai_ftp_Private_Key&quot;)"/>
-      <elementParameter field="PASSWORD" name="PASSPHRASE" value="MgweFsHqosJJEIpL/vF3oQ=="/>
+      <elementParameter field="PASSWORD" name="PASSPHRASE" value="1S3Xjq1eNgafE/ZXMeUtc5qUTdsW7wVO0Ko/p6g9wrokvALD5HU80W9x7ChXlsN0"/>
       <elementParameter field="CLOSED_LIST" name="CONNECT_MODE" value="PASSIVE" show="false"/>
       <elementParameter field="CLOSED_LIST" name="SECURITY_MODE" value="IMPLICIT" show="false"/>
       <elementParameter field="CHECK" name="USE_ENCODING" value="false"/>
