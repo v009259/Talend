@@ -15,7 +15,7 @@
     </context>
     <parameters>
       <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="512" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="384" show="false"/>
       <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
       <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
@@ -204,7 +204,7 @@
       <elementParameter field="TEXT" name="HOST" value="(String)globalMap.get(&quot;pim_Server&quot;)"/>
       <elementParameter field="TEXT" name="TYPE" value="MySQL" show="false"/>
       <elementParameter field="TEXT" name="PORT" value="Integer.valueOf((String)globalMap.get(&quot;pim_Port&quot;))"/>
-      <elementParameter field="TEXT" name="DBNAME" value="(String)globalMap.get(&quot;pim_Database&quot;)"/>
+      <elementParameter field="TEXT" name="DBNAME" value="(String)globalMap.get(&quot;pim_Database&quot;) + &quot;_cdc&quot;"/>
       <elementParameter field="TEXT" name="PROPERTIES" value="(String)globalMap.get(&quot;pim_AdditionalParams&quot;)"/>
       <elementParameter field="TEXT" name="USER" value="(String)globalMap.get(&quot;pim_Login&quot;)"/>
       <elementParameter field="PASSWORD" name="PASS" value="1S3Xjq1eNgafE/ZXMeUtc0RLlrc5YhFllGyV06/OPvISD25e073IHA=="/>
@@ -216,7 +216,7 @@
       <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
       <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
       <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
-      <elementParameter field="TEXT" name="LABEL" value="PIM"/>
+      <elementParameter field="TEXT" name="LABEL" value="PIM_CDC"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     </node>
