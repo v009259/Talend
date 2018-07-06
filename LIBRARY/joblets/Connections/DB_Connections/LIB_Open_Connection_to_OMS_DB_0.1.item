@@ -222,7 +222,7 @@
     </node>
     <node componentName="tDie" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="320" posY="576">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDie_2" show="false"/>
-      <elementParameter field="TEXT" name="MESSAGE" value="&quot;ERROR: conntection to OMS failed&quot;"/>
+      <elementParameter field="TEXT" name="MESSAGE" value="&quot;ERROR: conntection to OMS-DB failed&quot;"/>
       <elementParameter field="TEXT" name="CODE" value="4"/>
       <elementParameter field="CLOSED_LIST" name="PRIORITY" value="5"/>
       <elementParameter field="CHECK" name="EXIT_JVM" value="false"/>
