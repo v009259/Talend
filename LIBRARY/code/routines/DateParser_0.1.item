@@ -1,7 +1,6 @@
 package routines;
 
 import java.util.Date;
-import java.util.Locale;
 import java.util.TimeZone;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
@@ -22,7 +21,7 @@ public class DateParser {
      * 
      * {Category} User Defined
      * 
-     * {param} string("a date to parse") input: The string needed to be parsed to a date.
+     * {@param} string("a date to parse") input: The string needed to be parsed to a date.
      * 
      * {example} helloExemple("world") # hello world !.
      */
@@ -73,9 +72,9 @@ public class DateParser {
      * 
      * {Category} User Defined
      * 
-     * {param} string("a date to parse") input: The string needed to be parsed to a date.
-     * {param} string("the format for the output string") 
-     * {param} string("the target time zone: UTC, CEST")
+     * {@param} string("a date to parse") input: The string needed to be parsed to a date.
+     * {@param} string("the format for the output string") 
+     * {@param} string("the target time zone: UTC, CEST")
      * 
      * {example} parseToFormat("2012-07-01 09:00:00", "yyyy-MM-dd HH:mm:ss", "CEST")
      */
