@@ -1,2 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-04-20T13:16:55.976+0200"/>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-07-13T17:28:36.849+0200">
+  <deletedItems id="_ElkVQIZvEeigfuEq_sZqEg" path="Tmall/Tmall_2_Order_Status_Report" type="PROCESS"/>
+</recyclebin:RecycleBin>
