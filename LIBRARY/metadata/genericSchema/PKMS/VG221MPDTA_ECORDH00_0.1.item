@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_giHqQIjhEeiDl93YPpIgbA" comment="connectionComment" label="connectionLabel" dataPackage="_giHqQYjhEeiDl93YPpIgbA" mappingTypeUsed="true" mappingTypeId="as400_id"/>
+  <TalendMetadata:GenericPackage xmi:id="_giHqQYjhEeiDl93YPpIgbA" dataManager="_giHqQIjhEeiDl93YPpIgbA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_giHqQojhEeiDl93YPpIgbA" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqQ4jhEeiDl93YPpIgbA" name="E1WHSE" id="7" label="E1WHSE" length="2" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqRIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqRYjhEeiDl93YPpIgbA" name="E1ORDR" id="8" label="E1ORDR" length="26" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqRojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqR4jhEeiDl93YPpIgbA" name="E1STAT" id="9" label="E1STAT" length="2" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqSIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqSYjhEeiDl93YPpIgbA" name="E1OTYP" id="10" label="E1OTYP" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqSojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqS4jhEeiDl93YPpIgbA" name="E1ODAT" id="11" label="E1ODAT" length="26" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqTIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqTYjhEeiDl93YPpIgbA" name="E1SVIA" id="12" label="E1SVIA" length="3" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqTojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqT4jhEeiDl93YPpIgbA" name="E1OCNY" id="133" label="E1OCNY" length="2" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqUIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqUYjhEeiDl93YPpIgbA" name="E1CURR" id="134" label="E1CURR" length="3" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqUojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqU4jhEeiDl93YPpIgbA" name="E1BCST" id="135" label="E1BCST" length="40" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqVIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqVYjhEeiDl93YPpIgbA" name="E1BFNM" id="136" label="E1BFNM" length="32" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqVojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqV4jhEeiDl93YPpIgbA" name="E1BMNM" id="137" label="E1BMNM" length="16" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqWIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqWYjhEeiDl93YPpIgbA" name="E1BLNM" id="138" label="E1BLNM" length="32" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqWojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqW4jhEeiDl93YPpIgbA" name="E1BDR1" id="139" label="E1BDR1" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqXIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqXYjhEeiDl93YPpIgbA" name="E1BDR2" id="140" label="E1BDR2" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqXojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqX4jhEeiDl93YPpIgbA" name="E1BDR3" id="141" label="E1BDR3" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqYIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqYYjhEeiDl93YPpIgbA" name="E1BCTY" id="142" label="E1BCTY" length="60" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqYojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqY4jhEeiDl93YPpIgbA" name="E1BCNY" id="143" label="E1BCNY" length="2" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqZIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqZYjhEeiDl93YPpIgbA" name="E1BZIP" id="144" label="E1BZIP" length="10" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqZojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqZ4jhEeiDl93YPpIgbA" name="E1BPHN" id="145" label="E1BPHN" length="20" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqaIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqaYjhEeiDl93YPpIgbA" name="E1SCST" id="146" label="E1SCST" length="40" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqaojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqa4jhEeiDl93YPpIgbA" name="E1SFNM" id="147" label="E1SFNM" length="32" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqbIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqbYjhEeiDl93YPpIgbA" name="E1SMNM" id="148" label="E1SMNM" length="16" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqbojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqb4jhEeiDl93YPpIgbA" name="E1SLNM" id="311" label="E1SLNM" length="32" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqcIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqcYjhEeiDl93YPpIgbA" name="E1SDR1" id="312" label="E1SDR1" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqcojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqc4jhEeiDl93YPpIgbA" name="E1SDR2" id="313" label="E1SDR2" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqdIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqdYjhEeiDl93YPpIgbA" name="E1SDR3" id="314" label="E1SDR3" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqdojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqd4jhEeiDl93YPpIgbA" name="E1SCTY" id="315" label="E1SCTY" length="60" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqeIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqeYjhEeiDl93YPpIgbA" name="E1SCNY" id="316" label="E1SCNY" length="2" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqeojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqe4jhEeiDl93YPpIgbA" name="E1OCND" id="317" label="E1OCND" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqfIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqfYjhEeiDl93YPpIgbA" name="E1SCND" id="318" label="E1SCND" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqfojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqf4jhEeiDl93YPpIgbA" name="E1SZIP" id="319" label="E1SZIP" length="10" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqgIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqgYjhEeiDl93YPpIgbA" name="E1SPHN" id="320" label="E1SPHN" length="20" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqgojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqg4jhEeiDl93YPpIgbA" name="E1TAMT" id="321" label="E1TAMT" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqhIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqhYjhEeiDl93YPpIgbA" name="E1MAMT" id="333" label="E1MAMT" length="-1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqhojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqh4jhEeiDl93YPpIgbA" name="E1DAMT" id="322" label="E1DAMT" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqiIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqiYjhEeiDl93YPpIgbA" name="E1SHMT" id="323" label="E1SHMT" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqiojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqi4jhEeiDl93YPpIgbA" name="E1TAXC" id="324" label="E1TAXC" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqjIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqjYjhEeiDl93YPpIgbA" name="E1PAYT" id="325" label="E1PAYT" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqjojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqj4jhEeiDl93YPpIgbA" name="E1AUTS" id="326" label="E1AUTS" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqkIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqkYjhEeiDl93YPpIgbA" name="E1AUTC" id="327" label="E1AUTC" length="32" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqkojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqk4jhEeiDl93YPpIgbA" name="E1BILL" id="328" label="E1BILL" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqlIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqlYjhEeiDl93YPpIgbA" name="E1CFLG" id="329" label="E1CFLG" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqlojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHql4jhEeiDl93YPpIgbA" name="E1CONF" id="330" label="E1CONF" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqmIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqmYjhEeiDl93YPpIgbA" name="E1SLBL" id="331" label="E1SLBL" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqmojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqm4jhEeiDl93YPpIgbA" name="E1SHFL" id="332" label="E1SHFL" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqnIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqnYjhEeiDl93YPpIgbA" name="E1DOCN" id="438" label="E1DOCN" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqnojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqn4jhEeiDl93YPpIgbA" name="E1CRTD" id="439" label="E1CRTD" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqoIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqoYjhEeiDl93YPpIgbA" name="E1CRTT" id="440" label="E1CRTT" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqoojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqo4jhEeiDl93YPpIgbA" name="E1CHGD" id="441" label="E1CHGD" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqpIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqpYjhEeiDl93YPpIgbA" name="E1CHGT" id="442" label="E1CHGT" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqpojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqp4jhEeiDl93YPpIgbA" name="E1PROG" id="443" label="E1PROG" length="10" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqqIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqqYjhEeiDl93YPpIgbA" name="E1USER" id="444" label="E1USER" length="10" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqqojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqq4jhEeiDl93YPpIgbA" name="E1SRCE" id="445" label="E1SRCE" length="15" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqrIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqrYjhEeiDl93YPpIgbA" name="E1GRP" id="446" label="E1GRP" length="1" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqrojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqr4jhEeiDl93YPpIgbA" name="E1RDOC" id="447" label="E1RDOC" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqsIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqsYjhEeiDl93YPpIgbA" name="E1PAYM" id="448" label="E1PAYM" length="30" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqsojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqs4jhEeiDl93YPpIgbA" name="E1CC" id="449" label="E1CC" length="4" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqtIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqtYjhEeiDl93YPpIgbA" name="E1CARCD" id="450" label="E1CARCD" length="5" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqtojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqt4jhEeiDl93YPpIgbA" name="E1EMAIL1" id="451" label="E1EMAIL1" length="50" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHquIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHquYjhEeiDl93YPpIgbA" name="E1CLANG" id="452" label="E1CLANG" length="2" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHquojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqu4jhEeiDl93YPpIgbA" name="E1FUT1" id="453" label="E1FUT1" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqvIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqvYjhEeiDl93YPpIgbA" name="E1FUT2" id="454" label="E1FUT2" length="-1" precision="-1" sourceType="INTEGER" talendType="id_Long">
+        <initialValue xmi:id="_giHqvojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqv4jhEeiDl93YPpIgbA" name="E1FUT3" id="455" label="E1FUT3" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqwIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqwYjhEeiDl93YPpIgbA" name="E1FUT4" id="456" label="E1FUT4" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqwojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqw4jhEeiDl93YPpIgbA" name="E1FUT5" id="457" label="E1FUT5" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqxIjhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqxYjhEeiDl93YPpIgbA" name="E1FUT6" id="458" label="E1FUT6" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqxojhEeiDl93YPpIgbA"/>
+      </feature>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_giHqx4jhEeiDl93YPpIgbA" name="E1FUT7" id="459" label="E1FUT7" length="100" precision="-1" sourceType="VARCHAR" talendType="id_String">
+        <initialValue xmi:id="_giHqyIjhEeiDl93YPpIgbA"/>
+      </feature>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>
