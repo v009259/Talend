@@ -3825,6 +3825,7 @@
       <relatedItems xmi:id="_fCkIBIawEeiGMuYLQHnsQA" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_fCkIBYawEeiGMuYLQHnsQA" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_1jCrQIawEeiGMuYLQHnsQA" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_Day8gIjmEeiDl93YPpIgbA" id="_gYudsIjhEeiDl93YPpIgbA - metadata" version="Latest" type="schema"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_T9dmUIaxEeiGMuYLQHnsQA">
       <baseItem xmi:id="_T9dmUYaxEeiGMuYLQHnsQA" id="_Cnoi8IaxEeiGMuYLQHnsQA" version="0.1" type="job"/>
