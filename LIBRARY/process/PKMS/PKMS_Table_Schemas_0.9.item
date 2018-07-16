@@ -192,7 +192,7 @@
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
     <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
-    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  &#x9;E1WHSE,&#xA;&#x9;E1ORDR,&#xA;&#x9;E1STAT,&#xA;&#x9;E1OTYP,&#xA;&#x9;E1ODAT,&#xA;&#x9;E1SVIA,&#xA;&#x9;E10CNY,&#xA;&#x9;E1CURR,&#xA;&#x9;E1BCST,&#xA;&#x9;E1BFNM,&#xA;&#x9;E1BMNM,&#xA;&#x9;E1BLNM,&#xA;&#x9;E1BDR1,&#xA;&#x9;E1BDR2,&#xA;&#x9;E1BDR3,&#xA;&#x9;E1BCTY,&#xA;&#x9;E1BCNY,&#xA;&#x9;E1BZIP,&#xA;&#x9;E1BPHN,&#xA;&#x9;E1SCST,&#xA;&#x9;E1SFNM,&#xA;&#x9;E1SMNM&#xA;FROM VG221MPDTA.ECORDH00&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  &#x9;E1WHSE,&#xA;&#x9;E1ORDR,&#xA;&#x9;E1STAT,&#xA;&#x9;E1OTYP,&#xA;&#x9;E1ODAT,&#xA;&#x9;E1SVIA,&#xA;&#x9;E1OCNY,&#xA;&#x9;E1CURR,&#xA;&#x9;E1BCST,&#xA;&#x9;E1BFNM,&#xA;&#x9;E1BMNM,&#xA;&#x9;E1BLNM,&#xA;&#x9;E1BDR1,&#xA;&#x9;E1BDR2,&#xA;&#x9;E1BDR3,&#xA;&#x9;E1BCTY,&#xA;&#x9;E1BCNY,&#xA;&#x9;E1BZIP,&#xA;&#x9;E1BPHN,&#xA;&#x9;E1SCST,&#xA;&#x9;E1SFNM,&#xA;&#x9;E1SMNM&#xA;FROM VG221MPDTA.ECORDH00&quot;"/>
     <elementParameter field="MAPPING_TYPE" name="MAPPING" value="as400_id" show="false"/>
     <elementParameter field="TEXT" name="PROPERTIES" value="&quot;prompt=false&quot;"/>
     <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
@@ -211,7 +211,7 @@
       <elementValue elementRef="TRIM" value="false"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="E1SVIA"/>
       <elementValue elementRef="TRIM" value="false"/>
-      <elementValue elementRef="SCHEMA_COLUMN" value="E10CNY"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="E1OCNY"/>
       <elementValue elementRef="TRIM" value="false"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="E1CURR"/>
       <elementValue elementRef="TRIM" value="false"/>
@@ -254,7 +254,7 @@
       <column comment="" key="false" length="1" name="E1OTYP" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="1" usefulColumn="true"/>
       <column comment="" key="false" length="26" name="E1ODAT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="26" usefulColumn="true"/>
       <column comment="" key="false" length="3" name="E1SVIA" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="3" usefulColumn="true"/>
-      <column comment="" key="false" length="2" name="E10CNY" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
+      <column comment="" key="false" length="2" name="E1OCNY" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
       <column comment="" key="false" length="3" name="E1CURR" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="3" usefulColumn="true"/>
       <column comment="" key="false" length="40" name="E1BCST" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="40" usefulColumn="true"/>
       <column comment="" key="false" length="32" name="E1BFNM" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="32" usefulColumn="true"/>
@@ -298,7 +298,7 @@
       <elementValue elementRef="LENGTH" value="10"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="E1SVIA"/>
       <elementValue elementRef="LENGTH" value="10"/>
-      <elementValue elementRef="SCHEMA_COLUMN" value="E10CNY"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="E1OCNY"/>
       <elementValue elementRef="LENGTH" value="10"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="E1CURR"/>
       <elementValue elementRef="LENGTH" value="10"/>
@@ -343,7 +343,7 @@
       <column comment="" key="false" length="1" name="E1OTYP" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="1" usefulColumn="true"/>
       <column comment="" key="false" length="26" name="E1ODAT" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="26" usefulColumn="true"/>
       <column comment="" key="false" length="3" name="E1SVIA" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="3" usefulColumn="true"/>
-      <column comment="" key="false" length="2" name="E10CNY" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
+      <column comment="" key="false" length="2" name="E1OCNY" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
       <column comment="" key="false" length="3" name="E1CURR" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="3" usefulColumn="true"/>
       <column comment="" key="false" length="40" name="E1BCST" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="40" usefulColumn="true"/>
       <column comment="" key="false" length="32" name="E1BFNM" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="32" usefulColumn="true"/>
@@ -390,7 +390,7 @@
       <elementValue elementRef="TRACE_COLUMN" value="E1SCST"/>
       <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
       <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
-      <elementValue elementRef="TRACE_COLUMN" value="E10CNY"/>
+      <elementValue elementRef="TRACE_COLUMN" value="E1OCNY"/>
       <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
       <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       <elementValue elementRef="TRACE_COLUMN" value="E1CURR"/>
