@@ -3980,6 +3980,7 @@
       <relatedItems xmi:id="_CNvJlKuCEeibRvBvnVwv3w" id="StringHandler" version="Latest" type="routine"/>
       <relatedItems xmi:id="_CNvJlauCEeibRvBvnVwv3w" id="LiveStateLogger" version="Latest" type="routine"/>
       <relatedItems xmi:id="_ZN5ScKuCEeibRvBvnVwv3w" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_8ZTzIKuJEeibRvBvnVwv3w" id="CustomStringHandling" version="Latest" type="routine"/>
     </ItemsRelations>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
