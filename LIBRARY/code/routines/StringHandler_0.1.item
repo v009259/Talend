@@ -75,6 +75,10 @@ public class CustomStringHandling {
     	
     	str = str.replaceAll("ß", "ss");
     	
+    	str = str.replaceAll("&", "-");
+    	
+    	str = str.replaceAll("[^a-zA-Z]+","");
+    	
         return str;
     }
     
