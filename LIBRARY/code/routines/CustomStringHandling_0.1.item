@@ -77,6 +77,8 @@ public class CustomStringHandling {
     	
     	str = str.replaceAll(" ", "");
     	
+    	str = str.toLowerCase();
+    	
     	str = str.replaceAll("[^a-zA-Z]+","-");
     	
         return str;
