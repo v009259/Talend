@@ -21,14 +21,14 @@ import java.util.regex.Pattern;
  * 
  * 5. {example} gives a example for the Function. it is optional.
  */
-public class StringHandler {
+public class CustomStringHandling {
 
 	 /**
      * capFirstAll: transforms every first letter of a word in a text to uppercase.
      * 
      * {talendTypes} String
      * 
-     * {Category} User Defined
+     * {Category} StringHandling
      * 
      * {param} string("str") input: The string need to be transformed.
      * 
@@ -57,7 +57,7 @@ public class StringHandler {
      * 
      * {talendTypes} String
      * 
-     * {Category} User Defined
+     * {Category} StringHandling
      * 
      * {param} string("str") input: The string need to be transformed.
      * 
@@ -74,8 +74,6 @@ public class StringHandler {
     	str = str.replaceAll("ü", "ue");
     	
     	str = str.replaceAll("ß", "ss");
-    	
-    	str = str.replaceAll("[^a-zA-Z]+","");
     	
         return str;
     }
