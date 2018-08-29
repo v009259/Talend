@@ -124,7 +124,7 @@
   </parameters>
   <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="576" posY="128">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-    <elementParameter field="MEMO_JAVA" name="CODE" value="assertEquals(StringHandling.replaceSpecialChars(&quot;Canvas &amp; Skate&quot;), &quot;canvas-skate&quot;);"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="assertEquals(CustomStringHandling.replaceSpecialChars(&quot;Canvas &amp; Skate&quot;), &quot;canvas-skate&quot;);"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="import static org.junit.Assert.assertEquals;"/>
     <elementParameter field="TEXT" name="LABEL" value="replaceSpecialChars"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
