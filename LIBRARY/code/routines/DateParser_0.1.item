@@ -19,7 +19,7 @@ public class DateParser {
      * 
      * {talendTypes} Date
      * 
-     * {Category} User Defined
+     * {Category} DateParser
      * 
      * {@param} string("a date to parse") input: The string needed to be parsed to a date.
      * 
@@ -70,7 +70,7 @@ public class DateParser {
      * 
      * {talendTypes} Date
      * 
-     * {Category} User Defined
+     * {Category} DateParser
      * 
      * {@param} string("a date to parse") input: The string needed to be parsed to a date.
      * {@param} string("the format for the output string") 
