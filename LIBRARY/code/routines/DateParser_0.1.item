@@ -19,7 +19,7 @@ public class DateParser {
      * 
      * {talendTypes} Date
      * 
-     * {Category} User Defined
+     * {Category} DateParser
      * 
      * {@param} string("a date to parse") input: The string needed to be parsed to a date.
      * 
@@ -70,43 +70,45 @@ public class DateParser {
      * 
      * {talendTypes} Date
      * 
-     * {Category} User Defined
+     * {Category} DateParser
      * 
-     * {@param} string("a date to parse") input: The string needed to be parsed to a date.
-     * {@param} string("the format for the output string") 
-     * {@param} string("the target time zone: UTC, CEST")
+     * {param} string("date_str") input: The date string to be converted.
+     * {param} string("source_format") input: The format of the input date string.
+     * {param} string("target_format") input: The format of the target date string.
+     * {param} string("target_time_zone_name") input: The name of the target time zone.
      * 
      * {example} parseToFormat("2012-07-01 09:00:00", "yyyy-MM-dd HH:mm:ss", "CEST")
      */
-    public static String parseToFormat(String str, String target_format, String target_time_zone_name) {
+    public static String parseToFormat(String date_str, String source_format, String target_format, String target_time_zone_name) {
 
     	Date date;
     	String result = "";
-    	SimpleDateFormat formatter = new SimpleDateFormat(target_format);
+    	
+    	SimpleDateFormat source_formatter = new SimpleDateFormat(source_format);
+    	SimpleDateFormat target_formatter = new SimpleDateFormat(target_format);
 
     	TimeZone source_time_zone = TimeZone.getTimeZone("UTC");
     	TimeZone target_timezone = TimeZone.getTimeZone(target_time_zone_name);
     	
     	TimeZone.setDefault(source_time_zone);
     	
-    	datetime_formatter.setTimeZone(source_time_zone);
+    	source_formatter.setTimeZone(source_time_zone);
+    	target_formatter.setTimeZone(target_timezone);
     	
-    	formatter.setTimeZone(target_timezone);
     	
-    	
-    	if(str != null && str != "")
+    	if(date_str != null && date_str != "")
 		{
 			try 
 			{
-				date = (Date) datetime_formatter.parse(str);
-				result = formatter.format(date).toString();
+				date = (Date) source_formatter.parse(date_str);
+				result = target_formatter.format(date).toString();
 			} 
 			catch (ParseException e) 
 			{
 				try 
 				{
-					date = (Date) date_formatter.parse(str);
-					result = formatter.format(date).toString();
+					date = (Date) source_formatter.parse(date_str);
+					result = target_formatter.format(date).toString();
 				} 
 				catch (ParseException e1) 
 				{
