@@ -1,2 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-07-13T17:28:45.415+0200"/>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-09-27T18:41:11.075+0200">
+  <deletedItems id="_4yPccKuiEeiRjvE5DwGw9g" path="SetGlobalVars" type="JOBLET"/>
+</recyclebin:RecycleBin>
