@@ -100,10 +100,12 @@
       <elementParameter field="TABLE" name="VARIABLES">
         <elementValue elementRef="KEY" value="&quot;env_configs_folder&quot;"/>
         <elementValue elementRef="VALUE" value="globalMap.get(&quot;global_configs_folder&quot;) + context.env + globalMap.get(&quot;slash&quot;)"/>
+        <elementValue elementRef="KEY" value="&quot;local_configs_folder&quot;"/>
+        <elementValue elementRef="VALUE" value="globalMap.get(&quot;env_configs_folder&quot;)"/>
         <elementValue elementRef="KEY" value="&quot;config_folder&quot;"/>
         <elementValue elementRef="VALUE" value="globalMap.get(&quot;env_configs_folder&quot;)"/>
       </elementParameter>
-      <elementParameter field="TEXT" name="LABEL" value="set &quot;env_configs_folder&quot;&lt;br> = &quot;config_folder&quot;"/>
+      <elementParameter field="TEXT" name="LABEL" value="set &quot;env_configs_folder&quot;&lt;br>  = &quot;local_configs_folder&quot;&lt;br>  = &quot;config_folder&quot;"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" name="tSetGlobalVar_1"/>
