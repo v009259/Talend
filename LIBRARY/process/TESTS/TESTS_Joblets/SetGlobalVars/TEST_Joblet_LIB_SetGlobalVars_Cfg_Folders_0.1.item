@@ -138,7 +138,7 @@
   </parameters>
   <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="800" posY="320">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
-    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - banner_configs_folder: &quot; + globalMap.get(&quot;banner_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - local_configs_folder : &quot; + globalMap.get(&quot;local_configs_folder&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - global_configs_folder: &quot; + globalMap.get(&quot;global_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - env_configs_folder   : &quot; + globalMap.get(&quot;env_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - banner_configs_folder: &quot; + globalMap.get(&quot;banner_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - local_configs_folder : &quot; + globalMap.get(&quot;local_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_folder        : &quot; + globalMap.get(&quot;config_folder&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
     <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
@@ -166,7 +166,7 @@
       <column comment="" key="false" length="-1" name="banner_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_SetGlobalVars_Configs_Folders" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="192">
+  <node componentName="LIB_SetGlobalVars_Cfg_Folders" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_SetGlobalVars_Banner_Configs_Folder_1"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
@@ -174,7 +174,7 @@
     <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
     <elementParameter field="CHECK" name="START" value="false" show="false"/>
     <elementParameter field="CLOSED_LIST" name="PROCESS_TYPE_VERSION" value="Latest"/>
-    <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Configs_Folders"/>
+    <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Cfg_Folders"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <elementParameter field="CHECK" name="INFORMATION" value="false"/>
@@ -210,7 +210,7 @@
       <column comment="" key="false" length="-1" name="banner_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_SetGlobalVars_Configs_Folders" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="320">
+  <node componentName="LIB_SetGlobalVars_Cfg_Folders" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="320">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_SetGlobalVars_Banner_Configs_Folder_3"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
@@ -218,7 +218,7 @@
     <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
     <elementParameter field="CHECK" name="START" value="false" show="false"/>
     <elementParameter field="CLOSED_LIST" name="PROCESS_TYPE_VERSION" value="Latest"/>
-    <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Configs_Folders"/>
+    <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Cfg_Folders"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <elementParameter field="CHECK" name="INFORMATION" value="false"/>
@@ -238,7 +238,7 @@
   </node>
   <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="800" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
-    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - banner_configs_folder: &quot; + globalMap.get(&quot;banner_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - local_configs_folder : &quot; + globalMap.get(&quot;local_configs_folder&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - global_configs_folder: &quot; + globalMap.get(&quot;global_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - env_configs_folder   : &quot; + globalMap.get(&quot;env_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - banner_configs_folder: &quot; + globalMap.get(&quot;banner_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - local_configs_folder : &quot; + globalMap.get(&quot;local_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_folder        : &quot; + globalMap.get(&quot;config_folder&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
     <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
@@ -266,7 +266,7 @@
       <column comment="" key="false" length="-1" name="banner_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_SetGlobalVars_Configs_Folders" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="448">
+  <node componentName="LIB_SetGlobalVars_Cfg_Folders" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="448">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_SetGlobalVars_Banner_Configs_Folder_15"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
@@ -274,7 +274,7 @@
     <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
     <elementParameter field="CHECK" name="START" value="false" show="false"/>
     <elementParameter field="CLOSED_LIST" name="PROCESS_TYPE_VERSION" value="Latest"/>
-    <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Configs_Folders"/>
+    <elementParameter field="TEXT" name="LABEL" value="LIB_SetGlobalVars_Cfg_Folders"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <elementParameter field="CHECK" name="INFORMATION" value="false"/>
@@ -285,7 +285,7 @@
   </node>
   <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="800" posY="448">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_4" show="false"/>
-    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - banner_configs_folder: &quot; + globalMap.get(&quot;banner_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - local_configs_folder : &quot; + globalMap.get(&quot;local_configs_folder&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - global_configs_folder: &quot; + globalMap.get(&quot;global_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - env_configs_folder   : &quot; + globalMap.get(&quot;env_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - banner_configs_folder: &quot; + globalMap.get(&quot;banner_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - local_configs_folder : &quot; + globalMap.get(&quot;local_configs_folder&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_folder        : &quot; + globalMap.get(&quot;config_folder&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
     <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
     <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
