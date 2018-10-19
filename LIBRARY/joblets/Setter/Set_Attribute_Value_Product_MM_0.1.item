@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:TalendProperties="http://www.talend.org/properties" xmlns:model="http://www.talend.com/joblet.ecore">
-  <model:JobletProcess defaultContext="Default">
+  <model:JobletProcess defaultContext="Default" jobType="Standard">
     <context confirmationNeeded="false" name="Default">
       <contextParameter comment="" name="pim_Port" prompt="pim_Port?" promptNeeded="false" repositoryContextId="_zbYcEN6tEeSKe_NZ35ogFw" type="id_String" value="3306"/>
       <contextParameter comment="" name="pim_AdditionalParams" prompt="pim_AdditionalParams?" promptNeeded="false" repositoryContextId="_zbYcEN6tEeSKe_NZ35ogFw" type="id_String" value="noDatetimeStringSync=true&amp;useUnicode=true&amp;characterEncoding=UTF-8"/>
@@ -10,52 +10,66 @@
       <contextParameter comment="" name="pim_Server" prompt="pim_Server?" promptNeeded="false" repositoryContextId="_zbYcEN6tEeSKe_NZ35ogFw" type="id_String" value="R2D2"/>
     </context>
     <parameters>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0"/>
-      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0"/>
-      <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value=""/>
-      <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="false"/>
-      <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="false"/>
-      <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
-      <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+      <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+      <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="false" show="false"/>
+      <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="false" show="false"/>
+      <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false" show="false"/>
+      <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000" show="false"/>
       <elementParameter field="CHECK" name="STARTABLE" value="true"/>
       <elementParameter field="ICON_SELECTION" name="ICONSELECTION" value=""/>
-      <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
-      <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false"/>
-      <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false"/>
-      <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;C:/talend/5.6.1/studio/workspace/in.csv&quot;"/>
-      <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;"/>
-      <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value=""/>
-      <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="ORACLE_11"/>
-      <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT"/>
-      <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="0RMsyjmybrE="/>
-      <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;"/>
-      <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning"/>
-      <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning"/>
-      <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false"/>
-      <elementParameter field="CHECK" name="DISABLE_ERROR" value="false"/>
-      <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="true"/>
-      <elementParameter field="CHECK" name="DISABLE_INFO" value="true"/>
-      <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value=""/>
-      <elementParameter field="CHECK" name="HEADER_ENABLED" value="false"/>
-      <elementParameter field="TEXT" name="HEADER_LIBRARY" value=""/>
-      <elementParameter field="TEXT" name="HEADER_CODE" value=""/>
-      <elementParameter field="TEXT" name="HEADER_IMPORT" value=""/>
-      <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value=""/>
-      <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false"/>
-      <elementParameter field="TEXT" name="FOOTER_LIBRARY" value=""/>
-      <elementParameter field="TEXT" name="FOOTER_CODE" value=""/>
-      <elementParameter field="TEXT" name="FOOTER_IMPORT" value=""/>
+      <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false" show="false"/>
+      <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+      <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+      <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;C:/talend/5.6.1/studio/workspace/in.csv&quot;" show="false"/>
+      <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="ORACLE_11" show="false"/>
+      <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+      <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="0RMsyjmybrE=" show="false"/>
+      <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+      <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+      <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+      <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="true" show="false"/>
+      <elementParameter field="CHECK" name="DISABLE_INFO" value="true" show="false"/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+      <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+      <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+      <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+      <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+      <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+      <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+      <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+      <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
       <routinesParameter id="_CsmxYJTWEeSUJdFPAQhTSg" name="DQTechnical"/>
       <routinesParameter id="_COstYJTWEeSUJdFPAQhTSg" name="DataOperation"/>
       <routinesParameter id="_CnZhQJTWEeSUJdFPAQhTSg" name="DataQuality"/>
@@ -71,33 +85,33 @@
       <routinesParameter id="_ioK_cLkPEeSwlpTToLATVQ" name="DateParser"/>
       <routinesParameter id="_Vs6N4MJaEeS2_ex-gnTiYg" name="StringCapitalizer"/>
       <routinesParameter id="_FS9EEPMGEeSBQq2Gps0TJg" name="StringHandler"/>
+      <routinesParameter id="_CoMD4C0dEeiQfpBC8XoikA" name="TalendStringUtil"/>
     </parameters>
     <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="128">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_2"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_2" show="false"/>
       <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
       <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
-      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tMysqlConnection_1"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tMysqlConnection_1" show="false"/>
       <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
       <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
       <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
-      <elementParameter field="TEXT" name="TYPE" value="MYSQL"/>
+      <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
       <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
       <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
-      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY"/>
-      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw - pim_attribute_value"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY" show="false"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw - pim_attribute_value" show="false"/>
       <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute_value&quot;"/>
       <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
-      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
       <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
       <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
       <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute_value`.`id`, &#xA;  `pim_attribute_value`.`attr_id`, &#xA;  `pim_attribute_value`.`banner_id`, &#xA;  `pim_attribute_value`.`locale_id`, &#xA;  `pim_attribute_value`.`v_int`, &#xA;  `pim_attribute_value`.`v_double`, &#xA;  `pim_attribute_value`.`v_datetime`, &#xA;  `pim_attribute_value`.`v_varchar`, &#xA;  `pim_attribute_value`.`v_text`, &#xA;  `pim_attribute_value`.`created_at`, &#xA;  `pim_attribute_value`.`updated_at`, &#xA;  `pim_attribute_value`.`_pb_id`, &#xA;  `pim_attribute_value`.`_p_id`, &#xA;  `pim_attribute_value`.`_pi_id`&#xA;FROM `pim_attribute_value`&quot;"/>
       <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
       <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
-      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
-      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
       <elementParameter field="TEXT" name="PROPERTIES" value="context.pim_AdditionalParams"/>
-      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
       <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
       <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
       <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
@@ -132,6 +146,7 @@
         <elementValue elementRef="TRIM" value="false"/>
       </elementParameter>
       <elementParameter field="TEXT" name="LABEL" value="PIM - product_attribute_value"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute_value" name="tMysqlInput_2">
         <column comment="" key="true" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
@@ -179,16 +194,18 @@
       </metadata>
     </node>
     <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="480" posY="320">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_2"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_2" show="false"/>
       <elementParameter field="EXTERNAL" name="MAP" value=""/>
       <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
       <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
       <elementParameter field="IMAGE" name="PREVIEW" value="_RHrVAAC1EeaOguevb_Lk7g-tMap_2-PREVIEW.bmp"/>
-      <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true"/>
-      <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false"/>
+      <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+      <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+      <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
       <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
       <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="false"/>
+      <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute_value_product_mm" name="pavp_mm">
         <column comment="" key="false" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
@@ -272,9 +289,9 @@
           <mapperTableEntries name="attr_id" expression="input.attr_id " type="id_Integer"/>
           <mapperTableEntries name="banner_id" expression="pim_attribute.is_banner_specific ? input.banner_id : null " type="id_Short" nullable="true"/>
           <mapperTableEntries name="assignment_level" expression="" type="id_Object"/>
-          <mapperTableEntries name="prod_customizable" type="id_Byte"/>
-          <mapperTableEntries name="item_customizable" expression="" type="id_Byte"/>
-          <mapperTableEntries name="is_editable" type="id_Byte"/>
+          <mapperTableEntries name="prod_customizable" type="id_Boolean"/>
+          <mapperTableEntries name="item_customizable" expression="" type="id_Boolean"/>
+          <mapperTableEntries name="is_editable" type="id_Boolean"/>
           <mapperTableEntries name="max_values" type="id_Short"/>
           <mapperTableEntries name="created_at" type="id_Date"/>
           <mapperTableEntries name="updated_at" type="id_Date"/>
@@ -312,29 +329,28 @@
       </nodeData>
     </node>
     <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="256" posY="224">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_1"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_1" show="false"/>
       <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
       <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
-      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tMysqlConnection_1"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tMysqlConnection_1" show="false"/>
       <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
       <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
       <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
-      <elementParameter field="TEXT" name="TYPE" value="MYSQL"/>
+      <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
       <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
       <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
       <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute&quot;"/>
       <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
-      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
       <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
       <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
       <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute`.`id`, &#xA;  `pim_attribute`.`class`, &#xA;  `pim_attribute`.`value_type_id`, &#xA;  `pim_attribute`.`input_type`, &#xA;  `pim_attribute`.`maxlen`, &#xA;  `pim_attribute`.`group_id`, &#xA;  `pim_attribute`.`group_pos`, &#xA;  `pim_attribute`.`is_localizable`, &#xA;  `pim_attribute`.`is_translatable`, &#xA;  `pim_attribute`.`is_banner_specific`, &#xA;  `pim_attribute`.`is_predefined`, &#xA;  `pim_attribute`.`matchable_property_type`, &#xA;  `pim_attribute`.`identifier`, &#xA;  `pim_attribute`.`created_at`, &#xA;  `pim_attribute`.`updated_at`, &#xA;  `pim_attribute`.`deleted_at`&#xA;FROM `pim_attribute`&quot;"/>
       <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
       <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
-      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
-      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
       <elementParameter field="TEXT" name="PROPERTIES" value="context.pim_AdditionalParams"/>
-      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
       <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
       <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
       <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
@@ -373,6 +389,7 @@
         <elementValue elementRef="TRIM" value="false"/>
       </elementParameter>
       <elementParameter field="TEXT" name="LABEL" value="PIM - product_attribute"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute" name="tMysqlInput_1">
         <column comment="" key="true" length="5" name="id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
@@ -426,33 +443,32 @@
       </metadata>
     </node>
     <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="672" posY="224">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_3"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_3" show="false"/>
       <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
-      <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw"/>
+      <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw" show="false"/>
       <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
       <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
-      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
       <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
       <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
       <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
-      <elementParameter field="TEXT" name="TYPE" value="MYSQL"/>
+      <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
       <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
       <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
-      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY"/>
-      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw - pim_attribute_banner_mm"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:SCHEMA_TYPE" value="REPOSITORY" show="false"/>
+      <elementParameter field="TECHNICAL" name="SCHEMA:REPOSITORY_SCHEMA_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw - pim_attribute_banner_mm" show="false"/>
       <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute_banner_mm&quot;"/>
       <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
-      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
       <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
       <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
       <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute_banner_mm`.`id`, &#xA;  `pim_attribute_banner_mm`.`attr_id`, &#xA;  `pim_attribute_banner_mm`.`banner_id`, &#xA;  `pim_attribute_banner_mm`.`assignment_level`, &#xA;  `pim_attribute_banner_mm`.`prod_customizable`, &#xA;  `pim_attribute_banner_mm`.`item_customizable`, &#xA;  `pim_attribute_banner_mm`.`is_editable`, &#xA;  `pim_attribute_banner_mm`.`max_values`, &#xA;  `pim_attribute_banner_mm`.`created_at`, &#xA;  `pim_attribute_banner_mm`.`updated_at`, &#xA;  `pim_attribute_banner_mm`.`deleted_at`&#xA;FROM `pim_attribute_banner_mm`&quot;"/>
       <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
       <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
-      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
-      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
       <elementParameter field="TEXT" name="PROPERTIES" value="context.pim_AdditionalParams"/>
-      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
       <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
       <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
       <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
@@ -481,6 +497,7 @@
         <elementValue elementRef="TRIM" value="false"/>
       </elementParameter>
       <elementParameter field="TEXT" name="LABEL" value="__TABLE__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute_banner_mm" name="tMysqlInput_3">
         <column comment="" key="true" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
@@ -495,13 +512,13 @@
         <column comment="assignment level of attribute: (B)ase | (P)roduct | (I)tem | (C)ategory" key="false" length="2" name="assignment_level" nullable="false" pattern="" precision="0" sourceType="BLOB" type="id_Object" usefulColumn="true">
           <additionalField key="Comment" value="assignment level of attribute: (B)ase | (P)roduct | (I)tem | (C)ategory"/>
         </column>
-        <column comment="" defaultValue="'0'" key="false" length="3" name="prod_customizable" nullable="false" pattern="" precision="0" sourceType="TINYINT" type="id_Byte" usefulColumn="true">
+        <column comment="" defaultValue="'0'" key="false" length="-1" name="prod_customizable" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" usefulColumn="true">
           <additionalField key="Comment" value=""/>
         </column>
-        <column comment="" defaultValue="'0'" key="false" length="3" name="item_customizable" nullable="false" pattern="" precision="0" sourceType="TINYINT" type="id_Byte" usefulColumn="true">
+        <column comment="" defaultValue="'0'" key="false" length="-1" name="item_customizable" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" usefulColumn="true">
           <additionalField key="Comment" value=""/>
         </column>
-        <column comment="" defaultValue="'1'" key="false" length="3" name="is_editable" nullable="false" pattern="" precision="0" sourceType="TINYINT" type="id_Byte" usefulColumn="true">
+        <column comment="" defaultValue="'1'" key="false" length="-1" name="is_editable" nullable="false" pattern="" precision="0" sourceType="BIT" type="id_Boolean" usefulColumn="true">
           <additionalField key="Comment" value=""/>
         </column>
         <column comment="" defaultValue="1" key="false" length="5" name="max_values" nullable="false" pattern="" precision="0" sourceType="SMALLINT" type="id_Short" usefulColumn="true">
@@ -516,34 +533,34 @@
         <column comment="" key="false" length="19" name="deleted_at" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="0" sourceType="DATETIME" type="id_Date" usefulColumn="true">
           <additionalField key="Comment" value=""/>
         </column>
+        <additionalProperties key="Comment" value=""/>
       </metadata>
     </node>
     <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="512">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_4"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlInput_4" show="false"/>
       <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
-      <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw"/>
+      <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw" show="false"/>
       <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
       <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
-      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
       <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
       <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
       <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
-      <elementParameter field="TEXT" name="TYPE" value="MYSQL"/>
+      <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
       <elementParameter field="TEXT" name="USER" value="context.pim_Login"/>
       <elementParameter field="PASSWORD" name="PASS" value="8pW6Nmy2kud29GZQ/1UipJAesBRIGqJe"/>
       <elementParameter field="DBTABLE" name="TABLE" value="&quot;pim_attribute_value_product_mm&quot;"/>
       <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
-      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value=""/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
       <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
       <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
       <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT &#xA;  `pim_attribute_value_product_mm`.`id`, &#xA;  `pim_attribute_value_product_mm`.`pb_id`, &#xA;  `pim_attribute_value_product_mm`.`p_id`, &#xA;  `pim_attribute_value_product_mm`.`pi_id`, &#xA;  `pim_attribute_value_product_mm`.`locale_id`, &#xA;  `pim_attribute_value_product_mm`.`apv_id`, &#xA;  `pim_attribute_value_product_mm`.`av_id`, &#xA;  `pim_attribute_value_product_mm`.`value_pos`, &#xA;  `pim_attribute_value_product_mm`.`attr_cust_type_id`, &#xA;  `pim_attribute_value_product_mm`.`created_at`, &#xA;  `pim_attribute_value_product_mm`.`updated_at`&#xA;FROM `pim_attribute_value_product_mm`&quot;"/>
       <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
       <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
-      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
-      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
       <elementParameter field="TEXT" name="PROPERTIES" value="context.pim_AdditionalParams"/>
-      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
       <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
       <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
       <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
@@ -572,6 +589,7 @@
         <elementValue elementRef="TRIM" value="false"/>
       </elementParameter>
       <elementParameter field="TEXT" name="LABEL" value="__TABLE__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute_value_product_mm" name="tMysqlInput_4">
         <column comment="" key="true" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
@@ -610,8 +628,7 @@
       </metadata>
     </node>
     <node componentName="tUniqRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="704" posY="320">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tUniqRow_1"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tUniqRow_1" show="false"/>
       <elementParameter field="TABLE" name="UNIQUE_KEY">
         <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
         <elementValue elementRef="KEY_ATTRIBUTE" value="false"/>
@@ -649,9 +666,11 @@
       </elementParameter>
       <elementParameter field="CHECK" name="ONLY_ONCE_EACH_DUPLICATED_KEY" value="false"/>
       <elementParameter field="CHECK" name="IS_VIRTUAL_COMPONENT" value="false"/>
-      <elementParameter field="OPENED_LIST" name="BUFFER_SIZE" value="M"/>
-      <elementParameter field="DIRECTORY" name="TEMP_DIRECTORY" value=""/>
+      <elementParameter field="OPENED_LIST" name="BUFFER_SIZE" value="M" show="false"/>
+      <elementParameter field="DIRECTORY" name="TEMP_DIRECTORY" value="" show="false"/>
       <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="false"/>
+      <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute_value_product_mm" name="tUniqRow_1">
         <column comment="" key="false" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
@@ -760,14 +779,13 @@
       </metadata>
     </node>
     <node componentName="tMysqlOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="928" posY="320">
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlOutput_1"/>
-      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="/home/melanie/Talend-5.6.1/studio/configuration/lib/java"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMysqlOutput_1" show="false"/>
       <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
-      <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw"/>
+      <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uCLcsNZIEeWEXZyh3jsmNw" show="false"/>
       <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_5"/>
       <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
-      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value=""/>
-      <elementParameter field="TEXT" name="TYPE" value="MYSQL"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
+      <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
       <elementParameter field="TEXT" name="HOST" value="context.pim_Server"/>
       <elementParameter field="TEXT" name="PORT" value="context.pim_Port"/>
       <elementParameter field="TEXT" name="DBNAME" value="context.pim_Database"/>
@@ -778,21 +796,21 @@
       <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT_OR_UPDATE"/>
       <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
       <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
-      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;"/>
+      <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
       <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
-      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id"/>
+      <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
       <elementParameter field="TEXT" name="PROPERTIES" value="context.pim_AdditionalParams"/>
-      <elementParameter field="CHECK" name="EXTENDINSERT" value="false"/>
-      <elementParameter field="LABEL" name="NOTE" value="(Not compatible with reject links)"/>
-      <elementParameter field="TEXT" name="NB_ROWS_PER_INSERT" value="100"/>
-      <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true"/>
-      <elementParameter field="TEXT" name="BATCH_SIZE" value="10000"/>
-      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="CHECK" name="EXTENDINSERT" value="false" show="false"/>
+      <elementParameter field="LABEL" name="NOTE" value="(Not compatible with reject links)" show="false"/>
+      <elementParameter field="TEXT" name="NB_ROWS_PER_INSERT" value="100" show="false"/>
+      <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true" show="false"/>
+      <elementParameter field="TEXT" name="BATCH_SIZE" value="10000" show="false"/>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
       <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
       <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000"/>
       <elementParameter field="TABLE" name="ADD_COLS"/>
       <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
-      <elementParameter field="TABLE" name="FIELD_OPTIONS">
+      <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
         <elementValue elementRef="SCHEMA_COLUMN" value="id"/>
         <elementValue elementRef="UPDATE_KEY" value="false"/>
         <elementValue elementRef="DELETE_KEY" value="false"/>
@@ -850,12 +868,13 @@
         <elementValue elementRef="INSERTABLE" value="true"/>
       </elementParameter>
       <elementParameter field="CHECK" name="USE_HINT_OPTIONS" value="false"/>
-      <elementParameter field="TABLE" name="HINT_OPTIONS"/>
+      <elementParameter field="TABLE" name="HINT_OPTIONS" show="false"/>
       <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
-      <elementParameter field="CHECK" name="ON_DUPLICATE_KEY_UPDATE" value="false"/>
-      <elementParameter field="TABLE" name="DUPLICATED_KEYS"/>
+      <elementParameter field="CHECK" name="ON_DUPLICATE_KEY_UPDATE" value="false" show="false"/>
+      <elementParameter field="TABLE" name="DUPLICATED_KEYS" show="false"/>
       <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false"/>
       <elementParameter field="TEXT" name="LABEL" value="__TABLE__"/>
+      <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
       <metadata connector="FLOW" label="pim_attribute_value_product_mm" name="tMysqlOutput_1">
         <column comment="" key="true" length="10" name="id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
@@ -931,7 +950,7 @@
       </metadata>
     </node>
     <connection connectorName="FLOW" label="input" lineStyle="0" metaname="INPUT_1" offsetLabelX="0" offsetLabelY="0" source="INPUT_1" target="tMap_2">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -970,10 +989,10 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="input"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="input" show="false"/>
     </connection>
     <connection connectorName="FLOW" label="attribute_values" lineStyle="8" metaname="tMysqlInput_2" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_2" target="tMap_2">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -1009,10 +1028,10 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="attribute_values"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="attribute_values" show="false"/>
     </connection>
     <connection connectorName="FLOW" label="pavp_mm" lineStyle="0" metaname="pavp_mm" offsetLabelX="0" offsetLabelY="0" source="tMap_2" target="tUniqRow_1">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -1048,10 +1067,10 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pavp_mm"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pavp_mm" show="false"/>
     </connection>
     <connection connectorName="FLOW" label="pim_attribute" lineStyle="8" metaname="tMysqlInput_1" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_1" target="tMap_2">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -1102,10 +1121,10 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pim_attribute"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="pim_attribute" show="false"/>
     </connection>
     <connection connectorName="FLOW" label="attr_banner_mm" lineStyle="8" metaname="tMysqlInput_3" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_3" target="tMap_2">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -1141,10 +1160,10 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="attr_banner_mm"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="attr_banner_mm" show="false"/>
     </connection>
     <connection connectorName="FLOW" label="existing_pavp_mm" lineStyle="8" metaname="tMysqlInput_4" offsetLabelX="0" offsetLabelY="0" source="tMysqlInput_4" target="tMap_2">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -1180,10 +1199,10 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="existing_pavp_mm"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="existing_pavp_mm" show="false"/>
     </connection>
     <connection connectorName="UNIQUE" label="row1" lineStyle="0" metaname="UNIQUE" offsetLabelX="0" offsetLabelY="0" source="tUniqRow_1" target="tMysqlOutput_1">
-      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
         <elementValue elementRef="TRACE_COLUMN" value="id"/>
         <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
@@ -1219,17 +1238,17 @@
         <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
       </elementParameter>
       <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
     </connection>
     <subjob>
-      <elementParameter field="TEXT" name="UNIQUE_NAME" value="INPUT_1"/>
-      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="INPUT_1" show="false"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="160;190;240" show="false"/>
       <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
     </subjob>
     <jobletNodes componentName="INPUT" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="128" posY="320" input="true">
       <elementParameter field="TEXT" name="UNIQUE_NAME" value="INPUT_1"/>
-      <elementParameter field="CHECK" name="STARTABLE" value="true"/>
-      <elementParameter field="CHECK" name="START" value="true"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
+      <elementParameter field="CHECK" name="START" value="true" show="false"/>
       <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
       <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
       <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
@@ -1239,8 +1258,8 @@
         <column comment="" key="true" length="10" name="pb_id" nullable="false" pattern="" precision="0" sourceType="BIGINT" type="id_Long" usefulColumn="true">
           <additionalField key="Comment" value=""/>
         </column>
-        <column comment="" key="true" name="p_id" nullable="true" pattern="" sourceType="" type="id_Long" usefulColumn="true"/>
-        <column comment="" key="true" name="pi_id" nullable="true" pattern="" sourceType="" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" length="-1" name="p_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Long" usefulColumn="true"/>
+        <column comment="" key="true" length="-1" name="pi_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Long" usefulColumn="true"/>
         <column comment="" key="true" length="5" name="attr_id" nullable="false" pattern="" precision="0" sourceType="INT" type="id_Integer" usefulColumn="true">
           <additionalField key="Comment" value=""/>
         </column>

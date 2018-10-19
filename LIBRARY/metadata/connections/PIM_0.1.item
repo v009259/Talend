@@ -24,7 +24,6 @@
   <orgomg.cwm.resource.relational:Catalog xmi:id="_nkrJgChWEeiBec6fQMl48A" name="flec_test" dataManager="_Q0BD8NZJEeWEXZyh3jsmNw">
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrJgShWEeiBec6fQMl48A" name="talend_PKMS_product_data_temp" id="__8UfQChVEeiBec6fQMl48A" label="talend_PKMS_product_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkrJgihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrJgyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrJhChWEeiBec6fQMl48A" name="STSEA" label="STSEA" length="2" sourceType="SMALLINT" talendType="id_Short">
         <taggedValue xmi:id="_nkrJhShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrJhihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -70,7 +69,6 @@
   <orgomg.cwm.resource.relational:Catalog xmi:id="_nkrJpChWEeiBec6fQMl48A" name="pim_development_talend_v_0_4" dataManager="_Q0BD8NZJEeWEXZyh3jsmNw">
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrJpShWEeiBec6fQMl48A" name="app_optin" id="_NffcoOX2EeWPRoum8ca1DA" label="app_optin" tableType="TABLE">
       <taggedValue xmi:id="_nkrJpihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrJpyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrJqChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkrJqShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrJqihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -109,7 +107,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrJxChWEeiBec6fQMl48A" name="com_locale" id="_NftfEOX2EeWPRoum8ca1DA" label="com_locale" tableType="TABLE">
       <taggedValue xmi:id="_nkrJxShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrJxihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrJxyhWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrJyChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrJyShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -158,7 +155,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrJ6yhWEeiBec6fQMl48A" name="com_language" id="_NgSt4OX2EeWPRoum8ca1DA" label="com_language" tableType="TABLE">
       <taggedValue xmi:id="_nkrJ7ChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrJ7ShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrJ7ihWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrJ7yhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrJ8ChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -212,7 +208,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrKFihWEeiBec6fQMl48A" name="com_gender_translation" id="_Nge7IOX2EeWPRoum8ca1DA" label="com_gender_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkrKFyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrKGChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrKGShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkrKGihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrKGyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -246,7 +241,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrKMShWEeiBec6fQMl48A" name="com_gender_department_mm" id="_NhC70OX2EeWPRoum8ca1DA" label="com_gender_department_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkrKMihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrKMyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrKNChWEeiBec6fQMl48A" name="gender_id" label="gender_id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrKNShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrKNihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -270,7 +264,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrKRChWEeiBec6fQMl48A" name="com_gender" id="_NhPwIOX2EeWPRoum8ca1DA" label="com_gender" tableType="TABLE">
       <taggedValue xmi:id="_nkrKRShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrKRihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrKRyhWEeiBec6fQMl48A" name="id" label="id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrKSChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrKSShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -319,7 +312,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrwoChWEeiBec6fQMl48A" name="com_department" id="_NhdLgOX2EeWPRoum8ca1DA" label="com_department" tableType="TABLE">
       <taggedValue xmi:id="_nkrwoShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrwoihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrwoyhWEeiBec6fQMl48A" name="id" label="id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrwpChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrwpShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -358,7 +350,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrwvyhWEeiBec6fQMl48A" name="com_base_unit" id="_Nhp_0OX2EeWPRoum8ca1DA" label="com_base_unit" tableType="TABLE">
       <taggedValue xmi:id="_nkrwwChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrwwShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrwwihWEeiBec6fQMl48A" name="id" label="id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrwwyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrwxChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -397,7 +388,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrw3ihWEeiBec6fQMl48A" name="com_banner_locale_mm" id="_Nh3bMOX2EeWPRoum8ca1DA" label="com_banner_locale_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkrw3yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrw4ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrw4ShWEeiBec6fQMl48A" name="banner_id" label="banner_id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrw4ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrw4yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -426,7 +416,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrw9ShWEeiBec6fQMl48A" name="com_banner" id="_NiFdoOX2EeWPRoum8ca1DA" label="com_banner" tableType="TABLE">
       <taggedValue xmi:id="_nkrw9ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrw9yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrw-ChWEeiBec6fQMl48A" name="id" label="id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkrw-ShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrw-ihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -475,7 +464,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrxHChWEeiBec6fQMl48A" name="app_user" id="_NiUHIOX2EeWPRoum8ca1DA" label="app_user" tableType="TABLE">
       <taggedValue xmi:id="_nkrxHShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrxHihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrxHyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkrxIChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrxIShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -549,7 +537,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrxVyhWEeiBec6fQMl48A" name="com_marketing_category" id="_NihigOX2EeWPRoum8ca1DA" label="com_marketing_category" tableType="TABLE">
       <taggedValue xmi:id="_nkrxWChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrxWShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrxWihWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkrxWyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrxXChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -588,7 +575,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrxdihWEeiBec6fQMl48A" name="com_marketing_category_translation" id="_NitIsOX2EeWPRoum8ca1DA" label="com_marketing_category_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkrxdyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrxeChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrxeShWEeiBec6fQMl48A" name="mc_id" label="mc_id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkrxeihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrxeyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -622,7 +608,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrxkShWEeiBec6fQMl48A" name="com_organisation" id="_Ni4H0OX2EeWPRoum8ca1DA" label="com_organisation" tableType="TABLE">
       <taggedValue xmi:id="_nkrxkihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrxkyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrxlChWEeiBec6fQMl48A" name="id" comment="organisation: (F)oot(L)ocker" label="id" length="3" sourceType="BLOB" talendType="id_Object" key="true" nullable="false">
         <taggedValue xmi:id="_nkrxlShWEeiBec6fQMl48A" tag="Comment" value="organisation: (F)oot(L)ocker"/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrxlihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -651,7 +636,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrxqChWEeiBec6fQMl48A" name="com_product_category" id="_NjEVEOX2EeWPRoum8ca1DA" label="com_product_category" tableType="TABLE">
       <taggedValue xmi:id="_nkrxqShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrxqihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrxqyhWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkrxrChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrxrShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -690,7 +674,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrxxyhWEeiBec6fQMl48A" name="com_product_category_translation" id="_NjP7QOX2EeWPRoum8ca1DA" label="com_product_category_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkrxyChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrxyShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrxyihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkrxyyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrxzChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -724,7 +707,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkrx4ihWEeiBec6fQMl48A" name="com_product_family" id="_Nja6YOX2EeWPRoum8ca1DA" label="com_product_family" tableType="TABLE">
       <taggedValue xmi:id="_nkrx4yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkrx5ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkrx5ShWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkrx5ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkrx5yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -763,7 +745,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkryAShWEeiBec6fQMl48A" name="com_product_family_translation" id="_NjmgkOX2EeWPRoum8ca1DA" label="com_product_family_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkryAihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkryAyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkryBChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkryBShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkryBihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -797,7 +778,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkryHChWEeiBec6fQMl48A" name="com_product_subfamily" id="_NjyGwOX2EeWPRoum8ca1DA" label="com_product_subfamily" tableType="TABLE">
       <taggedValue xmi:id="_nkryHShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkryHihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkryHyhWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkryIChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkryIShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -836,7 +816,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksXpChWEeiBec6fQMl48A" name="com_product_subfamily_translation" id="_Nj9F4OX2EeWPRoum8ca1DA" label="com_product_subfamily_translation" tableType="TABLE">
       <taggedValue xmi:id="_nksXpShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksXpihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksXpyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nksXqChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksXqShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -870,7 +849,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksXvyhWEeiBec6fQMl48A" name="com_product_type" id="_NkJTIOX2EeWPRoum8ca1DA" label="com_product_type" tableType="TABLE">
       <taggedValue xmi:id="_nksXwChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksXwShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksXwihWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nksXwyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksXxChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -909,7 +887,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksX3ihWEeiBec6fQMl48A" name="com_product_type_translation" id="_NkUSQOX2EeWPRoum8ca1DA" label="com_product_type_translation" tableType="TABLE">
       <taggedValue xmi:id="_nksX3yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksX4ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksX4ShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nksX4ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksX4yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -943,7 +920,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksX-ShWEeiBec6fQMl48A" name="com_system" id="_Nkf4cOX2EeWPRoum8ca1DA" label="com_system" tableType="TABLE">
       <taggedValue xmi:id="_nksX-ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksX-yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksX_ChWEeiBec6fQMl48A" name="id" comment="system: (M)ain(F)rame | (FUT)ura | (O)ffice(L)ine | (I)nter(SH)op(_SHOP) | (I)nter(SH)op(_OMS)" label="id" length="8" sourceType="BLOB" talendType="id_Object" key="true" nullable="false">
         <taggedValue xmi:id="_nksX_ShWEeiBec6fQMl48A" tag="Comment" value="system: (M)ain(F)rame | (FUT)ura | (O)ffice(L)ine | (I)nter(SH)op(_SHOP) | (I)nter(SH)op(_OMS)"/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksX_ihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -987,7 +963,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksYHChWEeiBec6fQMl48A" name="com_value_type" id="_Nkq3kOX2EeWPRoum8ca1DA" label="com_value_type" tableType="TABLE">
       <taggedValue xmi:id="_nksYHShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksYHihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksYHyhWEeiBec6fQMl48A" name="id" comment="value type: (C)urrency | (D)ate | (D)ate(T)ime | (T)ime | (F)loat=double | (I)nt | (B)oolean | (L)ink | (T)e(X)t | (V)archar" label="id" length="2" sourceType="BLOB" talendType="id_Object" key="true" nullable="false">
         <taggedValue xmi:id="_nksYIChWEeiBec6fQMl48A" tag="Comment" value="value type: (C)urrency | (D)ate | (D)ate(T)ime | (T)ime | (F)loat=double | (I)nt | (B)oolean | (L)ink | (T)e(X)t | (V)archar"/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksYIShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1021,7 +996,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksYNyhWEeiBec6fQMl48A" name="com_vendor" id="_Nk2dwOX2EeWPRoum8ca1DA" label="com_vendor" tableType="TABLE">
       <taggedValue xmi:id="_nksYOChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksYOShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksYOihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nksYOyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksYPChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1065,7 +1039,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksYWihWEeiBec6fQMl48A" name="fl_category_export_attribute_terms_prepared_for_export_temp" id="_NlHjgOX2EeWPRoum8ca1DA" label="fl_category_export_attribute_terms_prepared_for_export_temp" tableType="TABLE">
       <taggedValue xmi:id="_nksYWyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksYXChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksYXShWEeiBec6fQMl48A" name="category_id" label="category_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nksYXihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksYXyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1184,7 +1157,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksYuShWEeiBec6fQMl48A" name="fl_category_export_attribute_terms_without_null_values_temp" id="_NlWNAOX2EeWPRoum8ca1DA" label="fl_category_export_attribute_terms_without_null_values_temp" tableType="TABLE">
       <taggedValue xmi:id="_nksYuihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksYuyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksYvChWEeiBec6fQMl48A" name="category_id" label="category_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nksYvShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksYvihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1303,7 +1275,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksZGChWEeiBec6fQMl48A" name="fl_category_lookup_ids_temp" id="_Nlf-AOX2EeWPRoum8ca1DA" label="fl_category_lookup_ids_temp" tableType="TABLE">
       <taggedValue xmi:id="_nksZGShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nksZGihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nksZGyhWEeiBec6fQMl48A" name="category_id" label="category_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nksZHChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nksZHShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1317,7 +1288,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nksZIyhWEeiBec6fQMl48A" name="fl_category_to_children_temp" id="_NlqWEOX2EeWPRoum8ca1DA" label="fl_category_to_children_temp" tableType="TABLE">
       <taggedValue xmi:id="_nksZJChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks-sChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks-sShWEeiBec6fQMl48A" name="id" label="id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nks-sihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks-syhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1336,7 +1306,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks-vShWEeiBec6fQMl48A" name="fl_dq_changed_brands" id="_Nl18QOX2EeWPRoum8ca1DA" label="fl_dq_changed_brands" tableType="TABLE">
       <taggedValue xmi:id="_nks-vihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks-vyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks-wChWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks-wShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks-wihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1385,7 +1354,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks-5ChWEeiBec6fQMl48A" name="fl_dq_changed_ecomm_models" id="_NmA7YOX2EeWPRoum8ca1DA" label="fl_dq_changed_ecomm_models" tableType="TABLE">
       <taggedValue xmi:id="_nks-5ShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks-5ihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks-5yhWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks-6ChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks-6ShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1434,7 +1402,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_CyhWEeiBec6fQMl48A" name="fl_dq_duplicate_general_color" id="_NmL6gOX2EeWPRoum8ca1DA" label="fl_dq_duplicate_general_color" tableType="TABLE">
       <taggedValue xmi:id="_nks_DChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_DShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_DihWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_DyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_EChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1468,7 +1435,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_JihWEeiBec6fQMl48A" name="fl_dq_duplicate_material" id="_NmWSkOX2EeWPRoum8ca1DA" label="fl_dq_duplicate_material" tableType="TABLE">
       <taggedValue xmi:id="_nks_JyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_KChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_KShWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_KihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_KyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1502,7 +1468,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_QShWEeiBec6fQMl48A" name="fl_dq_duplicate_product_category" id="_NmgqoOX2EeWPRoum8ca1DA" label="fl_dq_duplicate_product_category" tableType="TABLE">
       <taggedValue xmi:id="_nks_QihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_QyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_RChWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_RShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_RihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1521,7 +1486,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_UChWEeiBec6fQMl48A" name="fl_dq_duplicate_product_family" id="_NmrpwOX2EeWPRoum8ca1DA" label="fl_dq_duplicate_product_family" tableType="TABLE">
       <taggedValue xmi:id="_nks_UShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_UihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_UyhWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_VChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_VShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1540,7 +1504,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_XyhWEeiBec6fQMl48A" name="fl_dq_duplicate_product_type" id="_Nm2B0OX2EeWPRoum8ca1DA" label="fl_dq_duplicate_product_type" tableType="TABLE">
       <taggedValue xmi:id="_nks_YChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_YShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_YihWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_YyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_ZChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1559,7 +1522,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_bihWEeiBec6fQMl48A" name="fl_dq_duplicate_vendor" id="_NnAZ4OX2EeWPRoum8ca1DA" label="fl_dq_duplicate_vendor" tableType="TABLE">
       <taggedValue xmi:id="_nks_byhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_cChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_cShWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_cihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_cyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1578,7 +1540,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_fShWEeiBec6fQMl48A" name="fl_dq_empty_attribute_title_base" id="_NnLZAOX2EeWPRoum8ca1DA" label="fl_dq_empty_attribute_title_base" tableType="TABLE">
       <taggedValue xmi:id="_nks_fihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_fyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_gChWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_gShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_gihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1612,7 +1573,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nks_mChWEeiBec6fQMl48A" name="fl_dq_empty_ecomm_model" id="_NnWYIOX2EeWPRoum8ca1DA" label="fl_dq_empty_ecomm_model" tableType="TABLE">
       <taggedValue xmi:id="_nks_mShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nks_mihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nks_myhWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nks_nChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nks_nShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1646,7 +1606,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nktl0ihWEeiBec6fQMl48A" name="fl_dq_import_issues_overview" id="_NnmPwOX2EeWPRoum8ca1DA" label="fl_dq_import_issues_overview" tableType="TABLE">
       <taggedValue xmi:id="_nktl0yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nktl1ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nktl1ShWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nktl1ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nktl1yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1790,7 +1749,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nktmRShWEeiBec6fQMl48A" name="fl_dq_not_ecomm_products" id="_Nnx18OX2EeWPRoum8ca1DA" label="fl_dq_not_ecomm_products" tableType="TABLE">
       <taggedValue xmi:id="_nktmRihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nktmRyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nktmSChWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nktmSShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nktmSihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1829,7 +1787,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nktmZChWEeiBec6fQMl48A" name="fl_dq_not_matchable_brands" id="_Nn9cIOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_brands" tableType="TABLE">
       <taggedValue xmi:id="_nktmZShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nktmZihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nktmZyhWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nktmaChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nktmaShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1868,7 +1825,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nktmgyhWEeiBec6fQMl48A" name="fl_dq_not_matchable_campaigns" id="_NoJCUOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_campaigns" tableType="TABLE">
       <taggedValue xmi:id="_nktmhChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nktmhShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nktmhihWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nktmhyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nktmiChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1907,7 +1863,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nktmoihWEeiBec6fQMl48A" name="fl_dq_not_matchable_country_codes" id="_NoTaYOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_country_codes" tableType="TABLE">
       <taggedValue xmi:id="_nktmoyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nktmpChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nktmpShWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nktmpihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nktmpyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1941,7 +1896,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkuM5ShWEeiBec6fQMl48A" name="fl_dq_not_matchable_department_to_gender" id="_No6eYOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_department_to_gender" tableType="TABLE">
       <taggedValue xmi:id="_nkuM5ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkuM5yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkuM6ChWEeiBec6fQMl48A" name="fl_sku_department" label="fl_sku_department" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkuM6ShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkuM6ihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1950,7 +1904,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkuM7ChWEeiBec6fQMl48A" name="fl_dq_not_matchable_general_color" id="_NpGroOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_general_color" tableType="TABLE">
       <taggedValue xmi:id="_nkuM7ShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkuM7ihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkuM7yhWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkuM8ChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkuM8ShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -1989,7 +1942,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkuNCyhWEeiBec6fQMl48A" name="fl_dq_not_matchable_material" id="_NpTf8OX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_material" tableType="TABLE">
       <taggedValue xmi:id="_nkuNDChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkuNDShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkuNDihWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkuNDyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkuNEChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2033,7 +1985,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkuNLihWEeiBec6fQMl48A" name="fl_dq_not_matchable_product_bases_to_size_templates" id="_Npd4AOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_product_bases_to_size_templates" tableType="TABLE">
       <taggedValue xmi:id="_nkuNLyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkuNMChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkuNMShWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkuNMihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkuNMyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2067,7 +2018,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkuz7ihWEeiBec6fQMl48A" name="fl_dq_not_matchable_product_category" id="_Npo3IOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_product_category" tableType="TABLE">
       <taggedValue xmi:id="_nkuz7yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkuz8ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkuz8ShWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkuz8ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkuz8yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2111,7 +2061,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nku0EShWEeiBec6fQMl48A" name="fl_dq_not_matchable_product_family" id="_NpyoIOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_product_family" tableType="TABLE">
       <taggedValue xmi:id="_nku0EihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nku0EyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nku0FChWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nku0FShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nku0FihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2135,7 +2084,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nku0JChWEeiBec6fQMl48A" name="fl_dq_not_matchable_product_items_to_size_templates" id="_Np9AMOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_product_items_to_size_templates" tableType="TABLE">
       <taggedValue xmi:id="_nku0JShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nku0JihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nku0JyhWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nku0KChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nku0KShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2179,7 +2127,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nku0RyhWEeiBec6fQMl48A" name="fl_dq_not_matchable_product_type" id="_NqHYQOX2EeWPRoum8ca1DA" label="fl_dq_not_matchable_product_type" tableType="TABLE">
       <taggedValue xmi:id="_nku0SChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nku0SShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nku0SihWEeiBec6fQMl48A" name="fl_sku_division" label="fl_sku_division" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nku0SyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nku0TChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2223,7 +2170,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nku0aihWEeiBec6fQMl48A" name="fl_dq_product_maturity_issues_overview" id="_NqTlgOX2EeWPRoum8ca1DA" label="fl_dq_product_maturity_issues_overview" tableType="TABLE">
       <taggedValue xmi:id="_nku0ayhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nku0bChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nku0bShWEeiBec6fQMl48A" name="pi_id" label="pi_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nku0bihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nku0byhWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -2312,7 +2258,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nku0sShWEeiBec6fQMl48A" name="fl_inventory_data" id="_NqekoOX2EeWPRoum8ca1DA" label="fl_inventory_data" tableType="TABLE">
       <taggedValue xmi:id="_nku0sihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nku0syhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nku0tChWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nku0tShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nku0tihWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -2371,7 +2316,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbBihWEeiBec6fQMl48A" name="fl_inventory_data_temp" id="_NqpjwOX2EeWPRoum8ca1DA" label="fl_inventory_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkvbByhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbCChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbCShWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbCihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbCyhWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -2425,7 +2369,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbMShWEeiBec6fQMl48A" name="fl_maturity_category_export_attributes" id="_NqzUwOX2EeWPRoum8ca1DA" label="fl_maturity_category_export_attributes" tableType="TABLE">
       <taggedValue xmi:id="_nkvbMihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbMyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbNChWEeiBec6fQMl48A" name="c_id" label="c_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbNShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbNihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2439,7 +2382,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbPChWEeiBec6fQMl48A" name="fl_maturity_category_export_duplicates" id="_Nq9FwOX2EeWPRoum8ca1DA" label="fl_maturity_category_export_duplicates" tableType="TABLE">
       <taggedValue xmi:id="_nkvbPShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbPihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbPyhWEeiBec6fQMl48A" name="c_id" label="c_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbQChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbQShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2453,7 +2395,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbRyhWEeiBec6fQMl48A" name="fl_maturity_category_export_locales" id="_NrGPsOX2EeWPRoum8ca1DA" label="fl_maturity_category_export_locales" tableType="TABLE">
       <taggedValue xmi:id="_nkvbSChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbSShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbSihWEeiBec6fQMl48A" name="c_id" label="c_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbSyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbTChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2467,7 +2408,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbUihWEeiBec6fQMl48A" name="fl_maturity_difference" id="_NrQnwOX2EeWPRoum8ca1DA" label="fl_maturity_difference" tableType="TABLE">
       <taggedValue xmi:id="_nkvbUyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbVChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbVShWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbVihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbVyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2496,7 +2436,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbaShWEeiBec6fQMl48A" name="fl_price_data" id="_NrcN8OX2EeWPRoum8ca1DA" label="fl_price_data" tableType="TABLE">
       <taggedValue xmi:id="_nkvbaihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbayhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbbChWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbbShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbbihWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -2590,7 +2529,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvbtChWEeiBec6fQMl48A" name="fl_price_data_temp" id="_NrpCQOX2EeWPRoum8ca1DA" label="fl_price_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkvbtShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvbtihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvbtyhWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkvbuChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvbuShWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -2679,7 +2617,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvb-yhWEeiBec6fQMl48A" name="fl_product_bases_prepared_for_import_temp" id="_Nr1PgOX2EeWPRoum8ca1DA" label="fl_product_bases_prepared_for_import_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkvb_ChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvb_ShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvb_ihWEeiBec6fQMl48A" name="id" label="id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkvb_yhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvcAChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -2758,7 +2695,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkvcOihWEeiBec6fQMl48A" name="fl_product_data_only_with_existing_brand_and_ecomm_model" id="_NsIxgOX2EeWPRoum8ca1DA" label="fl_product_data_only_with_existing_brand_and_ecomm_model" tableType="TABLE">
       <taggedValue xmi:id="_nkvcOyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkvcPChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkvcPShWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkvcPihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkvcPyhWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -3012,7 +2948,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkwCaChWEeiBec6fQMl48A" name="fl_product_data_only_with_valid_product_attributes" id="_NsbscOX2EeWPRoum8ca1DA" label="fl_product_data_only_with_valid_product_attributes" tableType="TABLE">
       <taggedValue xmi:id="_nkwCaShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkwCaihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkwCayhWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkwCbChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkwCbShWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -3266,7 +3201,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkwDMyhWEeiBec6fQMl48A" name="fl_product_data_prepared_to_autoupdate_brand_and_ecomm_model" id="_NsmEgOX2EeWPRoum8ca1DA" label="fl_product_data_prepared_to_autoupdate_brand_and_ecomm_model" tableType="TABLE">
       <taggedValue xmi:id="_nkwDNChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkwDNShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkwDNihWEeiBec6fQMl48A" name="p_id" label="p_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkwDNyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkwDOChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -3345,7 +3279,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkwDcihWEeiBec6fQMl48A" name="fl_product_data_temp" id="_Ns1VEOX2EeWPRoum8ca1DA" label="fl_product_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkwDcyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkwDdChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkwDdShWEeiBec6fQMl48A" name="RETL_OPERATING_DIV_CODE" label="RETL_OPERATING_DIV_CODE" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkwDdihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkwDdyhWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -3594,7 +3527,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkwplyhWEeiBec6fQMl48A" name="fl_product_export_attribute_terms_prepared_for_export_temp" id="_NtBiUOX2EeWPRoum8ca1DA" label="fl_product_export_attribute_terms_prepared_for_export_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkwpmChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkwpmShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkwpmihWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkwpmyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkwpnChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -3723,7 +3655,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkwp_ihWEeiBec6fQMl48A" name="fl_product_export_attribute_terms_without_null_values_temp" id="_NtNIgOX2EeWPRoum8ca1DA" label="fl_product_export_attribute_terms_without_null_values_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkwp_yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkwqAChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkwqAShWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkwqAihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkwqAyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -3852,7 +3783,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkxQYihWEeiBec6fQMl48A" name="fl_product_items_prepared_for_import_temp" id="_NtYHoOX2EeWPRoum8ca1DA" label="fl_product_items_prepared_for_import_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkxQYyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkxQZChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkxQZShWEeiBec6fQMl48A" name="id" label="id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkxQZihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkxQZyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -3931,7 +3861,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkxQoShWEeiBec6fQMl48A" name="fl_product_launch_data_campaigns_temp" id="_Nth4oOX2EeWPRoum8ca1DA" label="fl_product_launch_data_campaigns_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkxQoihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkxQoyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkxQpChWEeiBec6fQMl48A" name="SKU" label="SKU" length="12" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nkxQpShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkxQpihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -3975,7 +3904,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkxQxChWEeiBec6fQMl48A" name="fl_product_launch_data_temp" id="_NtsQsOX2EeWPRoum8ca1DA" label="fl_product_launch_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkxQxShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkxQxihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkxQxyhWEeiBec6fQMl48A" name="SKU" label="SKU" length="12" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nkxQyChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkxQyShWEeiBec6fQMl48A" body="" language="COLUMN_DEF"/>
@@ -4024,7 +3952,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkxQ6yhWEeiBec6fQMl48A" name="fl_products_prepared_for_import_temp" id="_Nt5FAOX2EeWPRoum8ca1DA" label="fl_products_prepared_for_import_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkxQ7ChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkxQ7ShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkxQ7ihWEeiBec6fQMl48A" name="id" label="id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkxQ7yhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkxQ8ChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4128,7 +4055,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkxRPihWEeiBec6fQMl48A" name="fl_updated_campaigns" id="_NuErMOX2EeWPRoum8ca1DA" label="fl_updated_campaigns" tableType="TABLE">
       <taggedValue xmi:id="_nkxRPyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkxRQChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkxRQShWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkxRQihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3MChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4152,7 +4078,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3PihWEeiBec6fQMl48A" name="fl_updated_ean" id="_NuPDQOX2EeWPRoum8ca1DA" label="fl_updated_ean" tableType="TABLE">
       <taggedValue xmi:id="_nkx3PyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3QChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3QShWEeiBec6fQMl48A" name="pi_id" label="pi_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx3QihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3QyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4171,7 +4096,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3TShWEeiBec6fQMl48A" name="fl_updated_fl_only" id="_NuZbUOX2EeWPRoum8ca1DA" label="fl_updated_fl_only" tableType="TABLE">
       <taggedValue xmi:id="_nkx3TihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3TyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3UChWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx3UShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3UihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4195,7 +4119,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3YChWEeiBec6fQMl48A" name="fl_updated_general_color" id="_NuilQOX2EeWPRoum8ca1DA" label="fl_updated_general_color" tableType="TABLE">
       <taggedValue xmi:id="_nkx3YShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3YihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3YyhWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx3ZChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3ZShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4219,7 +4142,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3cyhWEeiBec6fQMl48A" name="fl_updated_launch_date" id="_NurvMOX2EeWPRoum8ca1DA" label="fl_updated_launch_date" tableType="TABLE">
       <taggedValue xmi:id="_nkx3dChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3dShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3dihWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx3dyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3eChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4243,7 +4165,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3hihWEeiBec6fQMl48A" name="fl_updated_material" id="_Nu1gMOX2EeWPRoum8ca1DA" label="fl_updated_material" tableType="TABLE">
       <taggedValue xmi:id="_nkx3hyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3iChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3iShWEeiBec6fQMl48A" name="p_id" label="p_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx3iihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3iyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4267,7 +4188,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3mShWEeiBec6fQMl48A" name="fl_updated_online_only" id="_Nu_RMOX2EeWPRoum8ca1DA" label="fl_updated_online_only" tableType="TABLE">
       <taggedValue xmi:id="_nkx3mihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3myhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3nChWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx3nShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3nihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4291,7 +4211,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3rChWEeiBec6fQMl48A" name="fl_updated_pick_description" id="_NvIbIOX2EeWPRoum8ca1DA" label="fl_updated_pick_description" tableType="TABLE">
       <taggedValue xmi:id="_nkx3rShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3rihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3ryhWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx3sChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3sShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4315,7 +4234,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3vyhWEeiBec6fQMl48A" name="fl_updated_product_category" id="_NvUBUOX2EeWPRoum8ca1DA" label="fl_updated_product_category" tableType="TABLE">
       <taggedValue xmi:id="_nkx3wChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx3wShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx3wihWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx3wyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx3xChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4334,7 +4252,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3zihWEeiBec6fQMl48A" name="fl_updated_product_family" id="_NvdyUOX2EeWPRoum8ca1DA" label="fl_updated_product_family" tableType="TABLE">
       <taggedValue xmi:id="_nkx3zyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx30ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx30ShWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx30ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx30yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4353,7 +4270,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx33ShWEeiBec6fQMl48A" name="fl_updated_product_type" id="_NvnjUOX2EeWPRoum8ca1DA" label="fl_updated_product_type" tableType="TABLE">
       <taggedValue xmi:id="_nkx33ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx33yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx34ChWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx34ShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx34ihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4372,7 +4288,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx37ChWEeiBec6fQMl48A" name="fl_updated_property1" id="_NvwtQOX2EeWPRoum8ca1DA" label="fl_updated_property1" tableType="TABLE">
       <taggedValue xmi:id="_nkx37ShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx37ihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx37yhWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx38ChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx38ShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4396,7 +4311,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx3_yhWEeiBec6fQMl48A" name="fl_updated_property2" id="_Nv6eQOX2EeWPRoum8ca1DA" label="fl_updated_property2" tableType="TABLE">
       <taggedValue xmi:id="_nkx4AChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx4AShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx4AihWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx4AyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx4BChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4420,7 +4334,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx4EihWEeiBec6fQMl48A" name="fl_updated_property3" id="_NwEPQOX2EeWPRoum8ca1DA" label="fl_updated_property3" tableType="TABLE">
       <taggedValue xmi:id="_nkx4EyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx4FChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx4FShWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nkx4FihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx4FyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4444,7 +4357,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx4JShWEeiBec6fQMl48A" name="fl_updated_title_base" id="_NwNZMOX2EeWPRoum8ca1DA" label="fl_updated_title_base" tableType="TABLE">
       <taggedValue xmi:id="_nkx4JihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx4JyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx4KChWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx4KShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx4KihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4463,7 +4375,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx4NChWEeiBec6fQMl48A" name="fl_updated_upc" id="_NwWjIOX2EeWPRoum8ca1DA" label="fl_updated_upc" tableType="TABLE">
       <taggedValue xmi:id="_nkx4NShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx4NihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx4NyhWEeiBec6fQMl48A" name="pi_id" label="pi_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx4OChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx4OShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4482,7 +4393,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx4QyhWEeiBec6fQMl48A" name="fl_updated_variation_attribute" id="_NwgUIOX2EeWPRoum8ca1DA" label="fl_updated_variation_attribute" tableType="TABLE">
       <taggedValue xmi:id="_nkx4RChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkx4RShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkx4RihWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkx4RyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkx4SChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4501,7 +4411,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkx4UihWEeiBec6fQMl48A" name="fl_updated_vendor" id="_NwpeEOX2EeWPRoum8ca1DA" label="fl_updated_vendor" tableType="TABLE">
       <taggedValue xmi:id="_nkyeQChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkyeQShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkyeQihWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkyeQyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyeRChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4520,7 +4429,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkyeTihWEeiBec6fQMl48A" name="fut_product_data_temp" id="_Nw1rUOX2EeWPRoum8ca1DA" label="fut_product_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkyeTyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkyeUChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkyeUShWEeiBec6fQMl48A" name="REFNUMMER" label="REFNUMMER" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkyeUihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyeUyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4639,7 +4547,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkyerShWEeiBec6fQMl48A" name="migrations" id="_Nw-1QOX2EeWPRoum8ca1DA" label="migrations" tableType="TABLE">
       <taggedValue xmi:id="_nkyerihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkyeryhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkyesChWEeiBec6fQMl48A" name="migration" label="migration" length="255" sourceType="VARCHAR" talendType="id_String" nullable="false">
         <taggedValue xmi:id="_nkyesShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyesihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4653,7 +4560,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkyeuChWEeiBec6fQMl48A" name="ol_product_data_temp" id="_NxImQOX2EeWPRoum8ca1DA" label="ol_product_data_temp" tableType="TABLE">
       <taggedValue xmi:id="_nkyeuShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkyeuihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkyeuyhWEeiBec6fQMl48A" name="Artikelnummer" label="Artikelnummer" length="31" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nkyevChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyevShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4727,7 +4633,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkye8yhWEeiBec6fQMl48A" name="pim_attribute" id="_NxS-UOX2EeWPRoum8ca1DA" label="pim_attribute" tableType="TABLE">
       <taggedValue xmi:id="_nkye9ChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkye9ShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkye9ihWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkye9yhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkye-ChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4763,22 +4668,22 @@
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfEChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfEShWEeiBec6fQMl48A" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfEihWEeiBec6fQMl48A" name="is_localizable" label="is_localizable" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfEihWEeiBec6fQMl48A" name="is_localizable" label="is_localizable" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfEyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfFChWEeiBec6fQMl48A" body="'1'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfFShWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfFihWEeiBec6fQMl48A" name="is_translatable" label="is_translatable" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfFihWEeiBec6fQMl48A" name="is_translatable" label="is_translatable" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfFyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfGChWEeiBec6fQMl48A" body="'1'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfGShWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfGihWEeiBec6fQMl48A" name="is_banner_specific" label="is_banner_specific" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfGihWEeiBec6fQMl48A" name="is_banner_specific" label="is_banner_specific" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfGyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfHChWEeiBec6fQMl48A" body="'0'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfHShWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfHihWEeiBec6fQMl48A" name="is_predefined" label="is_predefined" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfHihWEeiBec6fQMl48A" name="is_predefined" label="is_predefined" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfHyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfIChWEeiBec6fQMl48A" body="'0'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfIShWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
@@ -4811,7 +4716,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkyfNihWEeiBec6fQMl48A" name="pim_attribute_banner_mm" id="_Nxd9cOX2EeWPRoum8ca1DA" label="pim_attribute_banner_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkyfNyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkyfOChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkyfOShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkyfOihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfOyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4832,17 +4736,17 @@
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfRyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfSChWEeiBec6fQMl48A" name="ENUM" numericPrecisionRadix="10" javaDataType="1"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfSShWEeiBec6fQMl48A" name="prod_customizable" label="prod_customizable" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfSShWEeiBec6fQMl48A" name="prod_customizable" label="prod_customizable" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfSihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfSyhWEeiBec6fQMl48A" body="'0'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfTChWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfTShWEeiBec6fQMl48A" name="item_customizable" label="item_customizable" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfTShWEeiBec6fQMl48A" name="item_customizable" label="item_customizable" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfTihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfTyhWEeiBec6fQMl48A" body="'0'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfUChWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
       </feature>
-      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfUShWEeiBec6fQMl48A" name="is_editable" label="is_editable" length="3" sourceType="TINYINT" talendType="id_Byte" nullable="false">
+      <feature xsi:type="relational:TdColumn" xmi:id="_nkyfUShWEeiBec6fQMl48A" name="is_editable" label="is_editable" length="-1" sourceType="BIT" talendType="id_Boolean" nullable="false">
         <taggedValue xmi:id="_nkyfUihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfUyhWEeiBec6fQMl48A" body="'1'" language="COLUMN_DEF"/>
         <sqlDataType xmi:id="_nkyfVChWEeiBec6fQMl48A" name="TINYINT" numericPrecisionRadix="10" javaDataType="-6"/>
@@ -4870,7 +4774,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkyfZShWEeiBec6fQMl48A" name="pim_attribute_customization_type" id="_NxnucOX2EeWPRoum8ca1DA" label="pim_attribute_customization_type" tableType="TABLE">
       <taggedValue xmi:id="_nkyfZihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkyfZyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkyfaChWEeiBec6fQMl48A" name="id" comment="attribute customization type: (R)eplace | (P)refix | (S)uffix" label="id" length="2" sourceType="BLOB" talendType="id_Object" key="true" nullable="false">
         <taggedValue xmi:id="_nkyfaShWEeiBec6fQMl48A" tag="Comment" value="attribute customization type: (R)eplace | (P)refix | (S)uffix"/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkyfaihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4899,7 +4802,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzFYShWEeiBec6fQMl48A" name="pim_attribute_group" id="_NxyGgOX2EeWPRoum8ca1DA" label="pim_attribute_group" tableType="TABLE">
       <taggedValue xmi:id="_nkzFYihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzFYyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzFZChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzFZShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzFZihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -4928,7 +4830,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzFeChWEeiBec6fQMl48A" name="pim_attribute_predefined_value" id="_Nx9FoOX2EeWPRoum8ca1DA" label="pim_attribute_predefined_value" tableType="TABLE">
       <taggedValue xmi:id="_nkzFeShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzFeihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzFeyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzFfChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzFfShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5022,7 +4923,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzFwyhWEeiBec6fQMl48A" name="pim_attribute_predefined_value_translation" id="_NyIEwOX2EeWPRoum8ca1DA" label="pim_attribute_predefined_value_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkzFxChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzFxShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzFxihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzFxyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzFyChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5056,7 +4956,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzF3ihWEeiBec6fQMl48A" name="pim_attribute_translation" id="_NyR1wOX2EeWPRoum8ca1DA" label="pim_attribute_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkzF3yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzF4ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzF4ShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzF4ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzF4yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5095,7 +4994,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzF_ShWEeiBec6fQMl48A" name="pim_attribute_value" id="_NyeDAOX2EeWPRoum8ca1DA" label="pim_attribute_value" tableType="TABLE">
       <taggedValue xmi:id="_nkzF_ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzF_yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzGAChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzGAShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzGAihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5169,7 +5067,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzGOChWEeiBec6fQMl48A" name="pim_attribute_value_category_mm" id="_NyobEOX2EeWPRoum8ca1DA" label="pim_attribute_value_category_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzGOShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzGOihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzGOyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzGPChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzGPShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5213,7 +5110,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzGWyhWEeiBec6fQMl48A" name="pim_attribute_value_matching_mm" id="_NyyzIOX2EeWPRoum8ca1DA" label="pim_attribute_value_matching_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzGXChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzGXShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzGXihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzGXyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzGYChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5262,7 +5158,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzGgihWEeiBec6fQMl48A" name="pim_attribute_value_product_mm" id="_Ny9yQOX2EeWPRoum8ca1DA" label="pim_attribute_value_product_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzGgyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzGhChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzGhShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzGhihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzGhyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5321,7 +5216,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzsayhWEeiBec6fQMl48A" name="pim_brand_model" id="_NzG8MOX2EeWPRoum8ca1DA" label="pim_brand_model" tableType="TABLE">
       <taggedValue xmi:id="_nkzsbChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzsbShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzsbihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzsbyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzscChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5345,7 +5239,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzsfihWEeiBec6fQMl48A" name="pim_category" id="_NzR7UOX2EeWPRoum8ca1DA" label="pim_category" tableType="TABLE">
       <taggedValue xmi:id="_nkzsfyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzsgChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzsgShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzsgihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzsgyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5404,7 +5297,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzsrShWEeiBec6fQMl48A" name="pim_category_gender_mm" id="_NzbsUOX2EeWPRoum8ca1DA" label="pim_category_gender_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzsrihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzsryhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzssChWEeiBec6fQMl48A" name="category_id" label="category_id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzssShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzssihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5428,7 +5320,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzswChWEeiBec6fQMl48A" name="pim_category_mapping_mm" id="_NzmrcOX2EeWPRoum8ca1DA" label="pim_category_mapping_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzswShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzswihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzswyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzsxChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzsxShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5492,7 +5383,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzs8yhWEeiBec6fQMl48A" name="pim_category_product_mm" id="_NzxDgOX2EeWPRoum8ca1DA" label="pim_category_product_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzs9ChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzs9ShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzs9ihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzs9yhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzs-ChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5541,7 +5431,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkztGihWEeiBec6fQMl48A" name="pim_category_translation" id="_Nz60gOX2EeWPRoum8ca1DA" label="pim_category_translation" tableType="TABLE">
       <taggedValue xmi:id="_nkztGyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkztHChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkztHShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkztHihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkztHyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5575,7 +5464,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkztNShWEeiBec6fQMl48A" name="pim_delete_logging" id="_N0D-cOX2EeWPRoum8ca1DA" label="pim_delete_logging" tableType="TABLE">
       <taggedValue xmi:id="_nkztNihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkztNyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkztOChWEeiBec6fQMl48A" name="pb_id" label="pb_id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkztOShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkztOihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5594,7 +5482,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkztRChWEeiBec6fQMl48A" name="pim_export_attribute" id="_N0O9kOX2EeWPRoum8ca1DA" label="pim_export_attribute" tableType="TABLE">
       <taggedValue xmi:id="_nkztRShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkztRihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkztRyhWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nkztSChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkztSShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5678,7 +5565,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzthyhWEeiBec6fQMl48A" name="pim_export_attribute_data_type" id="_N0YukOX2EeWPRoum8ca1DA" label="pim_export_attribute_data_type" tableType="TABLE">
       <taggedValue xmi:id="_nkztiChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkztiShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkztiihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkztiyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkztjChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5712,7 +5598,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkztoihWEeiBec6fQMl48A" name="pim_export_attribute_routine" id="_N0h4gOX2EeWPRoum8ca1DA" label="pim_export_attribute_routine" tableType="TABLE">
       <taggedValue xmi:id="_nkztoyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkztpChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkztpShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkztpihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkztpyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5741,7 +5626,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkztuShWEeiBec6fQMl48A" name="pim_export_attribute_term" id="_N1F5MOX2EeWPRoum8ca1DA" label="pim_export_attribute_term" tableType="TABLE">
       <taggedValue xmi:id="_nkztuihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkztuyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkztvChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkztvShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkztvihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5810,7 +5694,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzt8ChWEeiBec6fQMl48A" name="pim_export_attribute_term_format" id="_N1QRQOX2EeWPRoum8ca1DA" label="pim_export_attribute_term_format" tableType="TABLE">
       <taggedValue xmi:id="_nkzt8ShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzt8ihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzt8yhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzt9ChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzt9ShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5849,7 +5732,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzuDyhWEeiBec6fQMl48A" name="pim_export_attribute_term_type" id="_N1aCQOX2EeWPRoum8ca1DA" label="pim_export_attribute_term_type" tableType="TABLE">
       <taggedValue xmi:id="_nkzuEChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzuEShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzuEihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzuEyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzuFChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5878,7 +5760,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzuJihWEeiBec6fQMl48A" name="pim_export_attribute_type" id="_N1jMMOX2EeWPRoum8ca1DA" label="pim_export_attribute_type" tableType="TABLE">
       <taggedValue xmi:id="_nkzuJyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzuKChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzuKShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzuKihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzuKyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5912,7 +5793,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzuQShWEeiBec6fQMl48A" name="pim_export_attribute_value" id="_N1uyYOX2EeWPRoum8ca1DA" label="pim_export_attribute_value" tableType="TABLE">
       <taggedValue xmi:id="_nkzuQihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzuQyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzuRChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzuRShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzuRihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -5976,7 +5856,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzudChWEeiBec6fQMl48A" name="pim_export_logging_mm" id="_N15xgOX2EeWPRoum8ca1DA" label="pim_export_logging_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzudShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzudihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzudyhWEeiBec6fQMl48A" name="id" label="id" length="20" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nkzueChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzueShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6025,7 +5904,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzumyhWEeiBec6fQMl48A" name="pim_live_logging" id="_N2EJkOX2EeWPRoum8ca1DA" label="pim_live_logging" tableType="TABLE">
       <taggedValue xmi:id="_nkzunChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzunShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzunihWEeiBec6fQMl48A" name="id" label="id" length="20" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nkzunyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzuoChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6074,7 +5952,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzuwihWEeiBec6fQMl48A" name="pim_live_new_condition_mm" id="_N2N6kOX2EeWPRoum8ca1DA" label="pim_live_new_condition_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzuwyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzuxChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzuxShWEeiBec6fQMl48A" name="department_id" label="department_id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkzuxihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzuxyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6103,7 +5980,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzu2ShWEeiBec6fQMl48A" name="pim_maturity_check_mm" id="_N2YSoOX2EeWPRoum8ca1DA" label="pim_maturity_check_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzu2ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzu2yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzu3ChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzu3ShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzu3ihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6157,7 +6033,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzvBChWEeiBec6fQMl48A" name="pim_product" id="_N2iqsOX2EeWPRoum8ca1DA" label="pim_product" tableType="TABLE">
       <taggedValue xmi:id="_nkzvBShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzvBihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzvByhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzvCChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzvCShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6221,7 +6096,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzvNyhWEeiBec6fQMl48A" name="pim_product_banner_mm" id="_N2tCwOX2EeWPRoum8ca1DA" label="pim_product_banner_mm" tableType="TABLE">
       <taggedValue xmi:id="_nkzvOChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzvOShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzvOihWEeiBec6fQMl48A" name="banner_id" label="banner_id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nkzvOyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzvPChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6245,7 +6119,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nkzvSihWEeiBec6fQMl48A" name="pim_product_base" id="_N27FMOX2EeWPRoum8ca1DA" label="pim_product_base" tableType="TABLE">
       <taggedValue xmi:id="_nkzvSyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nkzvTChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nkzvTShWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nkzvTihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nkzvTyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6339,7 +6212,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0TsShWEeiBec6fQMl48A" name="pim_product_base_type" id="_N3GEUOX2EeWPRoum8ca1DA" label="pim_product_base_type" tableType="TABLE">
       <taggedValue xmi:id="_nk0TsihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0TsyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0TtChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0TtShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0TtihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6383,7 +6255,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0T1ChWEeiBec6fQMl48A" name="pim_product_item" id="_N3QcYOX2EeWPRoum8ca1DA" label="pim_product_item" tableType="TABLE">
       <taggedValue xmi:id="_nk0T1ShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0T1ihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0T1yhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0T2ChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0T2ShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6432,7 +6303,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0T-yhWEeiBec6fQMl48A" name="pim_product_price_list" id="_N3a0cOX2EeWPRoum8ca1DA" label="pim_product_price_list" tableType="TABLE">
       <taggedValue xmi:id="_nk0T_ChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0T_ShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0T_ihWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nk0T_yhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0UAChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6486,7 +6356,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0UJihWEeiBec6fQMl48A" name="pim_product_price_mm" id="_N3lMgOX2EeWPRoum8ca1DA" label="pim_product_price_mm" tableType="TABLE">
       <taggedValue xmi:id="_nk0UJyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0UKChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0UKShWEeiBec6fQMl48A" name="price_list_id" label="price_list_id" length="5" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nk0UKihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0UKyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6535,7 +6404,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0UTShWEeiBec6fQMl48A" name="pim_product_size_template" id="_N3vkkOX2EeWPRoum8ca1DA" label="pim_product_size_template" tableType="TABLE">
       <taggedValue xmi:id="_nk0UTihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0UTyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0UUChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0UUShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0UUihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6599,7 +6467,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0UgChWEeiBec6fQMl48A" name="pim_product_size_template_item" id="_N358oOX2EeWPRoum8ca1DA" label="pim_product_size_template_item" tableType="TABLE">
       <taggedValue xmi:id="_nk0UgShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0UgihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0UgyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0UhChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0UhShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6678,7 +6545,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0UvyhWEeiBec6fQMl48A" name="pim_product_size_template_matching_mm" id="_N4EUsOX2EeWPRoum8ca1DA" label="pim_product_size_template_matching_mm" tableType="TABLE">
       <taggedValue xmi:id="_nk0UwChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0UwShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0UwihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0UwyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0UxChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6732,7 +6598,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0U6ihWEeiBec6fQMl48A" name="pim_product_stock_mm" id="_N4OFsOX2EeWPRoum8ca1DA" label="pim_product_stock_mm" tableType="TABLE">
       <taggedValue xmi:id="_nk0U6yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0U7ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0U7ShWEeiBec6fQMl48A" name="banner_id" label="banner_id" length="3" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nk0U7ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0U7yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6766,7 +6631,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VBShWEeiBec6fQMl48A" name="pim_update_logging" id="_N4YdwOX2EeWPRoum8ca1DA" label="pim_update_logging" tableType="TABLE">
       <taggedValue xmi:id="_nk0VBihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VByhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VCChWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VCShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VCihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6810,7 +6674,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VKChWEeiBec6fQMl48A" name="rp_dq_duplicate_refnr_in_ol" id="_N4hnsOX2EeWPRoum8ca1DA" label="rp_dq_duplicate_refnr_in_ol" tableType="TABLE">
       <taggedValue xmi:id="_nk0VKShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VKihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VKyhWEeiBec6fQMl48A" name="RefNr" label="RefNr" length="13" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VLChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VLShWEeiBec6fQMl48A" body="" language="COLUMN_DEF"/>
@@ -6824,7 +6687,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VMyhWEeiBec6fQMl48A" name="rp_dq_empty_grpnr" id="_N4qxoOX2EeWPRoum8ca1DA" label="rp_dq_empty_grpnr" tableType="TABLE">
       <taggedValue xmi:id="_nk0VNChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VNShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VNihWEeiBec6fQMl48A" name="Artikelnummer" label="Artikelnummer" length="31" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VNyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VOChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6833,7 +6695,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VOihWEeiBec6fQMl48A" name="rp_dq_empty_typ" id="_N4z7kOX2EeWPRoum8ca1DA" label="rp_dq_empty_typ" tableType="TABLE">
       <taggedValue xmi:id="_nk0VOyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VPChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VPShWEeiBec6fQMl48A" name="Artikelnummer" label="Artikelnummer" length="31" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VPihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VPyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6842,7 +6703,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VQShWEeiBec6fQMl48A" name="rp_dq_empty_ugr" id="_N49FgOX2EeWPRoum8ca1DA" label="rp_dq_empty_ugr" tableType="TABLE">
       <taggedValue xmi:id="_nk0VQihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VQyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VRChWEeiBec6fQMl48A" name="Artikelnummer" label="Artikelnummer" length="31" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VRShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VRihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6851,7 +6711,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VSChWEeiBec6fQMl48A" name="rp_dq_empty_wgr" id="_N5HdkOX2EeWPRoum8ca1DA" label="rp_dq_empty_wgr" tableType="TABLE">
       <taggedValue xmi:id="_nk0VSShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VSihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VSyhWEeiBec6fQMl48A" name="Artikelnummer" label="Artikelnummer" length="31" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VTChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VTShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6860,7 +6719,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VTyhWEeiBec6fQMl48A" name="rp_dq_invalid_refnr_in_ol" id="_N5ROkOX2EeWPRoum8ca1DA" label="rp_dq_invalid_refnr_in_ol" tableType="TABLE">
       <taggedValue xmi:id="_nk0VUChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VUShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VUihWEeiBec6fQMl48A" name="Artikelnummer" label="Artikelnummer" length="31" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VUyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VVChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6879,7 +6737,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VXihWEeiBec6fQMl48A" name="rp_product_data_valid_for_import_temp" id="_N5bmoOX2EeWPRoum8ca1DA" label="rp_product_data_valid_for_import_temp" tableType="TABLE">
       <taggedValue xmi:id="_nk0VXyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VYChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VYShWEeiBec6fQMl48A" name="RefNr" label="RefNr" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VYihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VYyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6948,7 +6805,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VlShWEeiBec6fQMl48A" name="scene7" id="_N5l-sOX2EeWPRoum8ca1DA" label="scene7" tableType="TABLE">
       <taggedValue xmi:id="_nk0VlihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VlyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VmChWEeiBec6fQMl48A" name="Id" label="Id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VmShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VmihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6972,7 +6828,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VqChWEeiBec6fQMl48A" name="scene7_tmp" id="_N5vvsOX2EeWPRoum8ca1DA" label="scene7_tmp" tableType="TABLE">
       <taggedValue xmi:id="_nk0VqShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VqihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VqyhWEeiBec6fQMl48A" name="Id" label="Id" length="19" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VrChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VrShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -6996,7 +6851,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0VuyhWEeiBec6fQMl48A" name="ta_auth_tokens" id="_N55gsOX2EeWPRoum8ca1DA" label="ta_auth_tokens" tableType="TABLE">
       <taggedValue xmi:id="_nk0VvChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0VvShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0VvihWEeiBec6fQMl48A" name="auth_identifier" label="auth_identifier" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nk0VvyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0VwChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7025,7 +6879,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0V0ihWEeiBec6fQMl48A" name="talend_process_logging" id="_N6DRsOX2EeWPRoum8ca1DA" label="talend_process_logging" tableType="TABLE">
       <taggedValue xmi:id="_nk0V0yhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0V1ChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0V1ShWEeiBec6fQMl48A" name="process_id" label="process_id" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nk0V1ihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0V1yhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7044,7 +6897,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0V4ShWEeiBec6fQMl48A" name="talend_processes" id="_N6NCsOX2EeWPRoum8ca1DA" label="talend_processes" tableType="TABLE">
       <taggedValue xmi:id="_nk0V4ihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0V4yhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0V5ChWEeiBec6fQMl48A" name="id" label="id" length="7" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
         <taggedValue xmi:id="_nk0V5ShWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0V5ihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7063,7 +6915,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdView" xmi:id="_nk0V8ChWEeiBec6fQMl48A" name="product_overview" id="_N6f9oOX2EeWPRoum8ca1DA" comment="VIEW" label="product_overview" tableType="VIEW">
       <taggedValue xmi:id="_nk0V8ShWEeiBec6fQMl48A" tag="Comment" value="VIEW"/>
-      <taggedValue xmi:id="_nk0V8ihWEeiBec6fQMl48A" tag="Comment" value="VIEW"/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0V8yhWEeiBec6fQMl48A" name="pi_id" label="pi_id" length="10" sourceType="BIGINT" talendType="id_Long" nullable="false">
         <taggedValue xmi:id="_nk0V9ChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0V9ShWEeiBec6fQMl48A" body="0" language="COLUMN_DEF"/>
@@ -7102,7 +6953,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0WDyhWEeiBec6fQMl48A" name="com_brand" id="_N7A7AOX2EeWPRoum8ca1DA" label="com_brand" tableType="TABLE">
       <taggedValue xmi:id="_nk0WEChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0WEShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0WEihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk0WEyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0WFChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7146,7 +6996,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0WMihWEeiBec6fQMl48A" name="com_country" id="_N7KsAOX2EeWPRoum8ca1DA" label="com_country" tableType="TABLE">
       <taggedValue xmi:id="_nk0WMyhWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0WNChWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0WNShWEeiBec6fQMl48A" name="id" label="id" length="5" sourceType="SMALLINT" talendType="id_Short" key="true" nullable="false">
         <taggedValue xmi:id="_nk0WNihWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0WNyhWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7190,7 +7039,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0WVShWEeiBec6fQMl48A" name="com_company" id="_N7VEEOX2EeWPRoum8ca1DA" label="com_company" tableType="TABLE">
       <taggedValue xmi:id="_nk0WVihWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0WVyhWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0WWChWEeiBec6fQMl48A" name="id" comment="company: (F)OOT(L)OCKER (I)NC | (F)OOT(L)OCKER (E)UROPE (C)OM" label="id" length="4" sourceType="BLOB" talendType="id_Object" key="true" nullable="false">
         <taggedValue xmi:id="_nk0WWShWEeiBec6fQMl48A" tag="Comment" value="company: (F)OOT(L)OCKER (I)NC | (F)OOT(L)OCKER (E)UROPE (C)OM"/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0WWihWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7224,7 +7072,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk0WcChWEeiBec6fQMl48A" name="com_channel" id="_N7fcIOX2EeWPRoum8ca1DA" label="com_channel" tableType="TABLE">
       <taggedValue xmi:id="_nk0WcShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk0WcihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk0WcyhWEeiBec6fQMl48A" name="id" label="id" length="3" sourceType="TINYINT" talendType="id_Byte" key="true" nullable="false">
         <taggedValue xmi:id="_nk0WdChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk0WdShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7283,7 +7130,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk06nChWEeiBec6fQMl48A" name="com_brand_vendor_mm" id="_N7qbQOX2EeWPRoum8ca1DA" label="com_brand_vendor_mm" tableType="TABLE">
       <taggedValue xmi:id="_nk06nShWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk06nihWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk06nyhWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk06oChWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk06oShWEeiBec6fQMl48A" language="COLUMN_DEF"/>
@@ -7332,7 +7178,6 @@
     </ownedElement>
     <ownedElement xsi:type="relational:TdTable" xmi:id="_nk06wyhWEeiBec6fQMl48A" name="pim_product_size_template_item_matching_mm" id="_ug-VYPAOEeW8x_7i2bBZMA" label="pim_product_size_template_item_matching_mm" tableType="TABLE">
       <taggedValue xmi:id="_nk06xChWEeiBec6fQMl48A" tag="Comment" value=""/>
-      <taggedValue xmi:id="_nk06xShWEeiBec6fQMl48A" tag="Comment" value=""/>
       <feature xsi:type="relational:TdColumn" xmi:id="_nk06xihWEeiBec6fQMl48A" name="id" label="id" length="10" sourceType="BIGINT" talendType="id_Long" key="true" nullable="false">
         <taggedValue xmi:id="_nk06xyhWEeiBec6fQMl48A" tag="Comment" value=""/>
         <initialValue xsi:type="relational:TdExpression" xmi:id="_nk06yChWEeiBec6fQMl48A" language="COLUMN_DEF"/>
