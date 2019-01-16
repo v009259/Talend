@@ -1,2 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-11-27T14:55:17.791+0100"/>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2018-12-17T12:10:59.661+0100">
+  <deletedItems id="_j8KEAItZEei27oTHWEYa6A" path="Intershop_OMS" type="PROCESS"/>
+</recyclebin:RecycleBin>
