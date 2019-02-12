@@ -1042,6 +1042,29 @@
           <sqlDataType xmi:id="_GU7NbTKZEeiUkrXvgWd1kw" name="SMALLINT" numericPrecisionRadix="10" javaDataType="5"/>
         </feature>
       </ownedElement>
+      <ownedElement xsi:type="relational:TdView" xmi:id="_xyNikC6kEemkD823LoUeMA" name="eCom_store_stock" id="_xyLtYC6kEemkD823LoUeMA" label="eCom_store_stock" tableType="VIEW">
+        <taggedValue xmi:id="_xyNikS6kEemkD823LoUeMA" tag="Comment" value=""/>
+        <feature xsi:type="relational:TdColumn" xmi:id="_xyNiki6kEemkD823LoUeMA" name="store" label="store" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_xyNiky6kEemkD823LoUeMA" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_xyNilC6kEemkD823LoUeMA" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_xyNilS6kEemkD823LoUeMA" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_xyNili6kEemkD823LoUeMA" name="banner" label="banner" length="13" sourceType="VARCHAR" talendType="id_String" key="true" nullable="false">
+          <taggedValue xmi:id="_xyNily6kEemkD823LoUeMA" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_xyNimC6kEemkD823LoUeMA" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_xyNimS6kEemkD823LoUeMA" name="VARCHAR" javaDataType="12"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_xyNimi6kEemkD823LoUeMA" name="sku" label="sku" length="10" sourceType="INT" talendType="id_Integer" key="true" nullable="false">
+          <taggedValue xmi:id="_xyNimy6kEemkD823LoUeMA" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_xyNinC6kEemkD823LoUeMA" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_xyNinS6kEemkD823LoUeMA" name="INT" numericPrecisionRadix="10" javaDataType="4"/>
+        </feature>
+        <feature xsi:type="relational:TdColumn" xmi:id="_xyNini6kEemkD823LoUeMA" name="stock" label="stock" length="10" sourceType="INT" talendType="id_Integer">
+          <taggedValue xmi:id="_xyNiny6kEemkD823LoUeMA" tag="Comment" value=""/>
+          <initialValue xsi:type="relational:TdExpression" xmi:id="_xyNioC6kEemkD823LoUeMA" language="COLUMN_DEF"/>
+          <sqlDataType xmi:id="_xyNioS6kEemkD823LoUeMA" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+        </feature>
+      </ownedElement>
     </ownedElement>
   </orgomg.cwm.resource.relational:Catalog>
 </xmi:XMI>
