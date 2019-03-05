@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
-  <TalendProperties:Project xmi:id="_CgI7IS0dEeiQfpBC8XoikA" label="Library" description="" language="java" technicalLabel="LIBRARY" creationDate="2018-03-21T16:11:14.000+0100" author="_CgI7Ii0dEeiQfpBC8XoikA" productVersion="Talend Data Management Platform-6.4.1.20181213_1800-patch" url="{&quot;commitLogPattern&quot;:&quot;{0}&quot;,&quot;location&quot;:&quot;git@gitlab.footlocker.dmc-footlocker.noris.de:talend-europe/Library.git&quot;,&quot;passwd&quot;:&quot;yhBu2pLvCKiwMRb39F7K/Q==&quot;,&quot;settings&quot;:&quot;000&quot;,&quot;storage&quot;:&quot;git&quot;}" type="DI" itemsRelationVersion="1.3" bigData="false">
+  <TalendProperties:Project xmi:id="_CgI7IS0dEeiQfpBC8XoikA" label="Library" description="" language="java" technicalLabel="LIBRARY" creationDate="2018-03-21T16:11:14.000+0100" author="_CgI7Ii0dEeiQfpBC8XoikA" productVersion="Talend Data Management Platform-6.4.1.20190103_1800-patch" url="{&quot;commitLogPattern&quot;:&quot;{0}&quot;,&quot;location&quot;:&quot;git@gitlab.footlocker.dmc-footlocker.noris.de:talend-europe/Library.git&quot;,&quot;passwd&quot;:&quot;yhBu2pLvCKiwMRb39F7K/Q==&quot;,&quot;settings&quot;:&quot;000&quot;,&quot;storage&quot;:&quot;git&quot;}" type="DI" itemsRelationVersion="1.3" bigData="false">
     <technicalStatus xmi:id="_ClricC0dEeiQfpBC8XoikA" label="development" code="DEV"/>
     <technicalStatus xmi:id="_ClricS0dEeiQfpBC8XoikA" label="testing" code="TEST"/>
     <technicalStatus xmi:id="_Clrici0dEeiQfpBC8XoikA" label="production" code="PROD"/>
@@ -4196,6 +4196,53 @@
       <relatedItems xmi:id="_77qnkhmrEemuDpbm_OOdyg" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_77qnkxmrEemuDpbm_OOdyg" id="DateParser" version="Latest" type="routine"/>
     </ItemsRelations>
+    <ItemsRelations xmi:id="_QWzQQD9OEemk5Ld098dNng">
+      <baseItem xmi:id="_QWzQQT9OEemk5Ld098dNng" id="_QWMzUD9OEemk5Ld098dNng" version="0.1" type="job"/>
+      <relatedItems xmi:id="_QWzQQj9OEemk5Ld098dNng" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_QWzQRD9OEemk5Ld098dNng" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQRT9OEemk5Ld098dNng" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQRj9OEemk5Ld098dNng" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQRz9OEemk5Ld098dNng" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQSD9OEemk5Ld098dNng" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQST9OEemk5Ld098dNng" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQSj9OEemk5Ld098dNng" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQSz9OEemk5Ld098dNng" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQTD9OEemk5Ld098dNng" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQTT9OEemk5Ld098dNng" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQTj9OEemk5Ld098dNng" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQTz9OEemk5Ld098dNng" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQUD9OEemk5Ld098dNng" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQUT9OEemk5Ld098dNng" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQUj9OEemk5Ld098dNng" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQUz9OEemk5Ld098dNng" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_QWzQVD9OEemk5Ld098dNng" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_vMDQsD9PEemk5Ld098dNng" id="_VrL7AD9OEemk5Ld098dNng" version="Latest" type="joblet"/>
+    </ItemsRelations>
+    <ItemsRelations xmi:id="_VrsRUD9OEemk5Ld098dNng">
+      <baseItem xmi:id="_VrsRUT9OEemk5Ld098dNng" id="_VrL7AD9OEemk5Ld098dNng" version="0.1" type="joblet"/>
+      <relatedItems xmi:id="_VrsRUj9OEemk5Ld098dNng" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_VrsRUz9OEemk5Ld098dNng" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_VrsRVD9OEemk5Ld098dNng" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRVT9OEemk5Ld098dNng" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRVj9OEemk5Ld098dNng" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRVz9OEemk5Ld098dNng" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRWD9OEemk5Ld098dNng" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRWT9OEemk5Ld098dNng" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRWj9OEemk5Ld098dNng" id="DqStringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRWz9OEemk5Ld098dNng" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRXD9OEemk5Ld098dNng" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRXT9OEemk5Ld098dNng" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRXj9OEemk5Ld098dNng" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRXz9OEemk5Ld098dNng" id="DataQuality" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRYD9OEemk5Ld098dNng" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRYT9OEemk5Ld098dNng" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRYj9OEemk5Ld098dNng" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRYz9OEemk5Ld098dNng" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRZD9OEemk5Ld098dNng" id="DQTechnical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRZT9OEemk5Ld098dNng" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRZj9OEemk5Ld098dNng" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_VrsRZz9OEemk5Ld098dNng" id="StringHandler" version="Latest" type="routine"/>
+    </ItemsRelations>
     <deletedFolders>process/Affilinet_Sales_Validation/ASV_0_TESTS</deletedFolders>
     <deletedFolders>process/Affilinet_Sales_Validation</deletedFolders>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
@@ -4532,4 +4579,6 @@
   <TalendProperties:User xmi:id="_CgI7Ii0dEeiQfpBC8XoikA" login="tacadmin@footlocker.com" firstName="security" lastName="security" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_Clt-sC0dEeiQfpBC8XoikA" login="Melanie.Mende@footlocker.com" firstName="Melanie" lastName="Mende" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_VLdN8S0hEeikZbk81xQBsg" login="Boris.Glusmann@footlocker.com" firstName="Boris" lastName="Glusmann" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_j2-oID9KEemk5Ld098dNng" login="via.ecom.operations@footlocker.com" firstName="Talend Europe Operations Account" lastName="Application Account" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_j2-oIT9KEemk5Ld098dNng" login="Aviral.Agarwal@footlocker.com" firstName="Aviral" lastName="Agarwal" type="DQ" additionnalData="{}"/>
 </xmi:XMI>
