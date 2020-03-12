@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Test" jobType="Standard">
-  <context confirmationNeeded="false" name="Test">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;TEST&quot;"/>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="DEV" jobType="Standard">
+  <context confirmationNeeded="false" name="DEV">
+    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;DEV&quot;"/>
     <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
     <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="3"/>
   </context>
+  <context confirmationNeeded="false" name="Production">
+    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;PROD&quot;"/>
+    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
+    <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="5"/>
+  </context>
   <context confirmationNeeded="false" name="Stage">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;STAGE&quot;"/>
+    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;STAGE&quot;"/>
     <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
     <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="4"/>
   </context>
-  <context confirmationNeeded="false" name="Production">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;PROD&quot;"/>
+  <context confirmationNeeded="false" name="Test">
+    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;TEST&quot;"/>
     <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
-    <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="5"/>
+    <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="3"/>
   </context>
   <parameters>
     <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
@@ -126,22 +131,18 @@
     <routinesParameter id="_Vs6N4MJaEeS2_ex-gnTiYg" name="StringCapitalizer"/>
     <routinesParameter id="_VcThcE5dEeadUd1qiTV1FQ" name="XMLStringConverter"/>
   </parameters>
-  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="128" posY="64">
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="352" posY="64">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
   </node>
-  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="256" posY="64">
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="480" posY="64">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
     <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - START&quot; + &quot; - env: &quot; + context.env + &quot; - banner: &quot; + context.banner_id);&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tJava_1"/>
   </node>
-  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="192">
+  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="384" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_1" show="false"/>
     <elementParameter field="TEXT" name="NB_ROWS" value="1"/>
     <elementParameter field="RADIO" name="USE_SINGLEMODE" value="true"/>
@@ -157,15 +158,13 @@
     <elementParameter field="TEXT" name="ROWSEPARATOR" value="&quot;\n&quot;" show="false"/>
     <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;" show="false"/>
     <elementParameter field="MEMO" name="INLINECONTENT" value="" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tFixedFlowInput_1">
       <column comment="" key="false" length="-1" name="banner_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="config_file_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_Load_Config_File" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="512" posY="192">
+  <node componentName="LIB_Load_Config_File" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="576" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_Load_Config_File_1"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
@@ -183,7 +182,7 @@
       <column comment="" key="false" length="-1" name="config_file_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="320">
+  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="384" posY="320">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_2" show="false"/>
     <elementParameter field="TEXT" name="NB_ROWS" value="1"/>
     <elementParameter field="RADIO" name="USE_SINGLEMODE" value="true"/>
@@ -199,15 +198,13 @@
     <elementParameter field="TEXT" name="ROWSEPARATOR" value="&quot;\n&quot;" show="false"/>
     <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;" show="false"/>
     <elementParameter field="MEMO" name="INLINECONTENT" value="" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tFixedFlowInput_2">
       <column comment="" key="false" length="-1" name="banner_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="config_file_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_Load_Config_File" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="512" posY="320">
+  <node componentName="LIB_Load_Config_File" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="576" posY="320">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_Load_Config_File_2"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
@@ -225,7 +222,7 @@
       <column comment="" key="false" length="-1" name="config_file_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="448">
+  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="384" posY="448">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_3" show="false"/>
     <elementParameter field="TEXT" name="NB_ROWS" value="1"/>
     <elementParameter field="RADIO" name="USE_SINGLEMODE" value="true"/>
@@ -241,15 +238,13 @@
     <elementParameter field="TEXT" name="ROWSEPARATOR" value="&quot;\n&quot;" show="false"/>
     <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;" show="false"/>
     <elementParameter field="MEMO" name="INLINECONTENT" value="" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tFixedFlowInput_3">
       <column comment="" key="false" length="-1" name="banner_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Short" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="config_file_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="LIB_Load_Config_File" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="512" posY="448">
+  <node componentName="LIB_Load_Config_File" componentVersion="0.1" offsetLabelX="0" offsetLabelY="0" posX="576" posY="448">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="LIB_Load_Config_File_3"/>
     <elementParameter field="TEXT" name="FAMILY" value="Joblets"/>
     <elementParameter field="CHECK" name="ACTIVATE" value="true"/>
@@ -267,30 +262,24 @@
       <column comment="" key="false" length="-1" name="config_file_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="768" posY="192">
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="832" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
     <elementParameter field="MEMO_JAVA" name="CODE" value="//System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_file_path: &quot; + globalMap.get(&quot;config_file_path&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - remote_directory : &quot; + globalMap.get(&quot;remote_directory&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tJava_2"/>
   </node>
-  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="768" posY="320">
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="832" posY="320">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_3" show="false"/>
     <elementParameter field="MEMO_JAVA" name="CODE" value="//System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_file_path: &quot; + globalMap.get(&quot;config_file_path&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - tac_URL : &quot; + globalMap.get(&quot;tac_URL&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tJava_3"/>
   </node>
-  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="768" posY="448">
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="832" posY="448">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_4" show="false"/>
     <elementParameter field="MEMO_JAVA" name="CODE" value="//System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - config_file_path: &quot; + globalMap.get(&quot;config_file_path&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - currex_webservice_Username : &quot; + globalMap.get(&quot;currex_webservice_Username&quot;));&#xA;System.out.println(&quot;&quot;);&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tJava_4"/>
   </node>
@@ -324,9 +313,18 @@
   <connection connectorName="TRIGGER_OUTPUT_1" label="OnComponentOk (TRIGGER_OUTPUT_1)" lineStyle="3" metaname="LIB_Load_Config_File_3" offsetLabelX="0" offsetLabelY="0" source="LIB_Load_Config_File_3" target="tJava_4">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk4" show="false"/>
   </connection>
-  <note opaque="true" posX="96" posY="160" sizeHeight="97" sizeWidth="161" text="banner_id  =&#xD;&#xA;  context:banner_id"/>
-  <note opaque="true" posX="96" posY="288" sizeHeight="97" sizeWidth="161" text="banner_id  = 0"/>
-  <note opaque="true" posX="96" posY="416" sizeHeight="97" sizeWidth="161" text="banner_id  = null"/>
+  <note opaque="true" posX="32" posY="160" sizeHeight="97" sizeWidth="289" text="banner_id  = context:banner_id&#xA;config_file_name = &quot;promotion_calendar_config.txt&quot;">
+    <elementParameter field="RADIO" name="NOTETXT_LEFT" value="true"/>
+    <elementParameter field="RADIO" name="NOTETXT_CENTER" value="false"/>
+  </note>
+  <note opaque="true" posX="32" posY="288" sizeHeight="97" sizeWidth="289" text="banner_id  = 0&#xA;config_file_name = &quot;config_tac.txt&quot;">
+    <elementParameter field="RADIO" name="NOTETXT_LEFT" value="true"/>
+    <elementParameter field="RADIO" name="NOTETXT_CENTER" value="false"/>
+  </note>
+  <note opaque="true" posX="32" posY="416" sizeHeight="97" sizeWidth="289" text="banner_id  = null&#xA;config_file_name = &quot;config_currex_webservice.txt&quot;">
+    <elementParameter field="RADIO" name="NOTETXT_LEFT" value="true"/>
+    <elementParameter field="RADIO" name="NOTETXT_CENTER" value="false"/>
+  </note>
   <subjob>
     <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>

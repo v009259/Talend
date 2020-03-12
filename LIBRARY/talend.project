@@ -1203,6 +1203,7 @@
       <relatedItems xmi:id="_alr7QFtxEemoNKqYo2OjLw" id="Relational" version="Latest" type="routine"/>
       <relatedItems xmi:id="_alr7QVtxEemoNKqYo2OjLw" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_alr7QltxEemoNKqYo2OjLw" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_B1WuUGRtEeqzAYnAJjyIBw" id="_V_zk8MJvEei7B8lXe6zceQ" version="Latest" type="joblet"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_alr7Q1txEemoNKqYo2OjLw">
       <baseItem xmi:id="_alr7RFtxEemoNKqYo2OjLw" id="_8xVtgESPEei9V-R33DGRwg" version="0.1" type="job"/>
