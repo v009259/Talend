@@ -5,20 +5,10 @@
     <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
     <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="3"/>
   </context>
-  <context confirmationNeeded="false" name="Production">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;PROD&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
-    <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="5"/>
-  </context>
-  <context confirmationNeeded="false" name="Stage">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;STAGE&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
-    <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="4"/>
-  </context>
-  <context confirmationNeeded="false" name="Test">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;TEST&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
+  <context confirmationNeeded="false" name="TEST">
+    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" type="id_String" value="&quot;DEV&quot;"/>
     <contextParameter comment="" name="banner_id" prompt="banner_id?" promptNeeded="false" type="id_Short" value="3"/>
+    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
   </context>
   <parameters>
     <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
@@ -326,7 +316,7 @@
     <elementParameter field="RADIO" name="NOTETXT_CENTER" value="false"/>
   </note>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>

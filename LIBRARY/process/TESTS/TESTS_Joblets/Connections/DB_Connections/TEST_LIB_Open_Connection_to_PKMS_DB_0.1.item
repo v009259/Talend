@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Test" jobType="Standard">
-  <context confirmationNeeded="false" name="Test">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;TEST&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
-  </context>
-  <context confirmationNeeded="false" name="Stage">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;STAGE&quot;"/>
-    <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
-  </context>
-  <context confirmationNeeded="false" name="Production">
-    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;PROD&quot;"/>
+  <context confirmationNeeded="false" name="DEV">
+    <contextParameter comment="" name="env" prompt="env?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;DEV&quot;"/>
     <contextParameter comment="" name="root_folder" prompt="root_folder?" promptNeeded="false" repositoryContextId="_XvNMoMEmEeabRZSmkxn9lA" type="id_String" value="&quot;/var/data&quot;"/>
   </context>
   <parameters>
@@ -163,7 +155,6 @@
       <elementValue elementRef="TRIM" value="false"/>
     </elementParameter>
     <elementParameter field="TEXT" name="LABEL" value="__TABLE__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" label="STSTYL00" name="tAS400Input_1">
       <column comment="Division" key="false" length="2" name="STSEA" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
@@ -186,8 +177,6 @@
     </elementParameter>
     <elementParameter field="CHECK" name="USE_ADVANCED" value="false"/>
     <elementParameter field="MEMO_JAVA" name="ADVANCED_COND" value="// code sample : use input_row to define the condition.&#xA;// input_row.columnName1.equals(&quot;foo&quot;) ||!(input_row.columnName2.equals(&quot;bar&quot;))&#xA;// replace the following expression by your own filter condition &#xA;input_row.columnName1.equals(input_row.columnName2)&#xA;&#x9;&#x9;&#x9;" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" label="STSTYL00" name="tFilterRow_2">
       <column comment="Division" key="false" length="2" name="STSEA" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
@@ -222,8 +211,6 @@
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tSampleRow_1" show="false"/>
     <elementParameter field="LABEL" name="INFO_RANGE" value="Range let you choose a list of line numbers and/or a list of ranges.&#xA;&#xA;- &quot;1,5&quot; : line 1 and 5&#xA;- &quot;10..20&quot; : lines 10 to 20&#xA;- &quot;23..45,48,50..54&quot; : lines 23 to 45, line 48 and lines 50 to 54&#xA;- &quot;1..10&quot; : 10 first lines&#xA;&#xA;&#x9;  "/>
     <elementParameter field="MEMO_JAVA" name="RANGE" value="&quot;1,5,10..20&quot;"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" label="STSTYL00" name="tSampleRow_1">
       <column comment="Division" key="false" length="2" name="STSEA" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
@@ -266,8 +253,6 @@
     </elementParameter>
     <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="false"/>
     <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" label="STSTYL00" name="tLogRow_1">
       <column comment="Division" key="false" length="2" name="STSEA" nullable="true" pattern="" precision="0" sourceType="VARCHAR" type="id_String" originalLength="2" usefulColumn="true"/>
@@ -281,16 +266,12 @@
   </node>
   <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="192" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
   </node>
   <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="736" posY="192">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
     <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - START&quot; + &quot; - env: &quot; + context.env);&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - pkms_Server: &quot;   + (String)globalMap.get(&quot;pkms_Server&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - pkms_Database: &quot; + (String)globalMap.get(&quot;pkms_Database&quot;));&#xA;System.out.println(TalendDate.getDate(&quot;yyyy-MM-dd HH:mm:ss&quot;) + &quot; - &quot; + jobName + &quot; - pkms_Login: &quot;    + (String)globalMap.get(&quot;pkms_Login&quot;));&#xA;"/>
     <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME__"/>
-    <elementParameter field="TEXT" name="HINT" value="&lt;b>__UNIQUE_NAME__&lt;/b>&lt;br>__COMMENT__"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
     <metadata connector="FLOW" name="tJava_1"/>
   </node>
@@ -386,7 +367,7 @@
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="220;220;250"/>
   </subjob>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
