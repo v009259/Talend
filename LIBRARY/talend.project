@@ -4360,6 +4360,48 @@
       <relatedItems xmi:id="_uqFzgWVVEeqxzvPwzf6j6w" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_uqFzgmVVEeqxzvPwzf6j6w" id="DateParser" version="Latest" type="routine"/>
     </ItemsRelations>
+    <ItemsRelations xmi:id="_hNM1kO0SEeqYbMWh0D7sDA">
+      <baseItem xmi:id="_hNM1ke0SEeqYbMWh0D7sDA" id="_-nBQQNuXEemsLMNAcK_Bmw" version="0.1" type="joblet"/>
+      <relatedItems xmi:id="_hNM1ku0SEeqYbMWh0D7sDA" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_hNM1k-0SEeqYbMWh0D7sDA" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1lO0SEeqYbMWh0D7sDA" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1le0SEeqYbMWh0D7sDA" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1lu0SEeqYbMWh0D7sDA" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1l-0SEeqYbMWh0D7sDA" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1mO0SEeqYbMWh0D7sDA" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1me0SEeqYbMWh0D7sDA" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1mu0SEeqYbMWh0D7sDA" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1m-0SEeqYbMWh0D7sDA" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1nO0SEeqYbMWh0D7sDA" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1ne0SEeqYbMWh0D7sDA" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1nu0SEeqYbMWh0D7sDA" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1n-0SEeqYbMWh0D7sDA" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1oO0SEeqYbMWh0D7sDA" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1oe0SEeqYbMWh0D7sDA" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1ou0SEeqYbMWh0D7sDA" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNM1o-0SEeqYbMWh0D7sDA" id="StringHandler" version="Latest" type="routine"/>
+    </ItemsRelations>
+    <ItemsRelations xmi:id="_hNNcoO0SEeqYbMWh0D7sDA">
+      <baseItem xmi:id="_hNODsO0SEeqYbMWh0D7sDA" id="_gOgUUNuEEemsLMNAcK_Bmw" version="0.1" type="joblet"/>
+      <relatedItems xmi:id="_hNODse0SEeqYbMWh0D7sDA" id="_XvNMoMEmEeabRZSmkxn9lA" version="Latest" type="context"/>
+      <relatedItems xmi:id="_hNODsu0SEeqYbMWh0D7sDA" id="SQLike" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODs-0SEeqYbMWh0D7sDA" id="Numeric" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODtO0SEeqYbMWh0D7sDA" id="TalendString" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODte0SEeqYbMWh0D7sDA" id="Converter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODtu0SEeqYbMWh0D7sDA" id="DataOperation" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODt-0SEeqYbMWh0D7sDA" id="XMLStringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODuO0SEeqYbMWh0D7sDA" id="StringHandling" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODue0SEeqYbMWh0D7sDA" id="TalendDataGenerator" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODuu0SEeqYbMWh0D7sDA" id="FL_SKU" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODu-0SEeqYbMWh0D7sDA" id="TalendDate" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODvO0SEeqYbMWh0D7sDA" id="XMLStringConverter" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODve0SEeqYbMWh0D7sDA" id="Mathematical" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODvu0SEeqYbMWh0D7sDA" id="StringCapitalizer" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODv-0SEeqYbMWh0D7sDA" id="Relational" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODwO0SEeqYbMWh0D7sDA" id="TalendStringUtil" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODwe0SEeqYbMWh0D7sDA" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_hNODwu0SEeqYbMWh0D7sDA" id="StringHandler" version="Latest" type="routine"/>
+    </ItemsRelations>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAi0dEeiQfpBC8XoikA" id="org.talend.repository.model.migration.CleanFoldersMigrationTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
@@ -4736,4 +4778,5 @@
   <TalendProperties:User xmi:id="_1v8G4TRLEemvoroXYvYL4Q" login="Aviral.Agarwal@footlocker.com" firstName="Aviral" lastName="Agarwal" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_apbI4T9JEemk5Ld098dNng" login="via.ecom.operations@footlocker.com" firstName="Talend Europe Operations Account" lastName="Application Account" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_O3nI8cJ1EemE2f9DW47h5A" login="user@talend.com"/>
+  <TalendProperties:User xmi:id="_IFa40e0SEeqYbMWh0D7sDA" login="u697696" firstName="Melanie" lastName="Mende" type="DQ" additionnalData="{}"/>
 </xmi:XMI>
