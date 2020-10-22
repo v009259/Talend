@@ -1,8 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2020-10-22T14:48:46.467+0200">
-  <deletedItems id="_Cnoi8IaxEeiGMuYLQHnsQA" path="PKMS" type="PROCESS"/>
-  <deletedItems id="_kITLQChAEeikk-0nRnrmTg" path="PKMS" type="PROCESS"/>
-  <deletedItems id="_MFKMgPJNEei9f5vJ2oMZCw" path="PIM_Reports/PIM_Reports_1_Product_Data_Report/PIM_Reports_1_0_LIBRARY" type="PROCESS"/>
-  <deletedItems id="_4wGkoPn8Eeejjoyvqi-oLg" path="Intershop_OMS" type="PROCESS"/>
-  <deletedItems id="_aLaBIPxKEeeiu8MDRDCb_g" path="Intershop_OMS" type="PROCESS"/>
-</recyclebin:RecycleBin>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin" lastUpdate="2020-10-22T14:48:58.734+0200"/>
