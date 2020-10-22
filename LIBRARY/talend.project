@@ -4338,6 +4338,7 @@
     <deletedFolders>process/PIM_Reports/PIM_Reports_1_Product_Data_Report/PIM_Reports_1_0_LIBRARY</deletedFolders>
     <deletedFolders>process/PIM_Reports/PIM_Reports_1_Product_Data_Report</deletedFolders>
     <deletedFolders>process/PIM_Reports</deletedFolders>
+    <deletedFolders>process/Intershop_OMS</deletedFolders>
     <migrationTask xmi:id="_ClTvAC0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.RemoveRoutineFolderTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAS0dEeiQfpBC8XoikA" id="org.talend.repository.localprovider.model.migration.ChangeXmiSerialization" breaks="5.1.1" version="5.1.2" status="noimpact"/>
     <migrationTask xmi:id="_ClTvAi0dEeiQfpBC8XoikA" id="org.talend.repository.model.migration.CleanFoldersMigrationTask" breaks="5.1.1" version="5.1.2" status="noimpact"/>
