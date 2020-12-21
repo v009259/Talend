@@ -4599,4 +4599,10 @@
   <TalendProperties:User xmi:id="_apbI4T9JEemk5Ld098dNng" login="via.ecom.operations@footlocker.com" firstName="Talend Europe Operations Account" lastName="Application Account" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_O3nI8cJ1EemE2f9DW47h5A" login="user@talend.com"/>
   <TalendProperties:User xmi:id="_IFa40e0SEeqYbMWh0D7sDA" login="u697696" firstName="Melanie" lastName="Mende" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_Dbkn4UONEeukxO9q4CCtVg" login="Rashmi.Bhagat@footlocker.com" firstName="Rashmi" lastName="Bhagat" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_Dbkn4kONEeukxO9q4CCtVg" login="Netaji.Sanaboyina@footlocker.com" firstName="Netaji" lastName="Sanaboyina" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_Dbkn40ONEeukxO9q4CCtVg" login="Brajeshkumar.Rai@footlocker.com" firstName="Brajeshkumar" lastName="Rai" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_Dbkn5EONEeukxO9q4CCtVg" login="Viswanathan.Raman@footlocker.com" firstName="Viswanathan" lastName="Raman" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_Dbkn5UONEeukxO9q4CCtVg" login="Dennis.Mende@footlocker.com" firstName="Dennis" lastName="Mende" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_Dbkn5kONEeukxO9q4CCtVg" login="Anusree.Pillai@footlocker.com" firstName="Anusree" lastName="Pillai" type="DQ" additionnalData="{}"/>
 </xmi:XMI>
