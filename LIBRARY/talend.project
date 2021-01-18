@@ -1281,6 +1281,7 @@
       <relatedItems xmi:id="_alr7rFtxEemoNKqYo2OjLw" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_alr7rVtxEemoNKqYo2OjLw" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_alr7rltxEemoNKqYo2OjLw" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_axYuYFmfEeuH9ak7FWclWQ" id="_rOu1gO0aEeaYZ4jyvLH32A" version="Latest" type="joblet"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_alr7r1txEemoNKqYo2OjLw">
       <baseItem xmi:id="_alr7sFtxEemoNKqYo2OjLw" id="_sBVeYEtlEeeGtMHaKbP7Dg" version="0.1" type="joblet"/>
