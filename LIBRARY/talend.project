@@ -3259,6 +3259,7 @@
       <relatedItems xmi:id="_altxIltxEemoNKqYo2OjLw" id="DateParser" version="Latest" type="routine"/>
       <relatedItems xmi:id="_altxI1txEemoNKqYo2OjLw" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_altxJFtxEemoNKqYo2OjLw" id="StringHandler" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_Vr7QcFmfEeuH9ak7FWclWQ" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_altxJVtxEemoNKqYo2OjLw">
       <baseItem xmi:id="_altxJltxEemoNKqYo2OjLw" id="_20ytMNr7EeWCy6SPAWHW_Q" version="0.1" type="joblet"/>
@@ -4605,4 +4606,5 @@
   <TalendProperties:User xmi:id="_Dbkn5EONEeukxO9q4CCtVg" login="Viswanathan.Raman@footlocker.com" firstName="Viswanathan" lastName="Raman" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_Dbkn5UONEeukxO9q4CCtVg" login="Dennis.Mende@footlocker.com" firstName="Dennis" lastName="Mende" type="DQ" additionnalData="{}"/>
   <TalendProperties:User xmi:id="_Dbkn5kONEeukxO9q4CCtVg" login="Anusree.Pillai@footlocker.com" firstName="Anusree" lastName="Pillai" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_56YcIVmeEeuH9ak7FWclWQ" login="Nitesh.Chourasia@footlocker.com" firstName="Nitesh" lastName="Chourasia" type="DQ" additionnalData="{}"/>
 </xmi:XMI>
