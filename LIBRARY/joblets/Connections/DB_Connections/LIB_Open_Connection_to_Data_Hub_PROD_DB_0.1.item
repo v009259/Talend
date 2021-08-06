@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties" xmlns:model="http://www.talend.com/joblet.ecore">
+  <model:JobletProcess>
+    <parameters>
+      <routinesParameter id="_CoAdsC0dEeiQfpBC8XoikA" name="DataOperation"/>
+      <routinesParameter id="_CoQ8YC0dEeiQfpBC8XoikA" name="Mathematical"/>
+      <routinesParameter id="_CoCS4C0dEeiQfpBC8XoikA" name="Numeric"/>
+      <routinesParameter id="_CoEIEC0dEeiQfpBC8XoikA" name="Relational"/>
+      <routinesParameter id="_CnCNUC0dEeiQfpBC8XoikA" name="SQLike"/>
+      <routinesParameter id="_CnzCUC0dEeiQfpBC8XoikA" name="StringHandling"/>
+      <routinesParameter id="_CodJoC0dEeiQfpBC8XoikA" name="TalendDataGenerator"/>
+      <routinesParameter id="_Cn6-IC0dEeiQfpBC8XoikA" name="TalendDate"/>
+      <routinesParameter id="_CoMD4C0dEeiQfpBC8XoikA" name="TalendStringUtil"/>
+      <routinesParameter id="_CoOgIC0dEeiQfpBC8XoikA" name="TalendString"/>
+    </parameters>
+  </model:JobletProcess>
+  <TalendProperties:ByteArray/>
+</xmi:XMI>
