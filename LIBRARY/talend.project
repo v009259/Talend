@@ -4228,7 +4228,6 @@
     </ItemsRelations>
     <ItemsRelations xmi:id="_3gdVUPa4Eeuzi4yk3xMwGQ">
       <baseItem xmi:id="_3gdVUfa4Eeuzi4yk3xMwGQ" id="_lLd7APa4Eeuzi4yk3xMwGQ" version="0.1" type="joblet"/>
-      <relatedItems xmi:id="_3gdVUva4Eeuzi4yk3xMwGQ" id="_ju1mEKqDEeeEgZo4-P3TVw" version="Latest" type="joblet"/>
       <relatedItems xmi:id="_3gdVU_a4Eeuzi4yk3xMwGQ" id="SQLike" version="Latest" type="routine"/>
       <relatedItems xmi:id="_3gdVVPa4Eeuzi4yk3xMwGQ" id="Numeric" version="Latest" type="routine"/>
       <relatedItems xmi:id="_3gdVVfa4Eeuzi4yk3xMwGQ" id="TalendString" version="Latest" type="routine"/>
@@ -4244,6 +4243,8 @@
       <relatedItems xmi:id="_3gdVX_a4Eeuzi4yk3xMwGQ" id="Relational" version="Latest" type="routine"/>
       <relatedItems xmi:id="_3gdVYPa4Eeuzi4yk3xMwGQ" id="TalendStringUtil" version="Latest" type="routine"/>
       <relatedItems xmi:id="_3gdVYfa4Eeuzi4yk3xMwGQ" id="DateParser" version="Latest" type="routine"/>
+      <relatedItems xmi:id="_byY2UPa5Eeuzi4yk3xMwGQ" id="_oVGwEKRZEeiets2ADjWDFg" version="Latest" type="joblet"/>
+      <relatedItems xmi:id="_byY2Ufa5Eeuzi4yk3xMwGQ" id="XMLStringHandler" version="Latest" type="routine"/>
     </ItemsRelations>
     <ItemsRelations xmi:id="_824AYPa4Eeuzi4yk3xMwGQ">
       <baseItem xmi:id="_824AYfa4Eeuzi4yk3xMwGQ" id="_82g0APa4Eeuzi4yk3xMwGQ" version="0.1" type="job"/>
